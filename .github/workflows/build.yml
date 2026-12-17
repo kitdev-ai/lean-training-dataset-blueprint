@@ -40,5 +40,8 @@ jobs:
       - name: Build the conjecture library (sorry warnings expected, errors fail)
         working-directory: scripts/physics
         run: lake build PhysicsConjectures
+      - name: Build the Physlib modules the dataset samples import
+        working-directory: scripts/physics
+        run: lake build Physlib.Electromagnetism.Vacuum.HarmonicWave
       - name: Compile every dataset sample check file
         run: bash scripts/verify/verify.sh
