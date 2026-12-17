@@ -1,0 +1,45 @@
+{
+  "id": "sft-tp-000004",
+  "format": "theorem_proving",
+  "split": "sft",
+  "task": {
+    "statement_lean": "theorem sample_nat_lt_sq {n : ℕ} (h : 2 < n) : n < n ^ 2",
+    "statement_informal": "Every natural number greater than 2 is strictly less than its square.",
+    "imports": [
+      "Mathlib.Tactic"
+    ],
+    "gold_proof": "by\n  have h1 : 1 < n := by omega\n  have h2 : 0 < n := by omega\n  calc\n    n = n * 1 := (Nat.mul_one n).symm\n    _ < n * n := Nat.mul_lt_mul_of_pos_left h1 h2\n    _ = n ^ 2 := by ring",
+    "gold_proof_kind": "tactic"
+  },
+  "difficulty": {
+    "tier": "medium",
+    "tags": [
+      "number_theory",
+      "inequality",
+      "calc"
+    ],
+    "proof_length_tokens_estimate": 80
+  },
+  "provenance": {
+    "source_kind": "hand_written",
+    "source_repo": null,
+    "source_commit": null,
+    "source_file": null,
+    "source_line": null,
+    "declaration": null,
+    "license": "Apache-2.0 (this repository, see LICENSE); written for this dataset; uses Mathlib (Apache-2.0)",
+    "license_spdx": "Apache-2.0"
+  },
+  "verification": {
+    "compiled": true,
+    "check_file": "scripts/verify/sft_theorem_proving.lean",
+    "check_command": "lake env lean ../verify/sft_theorem_proving.lean  (cwd scripts/physics, after `lake exe cache get && lake build`)",
+    "lean_version": "4.36.0",
+    "mathlib_version": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "sorry_free": true,
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  }
+}

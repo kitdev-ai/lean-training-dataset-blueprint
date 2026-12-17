@@ -1,0 +1,52 @@
+{
+  "id": "sft-pr-000003",
+  "format": "proof_repair",
+  "split": "sft",
+  "task": {
+    "theorem_statement": "example (n : ℕ) : n ≤ n * n",
+    "imports": [
+      "Mathlib.Tactic"
+    ],
+    "broken_proof": "by\n  omega",
+    "lean_error": {
+      "message": "omega could not prove the goal:\na possible counterexample may satisfy the constraints\n  b ≥ 0\n  a ≥ 0\n  a - b ≥ 1\nwhere\n a := ↑n\n b := ↑n * ↑n",
+      "error_kind": "tactic_failure",
+      "captured_from": "logs/verify/pr003_omega_nonlinear.log",
+      "exit_code": 1
+    },
+    "fixed_proof": "by\n  rcases n with _ | n\n  · simp\n  · rw [add_mul, one_mul]\n    omega",
+    "repair_kind": "tactic_swap",
+    "minimal_edit_note": "omega linearises n*n as an unconstrained atom and fails; case-split on n, expand (n+1)*(n+1) with add_mul/one_mul so the remaining goal is linear in the atom n*(n+1), then omega succeeds."
+  },
+  "difficulty": {
+    "tier": "medium",
+    "tags": [
+      "nat",
+      "nonlinear",
+      "omega",
+      "tactic_selection"
+    ]
+  },
+  "provenance": {
+    "source_kind": "synthetic_mutation",
+    "source_repo": null,
+    "source_commit": null,
+    "source_file": null,
+    "source_line": null,
+    "declaration": null,
+    "license": "Apache-2.0 (this repository, see LICENSE); written for this dataset; uses Mathlib (Apache-2.0)",
+    "license_spdx": "Apache-2.0",
+    "notes": "Mutation: replaced a case-split+omega proof with a bare failing omega."
+  },
+  "verification": {
+    "compiled": true,
+    "check_file": "scripts/verify/sft_proof_repair.lean",
+    "check_command": "lake env lean ../verify/sft_proof_repair.lean  (cwd scripts/physics, after `lake exe cache get && lake build`)",
+    "lean_version": "4.36.0",
+    "mathlib_version": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "sorry_free": true,
+    "axioms": [],
+    "broken_check_file": "scripts/verify/sft_proof_repair_broken/pr003_omega_nonlinear.lean",
+    "broken_expected_outcome": "compile_error"
+  }
+}

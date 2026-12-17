@@ -1,0 +1,50 @@
+{
+  "id": "sft-pr-000001",
+  "format": "proof_repair",
+  "split": "sft",
+  "task": {
+    "theorem_statement": "example (a b : ℕ) (h : a ∣ b) : a ∣ b * 2",
+    "imports": [
+      "Mathlib.Tactic"
+    ],
+    "broken_proof": "dvd_mul_of_dvd_right h 2",
+    "lean_error": {
+      "message": "Type mismatch\n  dvd_mul_of_dvd_right h 2\nhas type\n  a ∣ 2 * b\nbut is expected to have type\n  a ∣ b * 2",
+      "error_kind": "type_mismatch",
+      "captured_from": "logs/verify/pr001_wrong_dvd_lemma.log",
+      "exit_code": 1
+    },
+    "fixed_proof": "dvd_mul_of_dvd_left h 2",
+    "repair_kind": "lemma_swap",
+    "minimal_edit_note": "dvd_mul_of_dvd_right (h : a ∣ b) (c) : a ∣ c * b puts the factor on the LEFT; the goal a ∣ b * 2 needs dvd_mul_of_dvd_left (h : a ∣ b) (c) : a ∣ b * c."
+  },
+  "difficulty": {
+    "tier": "easy",
+    "tags": [
+      "divisibility",
+      "lemma_selection"
+    ]
+  },
+  "provenance": {
+    "source_kind": "synthetic_mutation",
+    "source_repo": null,
+    "source_commit": null,
+    "source_file": null,
+    "source_line": null,
+    "declaration": null,
+    "license": "Apache-2.0 (this repository, see LICENSE); written for this dataset; uses Mathlib (Apache-2.0)",
+    "license_spdx": "Apache-2.0",
+    "notes": "Mutation of sft hand-written proof: swapped dvd_mul_of_dvd_left for dvd_mul_of_dvd_right."
+  },
+  "verification": {
+    "compiled": true,
+    "check_file": "scripts/verify/sft_proof_repair.lean",
+    "check_command": "lake env lean ../verify/sft_proof_repair.lean  (cwd scripts/physics, after `lake exe cache get && lake build`)",
+    "lean_version": "4.36.0",
+    "mathlib_version": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "sorry_free": true,
+    "axioms": [],
+    "broken_check_file": "scripts/verify/sft_proof_repair_broken/pr001_wrong_dvd_lemma.lean",
+    "broken_expected_outcome": "compile_error"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "sft-ps-000002",
+  "format": "premise_selection",
+  "split": "sft",
+  "task": {
+    "context_lean": "example (a b : ℝ) (h : a ≤ b) : a - b ≤ 0 := by",
+    "proof_state": {
+      "hypotheses": [
+        {
+          "name": "a",
+          "type": "ℝ"
+        },
+        {
+          "name": "b",
+          "type": "ℝ"
+        },
+        {
+          "name": "h",
+          "type": "a ≤ b"
+        }
+      ],
+      "goal": "a - b ≤ 0"
+    },
+    "candidates": [
+      {
+        "name": "sub_nonpos_of_le",
+        "statement": "a ≤ b → a - b ≤ 0",
+        "relevance": "relevant",
+        "used_direction": null
+      },
+      {
+        "name": "sub_nonneg",
+        "statement": "0 ≤ a - b ↔ b ≤ a",
+        "relevance": "distractor",
+        "used_direction": null,
+        "negative_evidence": {
+          "check_file": "scripts/verify/sft_premise_selection_negative/ps002_distractor_sub_nonneg.lean",
+          "lean_error": "Type mismatch\n  sub_nonneg.mpr h\nhas type\n  0 ≤ b - a\nbut is expected to have type\n  a - b ≤ 0",
+          "exit_code": 1
+        }
+      }
+    ],
+    "gold_lemmas": [
+      "sub_nonpos_of_le"
+    ],
+    "gold_proof": "sub_nonpos_of_le h"
+  },
+  "difficulty": {
+    "tier": "easy",
+    "tags": [
+      "real",
+      "order",
+      "subtraction"
+    ]
+  },
+  "provenance": {
+    "source_kind": "mathlib_restatement",
+    "source_repo": "https://github.com/leanprover-community/mathlib4",
+    "source_commit": "v4.36.0",
+    "source_file": "Mathlib/Algebra/Order/Group/Unbundled/Basic.lean",
+    "source_line": 489,
+    "declaration": "sub_nonpos_of_le",
+    "license": "Apache-2.0",
+    "license_spdx": "Apache-2.0",
+    "notes": "Ground-truth lemma is a Mathlib alias of `sub_nonpos`."
+  },
+  "verification": {
+    "compiled": true,
+    "check_file": "scripts/verify/sft_premise_selection.lean",
+    "check_command": "lake env lean ../verify/sft_premise_selection.lean  (cwd scripts/physics, after `lake exe cache get && lake build`)",
+    "lean_version": "4.36.0",
+    "mathlib_version": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "sorry_free": true,
+    "axioms": [],
+    "negative_evidence_files": [
+      "scripts/verify/sft_premise_selection_negative/ps002_distractor_sub_nonneg.lean"
+    ]
+  }
+}

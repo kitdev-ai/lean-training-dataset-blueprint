@@ -1,0 +1,50 @@
+{
+  "id": "sft-af-000001",
+  "format": "autoformalisation",
+  "split": "sft",
+  "task": {
+    "direction": "informal_to_formal",
+    "informal_statement": "The sum of two even numbers is even. (natural numbers)",
+    "informal_source": {
+      "kind": "hand_written",
+      "reference": null
+    },
+    "formal_statement_lean": "theorem sample_sum_even_is_even {a b : ℕ} (ha : Even a) (hb : Even b) : Even (a + b)",
+    "imports": [
+      "Mathlib.Tactic"
+    ],
+    "gold_proof": "by\n  rcases ha with ⟨k, rfl⟩\n  rcases hb with ⟨l, rfl⟩\n  use k + l\n  ring",
+    "fidelity": {
+      "semantic_check": "llm_judged",
+      "notes": "Translated by the dispatched agent while authoring the sample; the formal side compiles and is proved (necessary condition). Human spot-check of the translation recommended before large-scale fidelity training. Quantifiers: 'two even numbers' rendered as two Nat binders with Even hypotheses."
+    }
+  },
+  "difficulty": {
+    "tier": "easy",
+    "tags": [
+      "parity",
+      "algebra"
+    ]
+  },
+  "provenance": {
+    "source_kind": "hand_written",
+    "source_repo": null,
+    "source_commit": null,
+    "source_file": null,
+    "source_line": null,
+    "declaration": null,
+    "license": "Apache-2.0 (this repository, see LICENSE); written for this dataset; uses Mathlib (Apache-2.0)",
+    "license_spdx": "Apache-2.0"
+  },
+  "verification": {
+    "compiled": true,
+    "check_file": "scripts/verify/sft_autoformalisation.lean",
+    "check_command": "lake env lean ../verify/sft_autoformalisation.lean  (cwd scripts/physics, after `lake exe cache get && lake build`)",
+    "lean_version": "4.36.0",
+    "mathlib_version": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "sorry_free": true,
+    "axioms": [
+      "propext"
+    ]
+  }
+}

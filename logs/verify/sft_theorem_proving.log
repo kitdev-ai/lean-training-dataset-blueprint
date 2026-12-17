@@ -1,0 +1,5 @@
+'sample_odd_sq_odd' depends on axioms: [propext]
+'sample_two_dvd_square' depends on axioms: [propext]
+'sample_prime_dvd_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sample_nat_lt_sq' depends on axioms: [propext, Quot.sound]
+  wall=8.08s maxrss=2990772kB

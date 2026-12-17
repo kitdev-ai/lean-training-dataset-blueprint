@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/lean-training-dataset/schemas/sft_physics.schema.json",
+  "title": "SFT sample: physics specialisation (Maxwell/electromagnetism)",
+  "description": "One supervised sample rooted in the physics formalisations available locally: maxwell-lean (MaxwellLean.*, local project) and Physlib (Physlib.Electromagnetism.*, Apache-2.0). Structurally identical to theorem_proving plus a physics block recording domain, source declaration, and the physical law being encoded.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "format", "split", "task", "physics", "provenance", "verification"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^sft-ph-[0-9]{6}$" },
+    "format": { "const": "physics" },
+    "split": { "const": "sft" },
+    "task": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["statement_lean", "imports", "gold_proof", "gold_proof_kind"],
+      "properties": {
+        "statement_lean": { "type": "string", "minLength": 1 },
+        "statement_informal": { "type": "string" },
+        "imports": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "gold_proof": { "type": "string", "minLength": 1 },
+        "gold_proof_kind": { "enum": ["tactic", "term"] }
+      }
+    },
+    "physics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["domain", "subdomain", "physical_law"],
+      "properties": {
+        "domain": { "const": "electromagnetism" },
+        "subdomain": {
+          "type": "string",
+          "description": "e.g. 'vacuum_maxwell_equations', 'harmonic_wave', 'maxwell_1865', 'classical_field_theory'."
+        },
+        "physical_law": { "type": "string", "description": "The encoded law, e.g. 'no magnetic monopoles: div B = 0', 'Faraday's law for a body at rest', 'a harmonic wave satisfies Maxwell's equations in vacuum'." },
+        "conventions": { "type": "string", "description": "Notation/unit conventions of the source (e.g. Maxwell 1865 letters F,G,H; magnetic-field-matrix form; general dimension d)." }
+      }
+    },
+    "difficulty": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "tier": { "enum": ["easy", "medium", "hard", "expert"] },
+        "tags": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_kind", "license"],
+      "properties": {
+        "source_kind": { "enum": ["hand_written", "mathlib_restatement", "physlib_restatement", "maxwell_lean_restatement", "benchmark", "synthetic_mutation"] },
+        "source_repo": { "type": ["string", "null"], "description": "Repository URL, e.g. https://github.com/leanprover-community/physlib." },
+        "source_commit": { "type": ["string", "null"] },
+        "source_file": { "type": ["string", "null"] },
+        "source_line": { "type": ["integer", "null"], "minimum": 1 },
+        "declaration": { "type": ["string", "null"], "description": "Fully-qualified source declaration, e.g. 'Maxwell1865.div_magneticInduction'." },
+        "license": { "type": "string", "description": "Licence of the record and its source, e.g. Apache-2.0 (Physlib, MaxwellLean, Mathlib). Use 'UNVERIFIED' with a note when unknown." },
+        "license_spdx": { "type": ["string", "null"] },
+        "notes": { "type": "string" }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["compiled", "check_file", "check_command", "sorry_free"],
+      "properties": {
+        "compiled": { "const": true },
+        "check_file": { "type": "string" },
+        "check_command": { "type": "string" },
+        "lean_version": { "type": "string" },
+        "mathlib_version": { "type": "string" },
+        "extra_toolchain": { "type": ["string", "null"], "description": "e.g. 'Physlib @ 3a61c790' or 'MaxwellLean @ 646f7b9'." },
+        "sorry_free": { "const": true },
+        "axioms": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

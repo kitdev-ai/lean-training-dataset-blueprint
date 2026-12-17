@@ -1,0 +1,85 @@
+{
+  "id": "sft-ps-000001",
+  "format": "premise_selection",
+  "split": "sft",
+  "task": {
+    "context_lean": "example (n : ℕ) (h : n ≠ 0) : 0 < n := by",
+    "proof_state": {
+      "hypotheses": [
+        {
+          "name": "n",
+          "type": "ℕ"
+        },
+        {
+          "name": "h",
+          "type": "n ≠ 0"
+        }
+      ],
+      "goal": "0 < n"
+    },
+    "candidates": [
+      {
+        "name": "Nat.pos_iff_ne_zero",
+        "statement": "0 < n ↔ n ≠ 0",
+        "relevance": "relevant",
+        "used_direction": "mpr"
+      },
+      {
+        "name": "Nat.succ_pos",
+        "statement": "∀ (n : ℕ), 0 < n.succ",
+        "relevance": "distractor",
+        "used_direction": null,
+        "negative_evidence": {
+          "check_file": "scripts/verify/sft_premise_selection_negative/ps001_distractor_succ_pos.lean",
+          "lean_error": "Type mismatch\n  Nat.succ_pos n\nhas type\n  0 < n.succ\nbut is expected to have type\n  0 < n",
+          "exit_code": 1
+        }
+      },
+      {
+        "name": "Nat.zero_le",
+        "statement": "∀ (n : ℕ), 0 ≤ n",
+        "relevance": "distractor",
+        "used_direction": null,
+        "negative_evidence": {
+          "check_file": "scripts/verify/sft_premise_selection_negative/ps001_distractor_zero_le.lean",
+          "lean_error": "Type mismatch\n  Nat.zero_le n\nhas type\n  0 ≤ n\nbut is expected to have type\n  0 < n",
+          "exit_code": 1
+        }
+      }
+    ],
+    "gold_lemmas": [
+      "Nat.pos_iff_ne_zero"
+    ],
+    "gold_proof": "Nat.pos_iff_ne_zero.mpr h"
+  },
+  "difficulty": {
+    "tier": "easy",
+    "tags": [
+      "nat",
+      "positivity"
+    ]
+  },
+  "provenance": {
+    "source_kind": "hand_written",
+    "source_repo": null,
+    "source_commit": null,
+    "source_file": null,
+    "source_line": null,
+    "declaration": null,
+    "license": "Apache-2.0 (this repository, see LICENSE); written for this dataset; uses Mathlib (Apache-2.0)",
+    "license_spdx": "Apache-2.0"
+  },
+  "verification": {
+    "compiled": true,
+    "check_file": "scripts/verify/sft_premise_selection.lean",
+    "check_command": "lake env lean ../verify/sft_premise_selection.lean  (cwd scripts/physics, after `lake exe cache get && lake build`)",
+    "lean_version": "4.36.0",
+    "mathlib_version": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "sorry_free": true,
+    "axioms": [],
+    "negative_evidence_files": [
+      "scripts/verify/sft_premise_selection_negative/ps001_distractor_succ_pos.lean",
+      "scripts/verify/sft_premise_selection_negative/ps001_distractor_zero_le.lean"
+    ]
+  }
+}

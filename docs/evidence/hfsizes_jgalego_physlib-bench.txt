@@ -1,0 +1,6 @@
+2556 .gitattributes
+4942 README.md
+10909605 data/test.jsonl
+104954 results/physlib-new/Goedel-LM--Goedel-Prover-V2-8B-n4.json
+104856 results/physlib-new/automation-n1.json
+104936 results/physlib-new/jgalego--hilbert-prover-8b@sft-a-n4.json

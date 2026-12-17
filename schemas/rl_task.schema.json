@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/lean-training-dataset/schemas/rl_task.schema.json",
+  "title": "RL task (reward = Lean compiles with no sorry)",
+  "description": "One RL training task. The primary reward is binary: the submission compiles under the pinned toolchain and depends on no `sorryAx` (checked via `#print axioms`). Partial-credit components are OPTIONAL and off by default. Verifier service design (REPL, timeouts, sandboxing): docs/sft_rl.md §5. Conjecture-generation tasks carry a `conjecture` block with ground truth and a Mathlib novelty check.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "format", "split", "task", "reward", "curriculum", "provenance", "verification"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^rl-[0-9]{6}$" },
+    "format": { "const": "rl_task" },
+    "split": { "const": "rl" },
+    "task": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["task_type", "prompt", "statement_lean", "imports"],
+      "properties": {
+        "task_type": {
+          "enum": ["theorem_proving", "conjecture_generation", "proof_repair", "premise_selection_rollout", "physics_proving"],
+          "description": "conjecture_generation requires the `conjecture` block."
+        },
+        "prompt": { "type": "string", "minLength": 1, "description": "The prompt shown to the policy (model-facing instruction + statement)." },
+        "statement_lean": { "type": "string", "minLength": 1, "description": "The exact Lean statement the submission must prove (or refute, for disproof tasks). The verifier compiles THIS statement, not a paraphrase." },
+        "imports": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "allowed_tactics": {
+          "type": ["array", "null"],
+          "items": { "type": "string" },
+          "description": "Optional whitelist/blacklist hook for the verifier (null = unrestricted, standard Mathlib)."
+        },
+        "output_format": {
+          "enum": ["lean_declaration", "counterexample_and_proof", "tactic_script"],
+          "description": "What the policy must emit; drives how the verifier wraps the submission into a compilable file."
+        }
+      }
+    },
+    "reward": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["verifier", "binary", "sorry_check", "timeout_s"],
+      "properties": {
+        "verifier": { "const": "lean_compile_no_sorry" },
+        "binary": { "const": true },
+        "sorry_check": {
+          "enum": ["print_axioms_sorryAx"],
+          "description": "Mechanism: compile, then `#print axioms <decl>`; reward 1 iff no `sorryAx` in the axiom list (and compilation succeeded)."
+        },
+        "timeout_s": { "type": "number", "exclusiveMinimum": 0, "description": "Per-submission wall-clock timeout for the Lean process." },
+        "memory_limit_mb": { "type": ["integer", "null"], "minimum": 1, "description": "Per-process RSS cap (cgroup/ulimit); see RAM constraints in AGENTS.md." },
+        "partial_credit": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["enabled"],
+          "properties": {
+            "enabled": { "type": "boolean", "default": false },
+            "components": {
+              "type": "array",
+              "items": {
+                "enum": ["remaining_goals_fraction", "proof_length_penalty", "subgoal_completion", "axiom_minimality"]
+              },
+              "description": "Optional shaping terms; OFF by default because they are gameable and need their own verification."
+            }
+          }
+        },
+        "disproof_reward": {
+          "type": ["object", "null"],
+          "description": "For disproof/conjecture tasks: how a refutation is scored.",
+          "additionalProperties": false,
+          "required": ["method"],
+          "properties": {
+            "method": { "enum": ["prove_negation", "verified_counterexample"], "description": "prove_negation: compile ¬(conjecture). verified_counterexample: a concrete witness whose refuting property is checked by Lean (e.g. ¬ Nat.Prime w)." },
+            "counterexample_check": { "type": ["string", "null"] }
+          }
+        }
+      }
+    },
+    "curriculum": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tier"],
+      "properties": {
+        "tier": { "type": "integer", "minimum": 1, "description": "Difficulty tier 1..N (definitions in docs/sft_rl.md §6)." },
+        "prereq_tiers": { "type": "array", "items": { "type": "integer" } },
+        "estimated_pass_rate_baseline": { "type": ["number", "null"], "minimum": 0, "maximum": 1, "description": "Optional measured pass rate of the base policy; null = not measured (do NOT invent)." },
+        "tags": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "conjecture": {
+      "type": "object",
+      "description": "Required iff task.task_type == 'conjecture_generation'.",
+      "additionalProperties": false,
+      "required": ["generated_statement_lean", "ground_truth", "novelty_check"],
+      "properties": {
+        "generated_statement_lean": { "type": "string", "minLength": 1 },
+        "ground_truth": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["provable"],
+          "properties": {
+            "provable": { "type": "boolean", "description": "true: the statement is a theorem (gold proof provided). false: refutable (counterexample or proof of negation provided)." },
+            "gold_proof": { "type": ["string", "null"], "description": "Compiling proof when provable==true." },
+            "negation_proof": { "type": ["string", "null"], "description": "Compiling proof of ¬(statement) when provable==false." },
+            "counterexample": {
+              "type": ["object", "null"],
+              "additionalProperties": false,
+              "required": ["witness_lean", "refutation_lean"],
+              "properties": {
+                "witness_lean": { "type": "string", "description": "Concrete witness term, e.g. '40'." },
+                "refutation_lean": { "type": "string", "description": "Compiling proof that the witness refutes the conjecture, e.g. '¬ Nat.Prime 1681' with 40^2+40+41 = 1681." }
+              }
+            }
+          }
+        },
+        "novelty_check": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["method", "mathlib_version", "result"],
+          "description": "Reward/novelty gating: a generated statement that is already in Mathlib is not a useful conjecture.",
+          "properties": {
+            "method": { "enum": ["exact_source_grep", "name_normalised_search", "statement_embedding", "human_review"], "description": "exact_source_grep: literal search of Mathlib source for the statement pattern (cheap, recall-limited). Others are planned (docs §5.4)." },
+            "mathlib_version": { "type": "string" },
+            "result": { "enum": ["novel", "known", "near_known", "unverified"], "description": "'near_known': an algebraically-equivalent or one-rewrite-away Mathlib lemma exists (e.g. Nat.two_dvd_mul_add_one for 2 ∣ n²+n)." },
+            "known_match": { "type": ["string", "null"], "description": "Declaration name if known/near_known." },
+            "evidence": { "type": ["string", "null"], "description": "The command/query run and its result, e.g. the grep line count." }
+          }
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_kind", "license"],
+      "properties": {
+        "source_kind": { "enum": ["hand_written", "mathlib_restatement", "physlib_restatement", "maxwell_lean_restatement", "benchmark", "synthetic_mutation", "generated"] },
+        "source_repo": { "type": ["string", "null"] },
+        "source_commit": { "type": ["string", "null"] },
+        "source_file": { "type": ["string", "null"] },
+        "source_line": { "type": ["integer", "null"], "minimum": 1 },
+        "declaration": { "type": ["string", "null"] },
+        "license": { "type": "string" },
+        "license_spdx": { "type": ["string", "null"] },
+        "notes": { "type": "string" }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["compiled", "check_file", "check_command", "sorry_free"],
+      "properties": {
+        "compiled": { "const": true, "description": "The gold solution (proof or refutation) compiles." },
+        "check_file": { "type": "string" },
+        "check_command": { "type": "string" },
+        "lean_version": { "type": "string" },
+        "mathlib_version": { "type": "string" },
+        "sorry_free": { "const": true },
+        "axioms": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

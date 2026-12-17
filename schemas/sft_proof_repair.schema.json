@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/lean-training-dataset/schemas/sft_proof_repair.schema.json",
+  "title": "SFT sample: proof repair (broken proof + Lean error -> fixed proof)",
+  "description": "One supervised sample: a true theorem, a broken proof, the VERBATIM Lean error produced by compiling the broken proof, and the fixed proof. The broken proof lives in scripts/verify/sft_proof_repair_broken/ and is expected to fail (or to emit a sorry warning); the fixed proof lives in scripts/verify/sft_proof_repair.lean and must compile.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "format", "split", "task", "provenance", "verification"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^sft-pr-[0-9]{6}$" },
+    "format": { "const": "proof_repair" },
+    "split": { "const": "sft" },
+    "task": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["theorem_statement", "broken_proof", "lean_error", "fixed_proof", "repair_kind"],
+      "properties": {
+        "theorem_statement": {
+          "type": "string",
+          "description": "The true theorem being proved, e.g. 'example (a b : ℕ) (h : a ∣ b) : a ∣ b * 2'."
+        },
+        "imports": { "type": "array", "items": { "type": "string" } },
+        "broken_proof": { "type": "string", "minLength": 1 },
+        "lean_error": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["message", "error_kind", "captured_from"],
+          "properties": {
+            "message": { "type": "string", "description": "Verbatim compiler output (error or warning) from compiling broken_proof." },
+            "error_kind": {
+              "enum": ["type_mismatch", "tactic_failure", "unknown_identifier", "sorry", "timeout", "deterministic_timeout", "other"],
+              "description": "'sorry' = compiled with a sorry warning (reward-0 case in RL)."
+            },
+            "captured_from": { "type": "string", "description": "Path of the captured log, e.g. logs/verify/pr001_wrong_dvd_lemma.log (regenerable via scripts/verify/verify.sh)." },
+            "exit_code": { "type": "integer" }
+          }
+        },
+        "fixed_proof": { "type": "string", "minLength": 1 },
+        "repair_kind": {
+          "enum": ["lemma_swap", "tactic_swap", "typo_fix", "sorry_elimination", "step_insertion", "other"],
+          "description": "What the repair changes."
+        },
+        "minimal_edit_note": { "type": "string", "description": "Human-readable description of the minimal fix." }
+      }
+    },
+    "difficulty": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "tier": { "enum": ["easy", "medium", "hard", "expert"] },
+        "tags": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_kind", "license"],
+      "properties": {
+        "source_kind": { "enum": ["hand_written", "mathlib_restatement", "physlib_restatement", "maxwell_lean_restatement", "benchmark", "synthetic_mutation"], "description": "Proof-repair samples are typically synthetic_mutation of a hand_written or restated source proof." },
+        "source_repo": { "type": ["string", "null"] },
+        "source_commit": { "type": ["string", "null"] },
+        "source_file": { "type": ["string", "null"] },
+        "source_line": { "type": ["integer", "null"], "minimum": 1 },
+        "declaration": { "type": ["string", "null"] },
+        "license": { "type": "string" },
+        "license_spdx": { "type": ["string", "null"] },
+        "notes": { "type": "string", "description": "For synthetic_mutation: id of the base sample and the mutation applied." }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["compiled", "check_file", "check_command", "sorry_free", "broken_check_file", "broken_expected_outcome"],
+      "properties": {
+        "compiled": { "const": true, "description": "The FIXED proof compiles." },
+        "check_file": { "type": "string", "description": "scripts/verify/sft_proof_repair.lean" },
+        "check_command": { "type": "string" },
+        "lean_version": { "type": "string" },
+        "mathlib_version": { "type": "string" },
+        "sorry_free": { "const": true, "description": "The FIXED proof has no sorry." },
+        "axioms": { "type": "array", "items": { "type": "string" } },
+        "broken_check_file": { "type": "string", "description": "scripts/verify/sft_proof_repair_broken/*.lean" },
+        "broken_expected_outcome": {
+          "enum": ["compile_error", "sorry_warning"],
+          "description": "What compiling the broken proof must produce (verified by verify.sh)."
+        }
+      }
+    }
+  }
+}

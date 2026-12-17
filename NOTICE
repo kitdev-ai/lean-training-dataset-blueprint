@@ -1,0 +1,44 @@
+Lean training dataset blueprint
+Copyright (c) 2026 The authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It contains Lean statements, dataset records and documentation that restate,
+reference or depend on the following third-party works. No source files of these
+projects are copied into this repository; restated theorem statements are recorded
+with their upstream declaration name, repository, commit and licence.
+
+1. Mathlib (mathlib4)
+   https://github.com/leanprover-community/mathlib4
+   v4.36.0, commit fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+   Licence: Apache-2.0
+   Used by: every Lean check file; restated lemmas in data/sft/examples
+   (Nat.Prime.dvd_mul, sub_nonpos_of_le, dvd_trans, exists_rat_btwn).
+
+2. Physlib
+   https://github.com/leanprover-community/physlib
+   commit 3a61c790632fbb863b1a9a0f42cb9ff83a46af4f (v4.36.0-183-g3a61c790)
+   Licence: Apache-2.0
+   Used by: scripts/physics (git dependency); 42 restated statements in
+   scripts/physics/PhysicsSeed and data/samples/physics.jsonl; data/sft/examples/sft-ph-000002.json
+   (Electromagnetism.ElectromagneticPotential.harmonicWaveX_isExtrema; its proof is
+   copied verbatim from Physlib, Apache-2.0).
+
+3. MaxwellLean (formalisation of Maxwell's 1865 equations)
+   https://github.com/kitdev-ai/maxwell-1865-lean
+   Licence: Apache-2.0 (declared by its owner for the public release)
+   Samples were built against the pre-release snapshot
+   646f7b91f8cd43c621903f5249804e76947c8c6b; the public repository is a single squashed
+   commit (pinned in scripts/physics/lakefile.toml once published).
+   Used by: scripts/physics (git dependency); 50 restated statements in
+   scripts/physics/PhysicsSeed and data/samples/physics.jsonl; data/sft/examples/sft-ph-000001.json.
+
+4. Third-party project metadata (docs/evidence/)
+   GitHub, Hugging Face and Zenodo API responses (repository and dataset metadata,
+   row counts, file listings). Factual metadata only; dataset-card description
+   excerpts and verbatim README copies were removed (see docs/evidence/README.md).
+
+Papers, benchmarks and datasets discussed in docs/ (LeanDojo, DeepSeek-Prover,
+Goedel-Prover, Kimina-Prover, Lean Workbook, miniF2F, ProofNet, PutnamBench,
+LeanConjecturer, VeriSoftBench, LPBench, FormalMATH, Herald and others) are cited by
+URL only; none of their data is included.

@@ -1,0 +1,3 @@
+2461 .gitattributes
+1087 README.md
+57908255 data/train-00000-of-00001.parquet

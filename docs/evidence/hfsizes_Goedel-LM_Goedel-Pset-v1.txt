@@ -1,0 +1,9 @@
+2461 .gitattributes
+58 LICENSE
+4555 README.md
+206936100 data/train-00000-of-00004.parquet
+206876344 data/train-00001-of-00004.parquet
+206705860 data/train-00002-of-00004.parquet
+206944306 data/train-00003-of-00004.parquet
+15787 dataset_plot.pdf
+165781 dataset_plot.png

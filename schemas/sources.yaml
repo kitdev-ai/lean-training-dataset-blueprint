@@ -1,0 +1,316 @@
+# Sources registry for the Lean training-dataset project.
+# Lane: audit. Generated 2026-12-17. See docs/audit.md for evidence, versions and caveats.
+# Conventions:
+#   role: one or more of sft | rl | eval | tooling
+#   licence: SPDX-ish string as verified on 2026-12-17; "UNVERIFIED" means no licence
+#            statement found or it could not be confirmed — do NOT redistribute/train on
+#            such sources until clarified (AGENTS.md rule on unclear licences).
+#   status: VERIFIED = checked by command (see docs/audit.md); CITED = from source docs.
+
+sources:
+  - id: mathlib4
+    name: Mathlib4
+    url: https://github.com/leanprover-community/mathlib4
+    version: "v4.37.0 (upstream latest, 2026-12-15); v4.36.0 local checkout"
+    licence: Apache-2.0
+    role: [sft, tooling]
+    type: library
+    notes: "Corpus for tracing, not a dataset. 175,356 theorem/lemma decls (grep proxy, v4.36.0 local)."
+
+  - id: physlib
+    name: Physlib (+ PhyslibAlpha, QuantumInfo)
+    url: https://github.com/leanprover-community/physlib
+    version: "local checkout 3a61c790 (toolchain v4.36.0)"
+    licence: Apache-2.0
+    role: [sft, tooling]
+    type: library
+    notes: "Physics corpus. Physlib 8,771 / PhyslibAlpha 11,534 / QuantumInfo 1,592 theorem-lemma decls (grep); 0 sorry in Physlib/."
+
+  - id: physlib-bench
+    name: physlib-bench
+    url: https://huggingface.co/datasets/jgalego/physlib-bench
+    version: "Physlib snapshot 511abd5 (2026-12-01), cutoff d630c36 (2026-10-02)"
+    licence: Apache-2.0
+    role: [eval]
+    type: benchmark
+    notes: "1,251 physics tasks, Lean v4.36.0-native, contamination-controlled. Never train on it."
+
+  - id: leandojo-benchmark-4
+    name: LeanDojo Benchmark 4 (Lean 4)
+    url: https://doi.org/10.5281/zenodo.8040109
+    version: "mathlib4 commit 29dcec074de168ac2bf835a77ef68bbe069194c5; Zenodo record 12740403"
+    licence: Apache-2.0 (bundled component licences)
+    role: [sft, rl, eval]
+    type: benchmark+training-data
+    notes: "118,517 train / 2,000 val / 2,000 test per subset (random, novel_premises). Verified by download+count. Use test split for eval only."
+
+  - id: leandojo
+    name: LeanDojo (toolkit v1)
+    url: https://github.com/lean-dojo/LeanDojo
+    version: "pushed 2026-12-17; repo toolchain v4.20.0"
+    licence: MIT
+    role: [tooling]
+    type: tooling
+    notes: "Tracing, REPL, ReProver; Lean 3 benchmark zenodo.8016385."
+
+  - id: leandojo-v2
+    name: LeanDojo-v2
+    url: https://github.com/lean-dojo/LeanDojo-v2
+    version: "pushed 2026-12-17"
+    licence: MIT
+    role: [tooling]
+    type: tooling
+    notes: "Tracing + SFTTrainer/GRPOTrainer/RetrievalTrainer; arXiv:2611.09048."
+
+  - id: leanconjecturer
+    name: LeanConjecturer
+    url: https://github.com/auto-res/LeanConjecturer
+    version: "pushed 2026-02-01; paper Lean v4.18.0-rc1"
+    licence: MIT
+    role: [tooling, rl]
+    type: tooling
+    notes: "Conjecture generation for RL problem sets; arXiv:2506.22005. Outputs include grpo_problem.jsonl."
+
+  - id: lpbench
+    name: LPBench
+    url: https://github.com/lp-bench/lp-bench
+    version: "repo pushed 2026-12-11; Lean 4.34.1 / Mathlib v4.34.1"
+    licence: UNVERIFIED (no LICENSE file found)
+    role: [eval]
+    type: benchmark
+    notes: "118 research-level problems (paper says 117). Eval-only until licence clarified."
+
+  - id: verisoftbench
+    name: VeriSoftBench
+    url: https://github.com/utopia-group/VeriSoftBench
+    url_dataset: https://huggingface.co/datasets/maxRyeery/VeriSoftBench
+    version: "repo pushed 2026-10-13; per-repo toolchains v4.8.0-rc1..v4.26.0+"
+    licence: MIT
+    role: [eval]
+    type: benchmark
+    notes: "500 software-verification tasks from 23 real-world Lean 4 repos; arXiv:2602.18307."
+
+  - id: lean-workbook
+    name: Lean-Workbook (InternLM)
+    url: https://huggingface.co/datasets/internlm/Lean-Workbook
+    version: "HF dataset; Lean v4.8.0-rc1"
+    licence: Apache-2.0
+    role: [sft, rl]
+    type: training-data
+    notes: "140,214 entries (57,321 lean_workbook + 82,893 lean_workbook_plus, verified); 12,823 with proofs. arXiv:2406.03847."
+
+  - id: lean-github
+    name: Lean-Github (InternLM)
+    url: https://huggingface.co/datasets/internlm/Lean-Github
+    version: "HF dataset; Lean version UNVERIFIED"
+    licence: Apache-2.0 (HF tag; underlying per-repo licences UNVERIFIED)
+    role: [sft]
+    type: training-data
+    notes: "218,866 rows (datasets-server) vs card claim 29K theorems — relation UNVERIFIED. arXiv:2407.17227."
+
+  - id: lean-workbook-therewillbecode
+    name: Lean Workbook (therewillbecode) — distinct artifact
+    url: https://github.com/therewillbecode/lean-workbook
+    version: "pushed 2024-02-23"
+    licence: MIT
+    role: []
+    type: exercises
+    notes: "Small exercise collection; NOT the InternLM Lean-Workbook."
+
+  - id: deepseek-prover-v1-dataset
+    name: DeepSeek-Prover-V1 synthetic dataset
+    url: https://huggingface.co/datasets/deepseek-ai/DeepSeek-Prover-V1
+    version: "27,503 rows (verified)"
+    licence: "other (deepseek-license)"
+    role: [sft]
+    type: training-data
+    notes: "Licence caution: custom DeepSeek license. Paper arXiv:2405.14333 (claims 8M statements; released subset is 27,503)."
+
+  - id: deepseek-prover-v1.5
+    name: DeepSeek-Prover-V1.5
+    url: https://github.com/deepseek-ai/DeepSeek-Prover-V1.5
+    version: "pushed 2024-08-16; mathlib4 submodule xinhjBrant/mathlib4@deepseek (version UNVERIFIED)"
+    licence: MIT (code) + DeepSeek Model License (weights)
+    role: [tooling, eval]
+    type: tooling
+    notes: "RLPAF + RMaxTS code; ships eval-format minif2f.jsonl / proofnet.jsonl. Training data NOT released. arXiv:2408.08152."
+
+  - id: deepseek-prover-v2
+    name: DeepSeek-Prover-V2 (+ ProverBench)
+    url: https://github.com/deepseek-ai/DeepSeek-Prover-V2
+    url_dataset: https://huggingface.co/datasets/deepseek-ai/DeepSeek-ProverBench
+    version: "ProverBench 325 rows (verified)"
+    licence: MIT (code) + DeepSeek Model License (weights); ProverBench licence UNVERIFIED (no HF tag)
+    role: [eval, tooling]
+    type: models+eval
+    notes: "Cold-start + GRPO method; models 7B/671B; RL/cold-start data NOT released. arXiv:2504.21801."
+
+  - id: goedel-pset-v1
+    name: Goedel-Pset-v1
+    url: https://huggingface.co/datasets/Goedel-LM/Goedel-Pset-v1
+    version: "1,732,594 rows (verified); 789.3 MB"
+    licence: UNVERIFIED (no HF licence tag)
+    role: [rl]
+    type: training-data(statements only)
+    notes: "Problem statements (problem_id, formal_statement, informal_statement); NO proofs. Do not train until licence clarified."
+
+  - id: goedel-lean-workbook-proofs
+    name: Goedel Lean-workbook-proofs
+    url: https://huggingface.co/datasets/Goedel-LM/Lean-workbook-proofs
+    version: "29,750 rows (verified)"
+    licence: MIT (LICENSE file content verified)
+    role: [sft]
+    type: training-data
+    notes: "Proofs Goedel-Prover-SFT found on Lean-Workbook. Goedel-Prover paper arXiv:2502.07640."
+
+  - id: goedel-prover-v2
+    name: Goedel-Prover-V2 (+ MathOlympiadBench)
+    url: https://github.com/Goedel-LM/Goedel-Prover-V2
+    url_dataset: https://huggingface.co/datasets/Goedel-LM/MathOlympiadBench
+    version: "MathOlympiadBench 360 problems (cited); models 8B/32B"
+    licence: "repo: UNVERIFIED (no LICENSE file); HF models + MathOlympiadBench: Apache-2.0 (verified)"
+    role: [eval, tooling]
+    type: models+eval
+    notes: "Expert iteration + RL + self-correction; training data not released; paper pending per README."
+
+  - id: kimina-prover
+    name: Kimina-Prover (Preview / project-numina)
+    url: https://github.com/MoonshotAI/Kimina-Prover-Preview
+    url_server: https://github.com/project-numina/kimina-lean-server
+    url_models: https://huggingface.co/project-numina
+    version: "repo pushed 2025-07-10; lean-server pushed 2026-01-11"
+    licence: "repo: UNVERIFIED (no LICENSE file); HF models Apache-2.0 (Distill/RL) / MIT (72B); lean-server MIT"
+    role: [tooling, eval]
+    type: models+tooling
+    notes: "RL training data NOT released. Released: distilled models, miniF2F-test rectification + solved-proofs zip (contents UNVERIFIED), Kimina Lean Server. arXiv:2504.11354."
+
+  - id: minif2f
+    name: miniF2F
+    url: https://github.com/openai/miniF2F
+    url_lean4: https://github.com/google-deepmind/miniF2F
+    url_updated: https://github.com/facebookresearch/miniF2F
+    version: "openai pushed 2023-08-16; deepmind fork pushed 2026-04-23"
+    licence: "openai: README states Lean=Apache, metamath=MIT (root NOASSERTION); deepmind fork Apache-2.0; facebookresearch MIT"
+    role: [eval]
+    type: benchmark
+    notes: "244 test + 244 valid (Lean). Prefer Lean 4 (deepmind fork or DSV1.5 jsonl) and Kimina's rectified statements. arXiv:2109.00110."
+
+  - id: proofnet
+    name: ProofNet
+    url: https://github.com/zhangir-azerbayev/ProofNet
+    url_lean4: https://huggingface.co/datasets/hoskinson-center/proofnet
+    version: "original repo is Lean 3 (371 examples, cited); Lean 4 ports: DSV1.5 proofnet.jsonl, hoskinson-center/proofnet (MIT, row count UNVERIFIED)"
+    licence: MIT
+    role: [eval]
+    type: benchmark
+    notes: "Undergraduate-level math. arXiv:2302.12433."
+
+  - id: putnambench
+    name: PutnamBench
+    url: https://github.com/trishullab/PutnamBench
+    version: "pushed 2026-12-08; Lean 4: 672 problems (cited)"
+    licence: "Apache-2.0 (lean4/LICENSE), MIT (coq/LICENSE) — verified per-language files; Isabelle Apache-2.0 per README (cited)"
+    role: [eval]
+    type: benchmark
+    notes: "Putnam 1962-2025. README asks not to publish found proofs (contamination). arXiv:2407.11214."
+
+  - id: formalmath
+    name: FormalMATH
+    url: https://github.com/Sphere-AI-Lab/FormalMATH-Bench
+    url_dataset: https://huggingface.co/SphereLab
+    version: "FormalMATH-All 5,560 rows; FormalMATH-Lite 425 rows (verified)"
+    licence: "GitHub Apache-2.0; HF datasets MIT (verified)"
+    role: [eval]
+    type: benchmark
+    notes: "arXiv:2505.02735 (EMNLP 2026 Findings)."
+
+  - id: herald
+    name: Herald
+    url: https://github.com/frenzymath/herald_translator
+    url_dataset: https://huggingface.co/datasets/FrenzyMath
+    version: "repo pushed 2025-06-12; Lean v4.11.0 (cited)"
+    licence: Apache-2.0 (repo + both datasets, verified)
+    role: [sft]
+    type: training-data
+    notes: "579,883 NL-FL statement pairs + 44,553 NL-FL proof pairs (verified). arXiv:2410.10878 (ICLR 2025)."
+
+  - id: lean-star
+    name: Lean-STaR
+    url: https://github.com/Lagooon/LeanSTaR
+    url_dataset: https://huggingface.co/datasets/ScalableMath
+    version: "code pushed 2024-09-19; datasets: base 84,669 rows / plus 61,082 rows (verified)"
+    licence: "UNVERIFIED (code repo has none; HF datasets untagged)"
+    role: [sft]
+    type: training-data
+    notes: "Thought-augmented tactic SFT + expert iteration. arXiv:2407.10040 (ICLR 2025)."
+
+  - id: internlm-math-stepprover
+    name: InternLM-Math / StepProver
+    url: https://github.com/InternLM/InternLM-Math
+    url_models: https://huggingface.co/internlm
+    version: "repo pushed 2024-10-22"
+    licence: Apache-2.0
+    role: [sft, rl]
+    type: models+method+datasets
+    notes: "StepProver 7B + critic; expert iteration >20,000 CPU-days; 14k proofs found in Lean-Workbook. arXiv:2402.06332, 2407.17227, 2410.15700."
+
+  # --- RL methods / papers (no dataset unless noted) ---
+  - id: grpo-deepseekmath
+    name: GRPO (DeepSeekMath)
+    url: https://arxiv.org/abs/2402.03300
+    licence: open paper
+    role: [rl]
+    type: paper
+    notes: "Origin of GRPO (Shao et al. 2024)."
+
+  - id: expert-iteration-curriculum
+    name: Formal Mathematics Statement Curriculum Learning (expert iteration)
+    url: https://arxiv.org/abs/2202.01344
+    licence: open paper
+    role: [rl]
+    type: paper
+    notes: "Polu et al. 2022 — expert iteration in formal math."
+
+  - id: alphaproof
+    name: AlphaProof (closed)
+    url: https://www.nature.com/articles/s41586-025-09833-y
+    licence: closed (no code/data release stated)
+    role: [rl]
+    type: paper
+    notes: "Nature 651:607-613 (2026). Method reference only: AlphaZero-style RL + test-time RL on ~80M auto-formalized problems."
+
+  - id: rewarding-unlikely
+    name: Rewarding the Unlikely (GRPO rank-bias fix)
+    url: https://github.com/AndreHe02/rewarding-unlikely-release
+    url_paper: https://arxiv.org/abs/2506.02355
+    version: "repo pushed 2025-06-10"
+    licence: Apache-2.0
+    role: [rl, tooling]
+    type: open-code
+    notes: "verl-based GRPO recipe with unlikeliness reward; competitive with DSV1.5-RL on miniF2F. Best open RL starting point."
+
+  - id: leanabell-prover
+    name: Leanabell-Prover / V2
+    url: https://arxiv.org/abs/2504.06122
+    url_v2: https://arxiv.org/abs/2507.08649
+    licence: UNVERIFIED (data 'will be released' per paper)
+    role: [rl]
+    type: paper
+    notes: "GRPO with Lean-compiler outcome rewards; V2 verifier-integrated."
+
+  - id: stepfun-prover
+    name: StepFun-Prover Preview
+    url: https://arxiv.org/abs/2507.20199
+    licence: UNVERIFIED
+    role: [rl]
+    type: paper
+    notes: "Tool-integrated RL rollouts with Lean REPL feedback; GRPO w/o KL; 70.0% pass@1 miniF2F."
+
+  - id: goedel-prover-v1
+    name: Goedel-Prover (V1 code/models)
+    url: https://github.com/Goedel-LM/Goedel-Prover
+    version: "pushed 2025-04-04"
+    licence: MIT
+    role: [tooling]
+    type: tooling
+    notes: "Iterative expert-iteration prover training; arXiv:2502.07640."

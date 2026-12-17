@@ -1,0 +1,44 @@
+name: build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  no-sorry:
+    name: no sorry in the training library
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check PhysicsSeed for sorry/admit (comments and strings ignored)
+        run: python3 scripts/ci/check_no_sorry.py scripts/physics/PhysicsSeed scripts/physics/PhysicsSeed.lean
+      - name: Separation policy (conjecture files must be marked NOT training data)
+        run: bash scripts/physics/check-no-sorry.sh
+      - name: Validate sample records against the schemas
+        run: |
+          python3 -m pip install --quiet jsonschema
+          python3 scripts/validate_samples.py
+
+  lean:
+    name: lake build
+    runs-on: ubuntu-latest
+    needs: no-sorry
+    steps:
+      - uses: actions/checkout@v4
+      # Installs elan + the toolchain from lean-toolchain, runs `lake exe cache get`
+      # (Mathlib build cache) and `lake build` in scripts/physics.
+      - uses: leanprover/lean-action@v1.7.1
+        with:
+          lake-package-directory: scripts/physics
+          auto-config: "false"
+          use-mathlib-cache: "true"
+          build: "true"
+      - name: Build the conjecture library (sorry warnings expected, errors fail)
+        working-directory: scripts/physics
+        run: lake build PhysicsConjectures
+      - name: Compile every dataset sample check file
+        run: bash scripts/verify/verify.sh

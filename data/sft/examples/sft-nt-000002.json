@@ -1,0 +1,63 @@
+{
+  "id": "sft-nt-000002",
+  "format": "next_tactic",
+  "split": "sft",
+  "task": {
+    "context_lean": "example : ∀ (a b : ℕ), a < b → b ≤ a → False := by",
+    "proof_state": {
+      "hypotheses": [
+        {
+          "name": "a",
+          "type": "ℕ"
+        },
+        {
+          "name": "b",
+          "type": "ℕ"
+        },
+        {
+          "name": "h₁",
+          "type": "a < b"
+        },
+        {
+          "name": "h₂",
+          "type": "b ≤ a"
+        }
+      ],
+      "goal": "False",
+      "number_of_goals": 1
+    },
+    "script_before": [
+      "intro a b h₁ h₂"
+    ],
+    "step_index": 2,
+    "gold_tactic": "exact Nat.not_le_of_lt h₁ h₂",
+    "state_capture": "by_construction"
+  },
+  "difficulty": {
+    "tier": "easy",
+    "tags": [
+      "order",
+      "contradiction"
+    ]
+  },
+  "provenance": {
+    "source_kind": "hand_written",
+    "source_repo": null,
+    "source_commit": null,
+    "source_file": null,
+    "source_line": null,
+    "declaration": null,
+    "license": "Apache-2.0 (this repository, see LICENSE); written for this dataset; uses Mathlib (Apache-2.0)",
+    "license_spdx": "Apache-2.0"
+  },
+  "verification": {
+    "compiled": true,
+    "check_file": "scripts/verify/sft_next_tactic.lean",
+    "check_command": "lake env lean ../verify/sft_next_tactic.lean  (cwd scripts/physics, after `lake exe cache get && lake build`)",
+    "lean_version": "4.36.0",
+    "mathlib_version": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "sorry_free": true,
+    "axioms": [],
+    "state_check_file": "scripts/verify/sft_next_tactic.lean"
+  }
+}

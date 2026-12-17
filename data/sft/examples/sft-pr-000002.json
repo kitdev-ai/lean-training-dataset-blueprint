@@ -1,0 +1,55 @@
+{
+  "id": "sft-pr-000002",
+  "format": "proof_repair",
+  "split": "sft",
+  "task": {
+    "theorem_statement": "example (n : ℕ) : 2 ∣ n ^ 2 + n",
+    "imports": [
+      "Mathlib.Tactic"
+    ],
+    "broken_proof": "by\n  sorry",
+    "lean_error": {
+      "message": "warning: declaration uses `sorry`",
+      "error_kind": "sorry",
+      "captured_from": "logs/verify/pr002_sorry.log",
+      "exit_code": 0
+    },
+    "fixed_proof": "by\n  have h : n ^ 2 + n = n * (n + 1) := by ring\n  rw [h]\n  exact Nat.two_dvd_mul_add_one n",
+    "repair_kind": "sorry_elimination",
+    "minimal_edit_note": "Replace `sorry` with: factor n²+n = n*(n+1) (ring), then Mathlib's Nat.two_dvd_mul_add_one : 2 ∣ k * (k + 1)."
+  },
+  "difficulty": {
+    "tier": "medium",
+    "tags": [
+      "divisibility",
+      "parity",
+      "sorry_elimination"
+    ]
+  },
+  "provenance": {
+    "source_kind": "synthetic_mutation",
+    "source_repo": null,
+    "source_commit": null,
+    "source_file": null,
+    "source_line": null,
+    "declaration": null,
+    "license": "Apache-2.0 (this repository, see LICENSE); written for this dataset; uses Mathlib (Apache-2.0)",
+    "license_spdx": "Apache-2.0",
+    "notes": "Mutation: sorry inserted into the hand-written proof of 2 ∣ n²+n. Same theorem as rl-000002 (different split; see contamination note in docs/sft_rl.md)."
+  },
+  "verification": {
+    "compiled": true,
+    "check_file": "scripts/verify/sft_proof_repair.lean",
+    "check_command": "lake env lean ../verify/sft_proof_repair.lean  (cwd scripts/physics, after `lake exe cache get && lake build`)",
+    "lean_version": "4.36.0",
+    "mathlib_version": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "sorry_free": true,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "broken_check_file": "scripts/verify/sft_proof_repair_broken/pr002_sorry.lean",
+    "broken_expected_outcome": "sorry_warning"
+  }
+}

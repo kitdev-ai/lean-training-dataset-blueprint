@@ -1,0 +1,43 @@
+{
+  "id": "sft-tp-000001",
+  "format": "theorem_proving",
+  "split": "sft",
+  "task": {
+    "statement_lean": "theorem sample_odd_sq_odd {n : ℕ} (h : Odd n) : Odd (n ^ 2)",
+    "statement_informal": "The square of an odd natural number is odd.",
+    "imports": [
+      "Mathlib.Tactic"
+    ],
+    "gold_proof": "by\n  rcases h with ⟨k, rfl⟩\n  use 2 * k ^ 2 + 2 * k\n  ring",
+    "gold_proof_kind": "tactic"
+  },
+  "difficulty": {
+    "tier": "easy",
+    "tags": [
+      "number_theory",
+      "parity"
+    ],
+    "proof_length_tokens_estimate": 45
+  },
+  "provenance": {
+    "source_kind": "hand_written",
+    "source_repo": null,
+    "source_commit": null,
+    "source_file": null,
+    "source_line": null,
+    "declaration": null,
+    "license": "Apache-2.0 (this repository, see LICENSE); written for this dataset; uses Mathlib (Apache-2.0)",
+    "license_spdx": "Apache-2.0"
+  },
+  "verification": {
+    "compiled": true,
+    "check_file": "scripts/verify/sft_theorem_proving.lean",
+    "check_command": "lake env lean ../verify/sft_theorem_proving.lean  (cwd scripts/physics, after `lake exe cache get && lake build`)",
+    "lean_version": "4.36.0",
+    "mathlib_version": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "sorry_free": true,
+    "axioms": [
+      "propext"
+    ]
+  }
+}

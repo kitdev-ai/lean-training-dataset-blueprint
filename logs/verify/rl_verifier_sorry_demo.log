@@ -1,0 +1,3 @@
+../verify/rl_verifier_sorry_demo.lean:15:8: warning: declaration uses `sorry`
+'rl_sorry_demo' depends on axioms: [propext, sorryAx]
+'rl_no_sorry_example' depends on axioms: [propext, Classical.choice, Quot.sound]

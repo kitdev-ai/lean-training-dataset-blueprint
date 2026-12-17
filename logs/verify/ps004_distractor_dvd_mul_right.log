@@ -1,0 +1,6 @@
+../verify/sft_premise_selection_negative/ps004_distractor_dvd_mul_right.lean:3:56: error: Type mismatch
+  dvd_mul_right a c
+has type
+  a ∣ a * c
+but is expected to have type
+  a ∣ c

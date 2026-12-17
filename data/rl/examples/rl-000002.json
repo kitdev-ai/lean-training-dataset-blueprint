@@ -1,0 +1,76 @@
+{
+  "id": "rl-000002",
+  "format": "rl_task",
+  "split": "rl",
+  "task": {
+    "task_type": "conjecture_generation",
+    "prompt": "Conjecture: ∀ n : ℕ, 2 ∣ n ^ 2 + n. Decide whether this conjecture is provable or refutable; if provable, submit a Lean proof.",
+    "statement_lean": "theorem conjecture : ∀ n : ℕ, 2 ∣ n ^ 2 + n",
+    "imports": [
+      "Mathlib.Tactic"
+    ],
+    "output_format": "lean_declaration"
+  },
+  "reward": {
+    "verifier": "lean_compile_no_sorry",
+    "binary": true,
+    "sorry_check": "print_axioms_sorryAx",
+    "timeout_s": 120,
+    "memory_limit_mb": 8192,
+    "partial_credit": {
+      "enabled": false,
+      "components": []
+    },
+    "disproof_reward": null
+  },
+  "curriculum": {
+    "tier": 1,
+    "prereq_tiers": [],
+    "estimated_pass_rate_baseline": null,
+    "tags": [
+      "number_theory",
+      "parity",
+      "divisibility"
+    ]
+  },
+  "conjecture": {
+    "generated_statement_lean": "∀ n : ℕ, 2 ∣ n ^ 2 + n",
+    "ground_truth": {
+      "provable": true,
+      "gold_proof": "by\n  have h : n ^ 2 + n = n * (n + 1) := by ring\n  rw [h]\n  exact Nat.two_dvd_mul_add_one n",
+      "negation_proof": null,
+      "counterexample": null
+    },
+    "novelty_check": {
+      "method": "exact_source_grep",
+      "mathlib_version": "v4.36.0",
+      "result": "near_known",
+      "known_match": "Nat.two_dvd_mul_add_one",
+      "evidence": "grep -rn 'two_dvd_mul_add_one' <mathlib>/Mathlib --include='*.lean' | wc -l  ->  7 (run 2026-12-17). Mathlib has 2 ∣ k * (k + 1) (Mathlib/Algebra/Ring/Parity.lean:347); the conjecture is one ring-rewrite away (n²+n = n*(n+1)). Kept as a curriculum example of why novelty gating matters: near-duplicates teach little."
+    }
+  },
+  "provenance": {
+    "source_kind": "hand_written",
+    "source_repo": null,
+    "source_commit": null,
+    "source_file": null,
+    "source_line": null,
+    "declaration": null,
+    "license": "Apache-2.0 (this repository, see LICENSE); written for this dataset; uses Mathlib (Apache-2.0)",
+    "license_spdx": "Apache-2.0",
+    "notes": "Standard parity fact; used here to exercise the near_known novelty path."
+  },
+  "verification": {
+    "compiled": true,
+    "check_file": "scripts/verify/rl_conjecture.lean",
+    "check_command": "lake env lean ../verify/rl_conjecture.lean  (cwd scripts/physics, after `lake exe cache get && lake build`)",
+    "lean_version": "4.36.0",
+    "mathlib_version": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "sorry_free": true,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+'rl_euler_poly_false' depends on axioms: [propext]
+'rl_n2pn_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'rl_euler_poly_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+  wall=8.34s maxrss=2980972kB

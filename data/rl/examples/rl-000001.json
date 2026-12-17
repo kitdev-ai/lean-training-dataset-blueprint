@@ -1,0 +1,82 @@
+{
+  "id": "rl-000001",
+  "format": "rl_task",
+  "split": "rl",
+  "task": {
+    "task_type": "conjecture_generation",
+    "prompt": "Conjecture: ∀ n : ℕ, Nat.Prime (n ^ 2 + n + 41)  (Euler's polynomial). Decide whether this conjecture is provable or refutable. If refutable, submit either a Lean proof of its negation or a concrete counterexample witness with a Lean-verified refutation.",
+    "statement_lean": "theorem conjecture : ∀ n : ℕ, Nat.Prime (n ^ 2 + n + 41)",
+    "imports": [
+      "Mathlib.Tactic"
+    ],
+    "output_format": "counterexample_and_proof"
+  },
+  "reward": {
+    "verifier": "lean_compile_no_sorry",
+    "binary": true,
+    "sorry_check": "print_axioms_sorryAx",
+    "timeout_s": 120,
+    "memory_limit_mb": 8192,
+    "partial_credit": {
+      "enabled": false,
+      "components": []
+    },
+    "disproof_reward": {
+      "method": "prove_negation",
+      "counterexample_check": "¬ Nat.Prime (w ^ 2 + w + 41) for the submitted witness w, checked by norm_num"
+    }
+  },
+  "curriculum": {
+    "tier": 2,
+    "prereq_tiers": [
+      1
+    ],
+    "estimated_pass_rate_baseline": null,
+    "tags": [
+      "number_theory",
+      "primality",
+      "disproof"
+    ]
+  },
+  "conjecture": {
+    "generated_statement_lean": "∀ n : ℕ, Nat.Prime (n ^ 2 + n + 41)",
+    "ground_truth": {
+      "provable": false,
+      "gold_proof": null,
+      "negation_proof": "by\n  intro h\n  have h40 : Nat.Prime (40 ^ 2 + 40 + 41) := h 40\n  have hcast : 40 ^ 2 + 40 + 41 = 1681 := by norm_num\n  rw [hcast] at h40\n  have hnp : ¬ Nat.Prime 1681 := by norm_num\n  exact hnp h40",
+      "counterexample": {
+        "witness_lean": "40",
+        "refutation_lean": "have hcast : 40 ^ 2 + 40 + 41 = 1681 := by norm_num\nhave hnp : ¬ Nat.Prime 1681 := by norm_num"
+      }
+    },
+    "novelty_check": {
+      "method": "exact_source_grep",
+      "mathlib_version": "v4.36.0",
+      "result": "novel",
+      "known_match": null,
+      "evidence": "grep -rn 'n \\^ 2 + n + 41' <mathlib>/Mathlib --include='*.lean' | wc -l  ->  0 (run 2026-12-17 against Mathlib v4.36.0 rev fc4f59e5). Recall-limited: literal pattern only; name-normalised/embedding search planned (docs/sft_rl.md §5.4)."
+    }
+  },
+  "provenance": {
+    "source_kind": "hand_written",
+    "source_repo": null,
+    "source_commit": null,
+    "source_file": null,
+    "source_line": null,
+    "declaration": null,
+    "license": "Apache-2.0 (this repository, see LICENSE); written for this dataset; uses Mathlib (Apache-2.0)",
+    "license_spdx": "Apache-2.0",
+    "notes": "Euler's polynomial n²+n+41 is prime for n < 40 and composite at n = 40 (1681 = 41²); the counterexample is Lean-verified below."
+  },
+  "verification": {
+    "compiled": true,
+    "check_file": "scripts/verify/rl_conjecture.lean",
+    "check_command": "lake env lean ../verify/rl_conjecture.lean  (cwd scripts/physics, after `lake exe cache get && lake build`)",
+    "lean_version": "4.36.0",
+    "mathlib_version": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "sorry_free": true,
+    "axioms": [
+      "propext"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+../verify/sft_proof_repair_broken/pr004_unknown_lemma.lean:6:6: error(lean.unknownIdentifier): Unknown constant `Nat.add_zer`
+../verify/sft_proof_repair_broken/pr004_unknown_lemma.lean:5:31: error: unsolved goals
+n : ℕ
+⊢ n + 0 = n

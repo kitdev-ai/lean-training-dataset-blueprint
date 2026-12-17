@@ -1,0 +1,53 @@
+{
+  "id": "sft-af-000003",
+  "format": "autoformalisation",
+  "split": "sft",
+  "task": {
+    "direction": "informal_to_formal",
+    "informal_statement": "Between any two real numbers a < b there is a rational number q with a < q < b. (density of the rationals in the reals)",
+    "informal_source": {
+      "kind": "hand_written",
+      "reference": "standard analysis fact; formalisation cites Mathlib's exists_rat_btwn"
+    },
+    "formal_statement_lean": "theorem sample_rat_dense {a b : ℝ} (h : a < b) : ∃ q : ℚ, a < q ∧ (q : ℝ) < b",
+    "imports": [
+      "Mathlib.Tactic"
+    ],
+    "gold_proof": "exists_rat_btwn h",
+    "fidelity": {
+      "semantic_check": "llm_judged",
+      "notes": "Agent-translated; formal side compiles and is proved. Coercion (q : ℝ) made explicit in the statement; Mathlib's exists_rat_btwn states the same with implicit coercion."
+    }
+  },
+  "difficulty": {
+    "tier": "medium",
+    "tags": [
+      "real_analysis",
+      "density",
+      "coercion"
+    ]
+  },
+  "provenance": {
+    "source_kind": "mathlib_restatement",
+    "source_repo": "https://github.com/leanprover-community/mathlib4",
+    "source_commit": "v4.36.0",
+    "source_file": "Mathlib/Algebra/Order/Archimedean/Basic.lean",
+    "source_line": 372,
+    "declaration": "exists_rat_btwn",
+    "license": "Apache-2.0",
+    "license_spdx": "Apache-2.0"
+  },
+  "verification": {
+    "compiled": true,
+    "check_file": "scripts/verify/sft_autoformalisation.lean",
+    "check_command": "lake env lean ../verify/sft_autoformalisation.lean  (cwd scripts/physics, after `lake exe cache get && lake build`)",
+    "lean_version": "4.36.0",
+    "mathlib_version": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "sorry_free": true,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

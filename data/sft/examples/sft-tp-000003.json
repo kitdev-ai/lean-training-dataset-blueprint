@@ -1,0 +1,47 @@
+{
+  "id": "sft-tp-000003",
+  "format": "theorem_proving",
+  "split": "sft",
+  "task": {
+    "statement_lean": "theorem sample_prime_dvd_mul {p m n : ℕ} (hp : p.Prime) :\n    p ∣ m * n ↔ p ∣ m ∨ p ∣ n",
+    "statement_informal": "A prime divides a product iff it divides one of the factors (Euclid's lemma).",
+    "imports": [
+      "Mathlib.Tactic"
+    ],
+    "gold_proof": "Nat.Prime.dvd_mul hp",
+    "gold_proof_kind": "term"
+  },
+  "difficulty": {
+    "tier": "easy",
+    "tags": [
+      "number_theory",
+      "primes",
+      "euclid_lemma"
+    ],
+    "proof_length_tokens_estimate": 30
+  },
+  "provenance": {
+    "source_kind": "mathlib_restatement",
+    "source_repo": "https://github.com/leanprover-community/mathlib4",
+    "source_commit": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "source_file": "Mathlib/Data/Nat/Prime/Defs.lean",
+    "source_line": 428,
+    "declaration": "Nat.Prime.dvd_mul",
+    "license": "Apache-2.0",
+    "license_spdx": "Apache-2.0",
+    "notes": "Restatement; the gold proof is the Mathlib declaration itself. Line 428 is the `alias ⟨Prime.dvd_or_dvd, _⟩ := Prime.dvd_mul` reference; the declaration lives in the same file."
+  },
+  "verification": {
+    "compiled": true,
+    "check_file": "scripts/verify/sft_theorem_proving.lean",
+    "check_command": "lake env lean ../verify/sft_theorem_proving.lean  (cwd scripts/physics, after `lake exe cache get && lake build`)",
+    "lean_version": "4.36.0",
+    "mathlib_version": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "sorry_free": true,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

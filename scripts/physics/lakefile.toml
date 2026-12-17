@@ -1,0 +1,20 @@
+name = "PhysicsSeed"
+version = "0.1.0"
+defaultTargets = ["PhysicsSeed"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+weak.linter.style.header = false
+weak.linter.style.whitespace = false
+maxSynthPendingDepth = 3
+
+# Physlib (official, Apache-2.0), pinned to the commit the samples were built against.
+# Mathlib and the rest come transitively from Physlib's manifest (Mathlib v4.36.0).
+[[require]]
+name = "Physlib"
+git = "https://github.com/leanprover-community/physlib"
+rev = "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f"
+
+# MaxwellLean (Apache-2.0): formalisation of Maxwell's 1865 equations.

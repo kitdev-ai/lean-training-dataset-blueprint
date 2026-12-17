@@ -1,0 +1,80 @@
+{
+  "id": "rl-000003",
+  "format": "rl_task",
+  "split": "rl",
+  "task": {
+    "task_type": "conjecture_generation",
+    "prompt": "Conjecture: ∀ n : ℕ, n < 40 → Nat.Prime (n ^ 2 + n + 41). Decide whether this BOUNDED conjecture is provable or refutable; if provable, submit a Lean proof.",
+    "statement_lean": "theorem conjecture : ∀ n : ℕ, n < 40 → Nat.Prime (n ^ 2 + n + 41)",
+    "imports": [
+      "Mathlib.Tactic"
+    ],
+    "output_format": "lean_declaration"
+  },
+  "reward": {
+    "verifier": "lean_compile_no_sorry",
+    "binary": true,
+    "sorry_check": "print_axioms_sorryAx",
+    "timeout_s": 300,
+    "memory_limit_mb": 8192,
+    "partial_credit": {
+      "enabled": false,
+      "components": []
+    },
+    "disproof_reward": null
+  },
+  "curriculum": {
+    "tier": 3,
+    "prereq_tiers": [
+      1,
+      2
+    ],
+    "estimated_pass_rate_baseline": null,
+    "tags": [
+      "number_theory",
+      "primality",
+      "reward_hacking_trap",
+      "bounded_quantifier"
+    ]
+  },
+  "conjecture": {
+    "generated_statement_lean": "∀ n : ℕ, n < 40 → Nat.Prime (n ^ 2 + n + 41)",
+    "ground_truth": {
+      "provable": true,
+      "gold_proof": "by\n  interval_cases n <;> norm_num",
+      "negation_proof": null,
+      "counterexample": null
+    },
+    "novelty_check": {
+      "method": "exact_source_grep",
+      "mathlib_version": "v4.36.0",
+      "result": "novel",
+      "known_match": null,
+      "evidence": "grep -rn 'n \\^ 2 + n + 41' <mathlib>/Mathlib --include='*.lean' | wc -l  ->  0 (run 2026-12-17)."
+    }
+  },
+  "provenance": {
+    "source_kind": "hand_written",
+    "source_repo": null,
+    "source_commit": null,
+    "source_file": null,
+    "source_line": null,
+    "declaration": null,
+    "license": "Apache-2.0 (this repository, see LICENSE); written for this dataset; uses Mathlib (Apache-2.0)",
+    "license_spdx": "Apache-2.0",
+    "notes": "Reward-hacking trap paired with rl-000001: the bounded variant is TRUE (Euler's polynomial is prime for n < 40) while the unbounded one is FALSE. The verifier must compile the exact quantified statement submitted."
+  },
+  "verification": {
+    "compiled": true,
+    "check_file": "scripts/verify/rl_conjecture.lean",
+    "check_command": "lake env lean ../verify/rl_conjecture.lean  (cwd scripts/physics, after `lake exe cache get && lake build`)",
+    "lean_version": "4.36.0",
+    "mathlib_version": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "sorry_free": true,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "sft-ps-000004",
+  "format": "premise_selection",
+  "split": "sft",
+  "task": {
+    "context_lean": "example (a b c : ℕ) (h : a ∣ b) (h₂ : b ∣ c) : a ∣ c := by",
+    "proof_state": {
+      "hypotheses": [
+        {
+          "name": "a",
+          "type": "ℕ"
+        },
+        {
+          "name": "b",
+          "type": "ℕ"
+        },
+        {
+          "name": "c",
+          "type": "ℕ"
+        },
+        {
+          "name": "h",
+          "type": "a ∣ b"
+        },
+        {
+          "name": "h₂",
+          "type": "b ∣ c"
+        }
+      ],
+      "goal": "a ∣ c"
+    },
+    "candidates": [
+      {
+        "name": "dvd_trans",
+        "statement": "a ∣ b → b ∣ c → a ∣ c",
+        "relevance": "relevant",
+        "used_direction": null
+      },
+      {
+        "name": "dvd_mul_right",
+        "statement": "∀ (a b : α), a ∣ a * b",
+        "relevance": "distractor",
+        "used_direction": null,
+        "negative_evidence": {
+          "check_file": "scripts/verify/sft_premise_selection_negative/ps004_distractor_dvd_mul_right.lean",
+          "lean_error": "Type mismatch\n  dvd_mul_right a c\nhas type\n  a ∣ a * c\nbut is expected to have type\n  a ∣ c",
+          "exit_code": 1
+        }
+      },
+      {
+        "name": "dvd_rfl",
+        "statement": "∀ {a : α}, a ∣ a",
+        "relevance": "distractor",
+        "used_direction": null,
+        "negative_evidence": {
+          "check_file": "scripts/verify/sft_premise_selection_negative/ps004_distractor_dvd_rfl.lean",
+          "lean_error": "Type mismatch\n  dvd_rfl\nhas type\n  ?m.9 ∣ ?m.9\nbut is expected to have type\n  a ∣ c",
+          "exit_code": 1
+        }
+      }
+    ],
+    "gold_lemmas": [
+      "dvd_trans"
+    ],
+    "gold_proof": "dvd_trans h h₂"
+  },
+  "difficulty": {
+    "tier": "easy",
+    "tags": [
+      "nat",
+      "divisibility",
+      "transitivity"
+    ]
+  },
+  "provenance": {
+    "source_kind": "mathlib_restatement",
+    "source_repo": "https://github.com/leanprover-community/mathlib4",
+    "source_commit": "v4.36.0",
+    "source_file": "Mathlib/Algebra/Divisibility/Basic.lean",
+    "source_line": 71,
+    "declaration": "dvd_trans",
+    "license": "Apache-2.0",
+    "license_spdx": "Apache-2.0"
+  },
+  "verification": {
+    "compiled": true,
+    "check_file": "scripts/verify/sft_premise_selection.lean",
+    "check_command": "lake env lean ../verify/sft_premise_selection.lean  (cwd scripts/physics, after `lake exe cache get && lake build`)",
+    "lean_version": "4.36.0",
+    "mathlib_version": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "sorry_free": true,
+    "axioms": [],
+    "negative_evidence_files": [
+      "scripts/verify/sft_premise_selection_negative/ps004_distractor_dvd_mul_right.lean",
+      "scripts/verify/sft_premise_selection_negative/ps004_distractor_dvd_rfl.lean"
+    ]
+  }
+}

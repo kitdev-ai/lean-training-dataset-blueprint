@@ -1,0 +1,52 @@
+{
+  "id": "eval-000001",
+  "format": "eval",
+  "split": "eval",
+  "task": {
+    "prompt": "Prove: for every natural number n, n² + n + 1 is odd.",
+    "statement_lean": "theorem eval_sample_odd (n : ℕ) : Odd (n ^ 2 + n + 1)",
+    "imports": [
+      "Mathlib.Tactic"
+    ],
+    "reference_solution": "by\n  have h : Even (n ^ 2 + n) := by\n    rw [even_iff_two_dvd]\n    have hf : n ^ 2 + n = n * (n + 1) := by ring\n    rw [hf]\n    exact Nat.two_dvd_mul_add_one n\n  rcases h with ⟨m, hm⟩\n  use m\n  omega",
+    "output_format": "lean_declaration"
+  },
+  "benchmark": null,
+  "provenance": {
+    "source_kind": "hand_written",
+    "source_repo": null,
+    "source_commit": null,
+    "source_file": null,
+    "source_line": null,
+    "declaration": null,
+    "license": "Apache-2.0 (this repository, see LICENSE); written for this dataset; uses Mathlib (Apache-2.0)",
+    "license_spdx": "Apache-2.0",
+    "notes": "Hand-written eval item; held out from data/sft and data/rl."
+  },
+  "contamination": {
+    "in_sft": false,
+    "in_rl": false,
+    "checked_by": "grep of statement_lean and reference-solution lemma pattern over data/sft and data/rl at record time (see docs/sft_rl.md §7); shares the key lemma Nat.two_dvd_mul_add_one with rl-000002 but the statements differ",
+    "checked_at": "2026-12-17",
+    "near_duplicate_of": "rl-000002 (lemma-level overlap only; statements distinct)"
+  },
+  "evaluation": {
+    "metric": "pass@1",
+    "k": null,
+    "timeout_s": 120,
+    "verifier": "lean_compile_no_sorry"
+  },
+  "verification": {
+    "compiled": true,
+    "check_file": "scripts/verify/eval_sample.lean",
+    "check_command": "lake env lean ../verify/eval_sample.lean  (cwd scripts/physics, after `lake exe cache get && lake build`)",
+    "lean_version": "4.36.0",
+    "mathlib_version": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "sorry_free": true,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

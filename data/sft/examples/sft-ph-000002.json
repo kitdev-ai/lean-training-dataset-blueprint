@@ -1,0 +1,52 @@
+{
+  "id": "sft-ph-000002",
+  "format": "physics",
+  "split": "sft",
+  "task": {
+    "statement_lean": "lemma sample_ph002_harmonicWaveX_isExtrema {d : ℕ} (𝓕 : FreeSpace) (k : ℝ) (hk : k ≠ 0)\n    (E₀ : Fin d → ℝ) (φ : Fin d → ℝ) :\n    IsExtrema 𝓕 (harmonicWaveX 𝓕 k E₀ φ) 0",
+    "statement_informal": "A monochromatic harmonic electromagnetic wave travelling in the x-direction in free space (general dimension d) satisfies Maxwell's equations in vacuum: it is an extrema of the field dynamics with zero current density.",
+    "imports": [
+      "Physlib.Electromagnetism.Vacuum.HarmonicWave",
+      "Mathlib.Tactic"
+    ],
+    "gold_proof": "by\n  rw [isExtrema_iff_gauss_ampere_magneticFieldMatrix]\n  intro t x\n  apply And.intro\n  /- Gauss's law -/\n  · simp\n    rw [harmonicWaveX_div_electricField_eq_zero 𝓕 k hk E₀ φ t x]\n  /- Ampère's law -/\n  · intro i\n    rw [Fin.sum_univ_succ]\n    conv_rhs =>\n      enter [1, 2, 2, i]\n      rw [harmonicWaveX_magneticFieldMatrix_space_deriv_succ _ _ hk]\n    simp\n    rcases Fin.eq_zero_or_eq_succ i with rfl | ⟨i, rfl⟩\n    · simp\n      rw [← Time.deriv_euclid]\n      conv_lhs =>\n        enter [1, t]\n        rw [harmonicWaveX_electricField_zero 𝓕 k E₀]\n      simp only [Time.deriv_const]\n      exact electricField_differentiable_time (harmonicWaveX_contDiff 2 𝓕 k E₀ φ) x\n    rw [harmonicWaveX_magneticFieldMatrix_zero_succ_space_deriv_zero _ k hk]\n    rw [← Time.deriv_euclid]\n    rw [harmonicWaveX_electricField_succ_time_deriv _ _ hk]\n    field_simp\n    simp [𝓕.c_sq]\n    field_simp\n    tauto\n    exact electricField_differentiable_time (harmonicWaveX_contDiff 2 𝓕 k E₀ φ) x\n  · apply harmonicWaveX_contDiff\n  · change ContDiff ℝ _ (fun _ => 0)\n    fun_prop",
+    "gold_proof_kind": "tactic"
+  },
+  "physics": {
+    "domain": "electromagnetism",
+    "subdomain": "harmonic_wave_vacuum",
+    "physical_law": "harmonic wave in vacuum satisfies Maxwell's equations (Gauss + Ampère-Maxwell, magnetic-field-matrix form); it is a plane wave",
+    "conventions": "general dimension d; magnetic field as a matrix; FreeSpace structure 𝓕 (speed of light c, c_sq); ElectromagneticPotential type; IsExtrema = gradLagrangian = 0 with zero current density."
+  },
+  "difficulty": {
+    "tier": "expert",
+    "tags": [
+      "maxwell",
+      "vacuum",
+      "plane_wave",
+      "physlib",
+      "long_proof"
+    ]
+  },
+  "provenance": {
+    "source_kind": "physlib_restatement",
+    "source_repo": "https://github.com/leanprover-community/physlib",
+    "source_commit": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f (v4.36.0-183-g3a61c790)",
+    "source_file": "Physlib/Electromagnetism/Vacuum/HarmonicWave.lean",
+    "source_line": 446,
+    "declaration": "Electromagnetism.ElectromagneticPotential.harmonicWaveX_isExtrema",
+    "license": "Apache-2.0",
+    "license_spdx": "Apache-2.0",
+    "notes": "Proof copied verbatim from source (verified byte-identical in the check file); restatement inside the source's namespace with the source's opens; full name confirmed via #check @... ."
+  },
+  "verification": {
+    "compiled": true,
+    "check_file": "scripts/verify/sft_physics_physlib.lean",
+    "check_command": "lake env lean ../verify/sft_physics_physlib.lean  (cwd scripts/physics, after `lake exe cache get && lake build`)",
+    "lean_version": "4.36.0",
+    "mathlib_version": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "sorry_free": true,
+    "axioms": [],
+    "extra_toolchain": "Physlib @ 3a61c790 (local build)"
+  }
+}

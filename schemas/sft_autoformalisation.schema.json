@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/lean-training-dataset/schemas/sft_autoformalisation.schema.json",
+  "title": "SFT sample: autoformalisation (informal statement -> Lean statement)",
+  "description": "One supervised sample: an informal English statement, its Lean 4 formalisation, and a gold proof of the formalisation. Compiling the proof is a NECESSITY check (well-typed, non-vacuous); semantic fidelity of the translation is a separate flagged judgement.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "format", "split", "task", "provenance", "verification"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^sft-af-[0-9]{6}$" },
+    "format": { "const": "autoformalisation" },
+    "split": { "const": "sft" },
+    "task": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["direction", "informal_statement", "formal_statement_lean", "imports", "gold_proof", "fidelity"],
+      "properties": {
+        "direction": { "const": "informal_to_formal" },
+        "informal_statement": { "type": "string", "minLength": 1, "description": "English (or other natural language) statement." },
+        "informal_source": {
+          "type": ["object", "null"],
+          "description": "Where the informal statement came from (benchmark/textbook/hand-written).",
+          "additionalProperties": false,
+          "properties": {
+            "kind": { "enum": ["hand_written", "benchmark", "textbook", "generated"] },
+            "reference": { "type": ["string", "null"] }
+          }
+        },
+        "formal_statement_lean": { "type": "string", "minLength": 1, "description": "The Lean theorem statement (header only, no proof body)." },
+        "imports": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "gold_proof": { "type": "string", "minLength": 1, "description": "Compiling proof of formal_statement_lean; no sorry." },
+        "fidelity": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["semantic_check", "notes"],
+          "properties": {
+            "semantic_check": {
+              "enum": ["human_reviewed", "llm_judged", "unverified"],
+              "description": "How the informal<->formal semantic match was judged. 'unverified' means the statement compiles but no fidelity check was performed; such records must not be used for fidelity training without review."
+            },
+            "notes": { "type": "string", "description": "Translation decisions, ambiguities resolved, quantifier/scope notes." }
+          }
+        }
+      }
+    },
+    "difficulty": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "tier": { "enum": ["easy", "medium", "hard", "expert"] },
+        "tags": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_kind", "license"],
+      "properties": {
+        "source_kind": { "enum": ["hand_written", "mathlib_restatement", "physlib_restatement", "maxwell_lean_restatement", "benchmark", "synthetic_mutation"] },
+        "source_repo": { "type": ["string", "null"] },
+        "source_commit": { "type": ["string", "null"] },
+        "source_file": { "type": ["string", "null"] },
+        "source_line": { "type": ["integer", "null"], "minimum": 1 },
+        "declaration": { "type": ["string", "null"] },
+        "license": { "type": "string" },
+        "license_spdx": { "type": ["string", "null"] },
+        "notes": { "type": "string" }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["compiled", "check_file", "check_command", "sorry_free"],
+      "properties": {
+        "compiled": { "const": true },
+        "check_file": { "type": "string" },
+        "check_command": { "type": "string" },
+        "lean_version": { "type": "string" },
+        "mathlib_version": { "type": "string" },
+        "sorry_free": { "const": true },
+        "axioms": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

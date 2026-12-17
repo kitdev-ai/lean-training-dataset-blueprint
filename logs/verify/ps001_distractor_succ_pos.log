@@ -1,0 +1,6 @@
+../verify/sft_premise_selection_negative/ps001_distractor_succ_pos.lean:3:39: error: Type mismatch
+  Nat.succ_pos n
+has type
+  0 < n.succ
+but is expected to have type
+  0 < n

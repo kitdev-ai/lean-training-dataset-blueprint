@@ -1,0 +1,8 @@
+../verify/sft_proof_repair_broken/pr003_omega_nonlinear.lean:6:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 0
+  a ≥ 0
+  a - b ≥ 1
+where
+ a := ↑n
+ b := ↑n * ↑n

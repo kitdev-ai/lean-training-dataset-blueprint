@@ -1,0 +1,53 @@
+{
+  "id": "sft-ph-000001",
+  "format": "physics",
+  "split": "sft",
+  "task": {
+    "statement_lean": "theorem sample_ph001_div_B_eq_zero (M : Maxwell.Maxwell1865) :\n    Maxwell.div (Maxwell1865.B M) = 0",
+    "statement_informal": "No magnetic monopoles: the divergence of Maxwell's magnetic induction B = (μα, μβ, μγ) vanishes, as a consequence of his 1865 equations (B) (μH = curl A).",
+    "imports": [
+      "MaxwellLean.Maxwell1865"
+    ],
+    "gold_proof": "by\n  rw [Maxwell1865.B_eq_curl_A M]\n  exact Maxwell.div_curl M.A_smooth",
+    "gold_proof_kind": "tactic"
+  },
+  "physics": {
+    "domain": "electromagnetism",
+    "subdomain": "maxwell_1865",
+    "physical_law": "no magnetic monopoles: div B = 0",
+    "conventions": "Maxwell's 1865 letters: A = (F,G,H) electromagnetic momentum, B = (μα,μβ,μγ) magnetic induction; div/curl/cross and ContDiff facts from MaxwellLean.VectorCalculus."
+  },
+  "difficulty": {
+    "tier": "medium",
+    "tags": [
+      "maxwell",
+      "vector_calculus",
+      "div_curl"
+    ]
+  },
+  "provenance": {
+    "source_kind": "maxwell_lean_restatement",
+    "source_repo": "https://github.com/kitdev-ai/maxwell-1865-lean",
+    "source_commit": "646f7b91f8cd43c621903f5249804e76947c8c6b (pre-release snapshot; the public repo is one squashed commit, see RELEASE_NOTES.md)",
+    "source_file": "MaxwellLean/Maxwell1865.lean",
+    "source_line": 112,
+    "declaration": "Maxwell1865.div_magneticInduction",
+    "license": "Apache-2.0 (MaxwellLean, per its owner; see NOTICE)",
+    "license_spdx": "Apache-2.0",
+    "notes": "Gold proof identical to the source's two-line proof; restated and recompiled locally."
+  },
+  "verification": {
+    "compiled": true,
+    "check_file": "scripts/verify/sft_physics_maxwell.lean",
+    "check_command": "lake env lean ../verify/sft_physics_maxwell.lean  (cwd scripts/physics, after `lake exe cache get && lake build`)",
+    "lean_version": "4.36.0",
+    "mathlib_version": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "sorry_free": true,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "extra_toolchain": "MaxwellLean @ 646f7b9 (local build)"
+  }
+}

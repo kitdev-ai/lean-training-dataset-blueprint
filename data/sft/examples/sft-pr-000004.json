@@ -1,0 +1,51 @@
+{
+  "id": "sft-pr-000004",
+  "format": "proof_repair",
+  "split": "sft",
+  "task": {
+    "theorem_statement": "example (n : ℕ) : n + 0 = n",
+    "imports": [
+      "Mathlib.Tactic"
+    ],
+    "broken_proof": "by\n  rw [Nat.add_zer]",
+    "lean_error": {
+      "message": "error(lean.unknownIdentifier): Unknown constant `Nat.add_zer`",
+      "error_kind": "unknown_identifier",
+      "captured_from": "logs/verify/pr004_unknown_lemma.log",
+      "exit_code": 1
+    },
+    "fixed_proof": "by\n  rw [Nat.add_zero]",
+    "repair_kind": "typo_fix",
+    "minimal_edit_note": "Restore the missing final 'o' in Nat.add_zero. The failed rw additionally left the goal unsolved (second error in the log)."
+  },
+  "difficulty": {
+    "tier": "easy",
+    "tags": [
+      "nat",
+      "typo",
+      "name_resolution"
+    ]
+  },
+  "provenance": {
+    "source_kind": "synthetic_mutation",
+    "source_repo": null,
+    "source_commit": null,
+    "source_file": null,
+    "source_line": null,
+    "declaration": null,
+    "license": "Apache-2.0 (this repository, see LICENSE); written for this dataset; uses Mathlib (Apache-2.0)",
+    "license_spdx": "Apache-2.0",
+    "notes": "Mutation: dropped the trailing 'o' of Nat.add_zero."
+  },
+  "verification": {
+    "compiled": true,
+    "check_file": "scripts/verify/sft_proof_repair.lean",
+    "check_command": "lake env lean ../verify/sft_proof_repair.lean  (cwd scripts/physics, after `lake exe cache get && lake build`)",
+    "lean_version": "4.36.0",
+    "mathlib_version": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "sorry_free": true,
+    "axioms": [],
+    "broken_check_file": "scripts/verify/sft_proof_repair_broken/pr004_unknown_lemma.lean",
+    "broken_expected_outcome": "compile_error"
+  }
+}

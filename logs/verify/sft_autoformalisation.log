@@ -1,0 +1,4 @@
+'sample_sum_even_is_even' depends on axioms: [propext]
+'sample_prime_gt_two_odd' depends on axioms: [propext, Quot.sound]
+'sample_rat_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+  wall=2.77s maxrss=2981068kB

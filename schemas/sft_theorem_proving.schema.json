@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/lean-training-dataset/schemas/sft_theorem_proving.schema.json",
+  "title": "SFT sample: theorem proving (statement -> full proof)",
+  "description": "One supervised sample: a Lean 4 theorem statement and its gold proof. The proof MUST have been compiled with Lean (verification.compiled == true and no sorry). Provenance is mandatory for every sample (AGENTS.md).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "format", "split", "task", "provenance", "verification"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^sft-tp-[0-9]{6}$",
+      "description": "Globally unique sample id, prefix sft-tp-."
+    },
+    "format": { "const": "theorem_proving" },
+    "split": { "const": "sft" },
+    "task": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["statement_lean", "imports", "gold_proof", "gold_proof_kind"],
+      "properties": {
+        "statement_lean": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The theorem statement as a single Lean declaration header, e.g. 'theorem sample_odd_sq_odd {n : ℕ} (h : Odd n) : Odd (n ^ 2)'. Binders/hypotheses included; the proof body excluded."
+        },
+        "statement_informal": {
+          "type": "string",
+          "description": "Optional natural-language rendering of the statement (English)."
+        },
+        "imports": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1,
+          "description": "Lean import statements needed to elaborate the statement, e.g. ['Mathlib.Tactic']."
+        },
+        "gold_proof": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The reference proof (tactic script or term) that compiles against the statement. Must contain no 'sorry'."
+        },
+        "gold_proof_kind": {
+          "enum": ["tactic", "term"],
+          "description": "Whether gold_proof is a 'by ...' tactic script or a term-mode proof."
+        },
+        "aux_declarations": {
+          "type": "array",
+          "description": "Optional auxiliary definitions/lemmas the proof relies on (each must also compile).",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "lean"],
+            "properties": {
+              "name": { "type": "string" },
+              "lean": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "difficulty": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tier"],
+      "properties": {
+        "tier": {
+          "enum": ["easy", "medium", "hard", "expert"],
+          "description": "Curriculum tier (definitions in docs/sft_rl.md §6)."
+        },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Free-form topic tags, e.g. ['number_theory', 'parity']."
+        },
+        "proof_length_tokens_estimate": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Rough token count of statement+proof, for sequence-length bucketing."
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_kind", "license"],
+      "properties": {
+        "source_kind": {
+          "enum": ["hand_written", "mathlib_restatement", "physlib_restatement", "maxwell_lean_restatement", "benchmark", "synthetic_mutation"],
+          "description": "hand_written: authored for this dataset. restatement: copies/states an existing declaration from the cited repo. synthetic_mutation: derived from another sample by controlled mutation (e.g. proof repair)."
+        },
+        "source_repo": { "type": ["string", "null"], "description": "Repo URL or local path, null for hand_written." },
+        "source_commit": { "type": ["string", "null"], "description": "Commit SHA or version tag of the source." },
+        "source_file": { "type": ["string", "null"] },
+        "source_line": { "type": ["integer", "null"], "minimum": 1 },
+        "declaration": { "type": ["string", "null"], "description": "Fully-qualified source declaration name, e.g. 'Nat.Prime.dvd_mul'." },
+        "license": { "type": "string", "description": "Licence of the source material; use 'UNVERIFIED' only with a note, never silently." },
+        "license_spdx": { "type": ["string", "null"], "description": "SPDX id when applicable, e.g. 'Apache-2.0'." },
+        "notes": { "type": "string" }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["compiled", "check_file", "check_command", "sorry_free"],
+      "properties": {
+        "compiled": { "const": true, "description": "The gold proof was compiled with Lean for this record." },
+        "check_file": { "type": "string", "description": "Repo-relative path of the .lean file containing this sample (scripts/verify/...)." },
+        "check_command": { "type": "string", "description": "Exact shell command that compiles the check file." },
+        "lean_version": { "type": "string" },
+        "mathlib_version": { "type": "string" },
+        "sorry_free": { "const": true, "description": "Proof contains no sorry; enforced by review + `#print axioms` absence of sorryAx." },
+        "axioms": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Output of `#print axioms <decl>`; must not contain 'sorryAx'."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "sft-af-000002",
+  "format": "autoformalisation",
+  "split": "sft",
+  "task": {
+    "direction": "informal_to_formal",
+    "informal_statement": "Every prime number greater than 2 is odd.",
+    "informal_source": {
+      "kind": "hand_written",
+      "reference": null
+    },
+    "formal_statement_lean": "theorem sample_prime_gt_two_odd {p : ℕ} (hp : p.Prime) (h : p > 2) : Odd p",
+    "imports": [
+      "Mathlib.Tactic"
+    ],
+    "gold_proof": "hp.odd_of_ne_two (by omega)",
+    "fidelity": {
+      "semantic_check": "llm_judged",
+      "notes": "Agent-translated; formal side compiles and is proved. 'greater than 2' rendered as p > 2 and discharged to p ≠ 2 via omega for Mathlib's Nat.Prime.odd_of_ne_two."
+    }
+  },
+  "difficulty": {
+    "tier": "easy",
+    "tags": [
+      "primes",
+      "parity"
+    ]
+  },
+  "provenance": {
+    "source_kind": "hand_written",
+    "source_repo": null,
+    "source_commit": null,
+    "source_file": null,
+    "source_line": null,
+    "declaration": null,
+    "license": "Apache-2.0 (this repository, see LICENSE); written for this dataset; uses Mathlib (Apache-2.0)",
+    "license_spdx": "Apache-2.0"
+  },
+  "verification": {
+    "compiled": true,
+    "check_file": "scripts/verify/sft_autoformalisation.lean",
+    "check_command": "lake env lean ../verify/sft_autoformalisation.lean  (cwd scripts/physics, after `lake exe cache get && lake build`)",
+    "lean_version": "4.36.0",
+    "mathlib_version": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "sorry_free": true,
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  }
+}

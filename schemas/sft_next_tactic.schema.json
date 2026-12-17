@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/lean-training-dataset/schemas/sft_next_tactic.schema.json",
+  "title": "SFT sample: next-tactic prediction (proof state -> tactic)",
+  "description": "One supervised sample: a Lean proof state (hypotheses + goal) and the next tactic. State-recording convention and verification approach: docs/sft_rl.md §3.2. At scale, states must be captured with a LeanDojo-style REPL harness (get_proof_state); these hand-checked samples use the by-construction convention (state == example signature).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "format", "split", "task", "provenance", "verification"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^sft-nt-[0-9]{6}$" },
+    "format": { "const": "next_tactic" },
+    "split": { "const": "sft" },
+    "task": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["proof_state", "gold_tactic", "state_capture"],
+      "properties": {
+        "context_lean": {
+          "type": "string",
+          "description": "Optional Lean preamble (imports + example signature) that realises this state."
+        },
+        "proof_state": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["hypotheses", "goal"],
+          "properties": {
+            "hypotheses": {
+              "type": "array",
+              "description": "Local context in order. Type strings use Lean pretty-printing.",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["name", "type"],
+                "properties": {
+                  "name": { "type": "string" },
+                  "type": { "type": "string" },
+                  "is_meta_variable": { "type": "boolean", "default": false }
+                }
+              }
+            },
+            "goal": { "type": "string", "description": "Goal target, pretty-printed." },
+            "number_of_goals": { "type": "integer", "minimum": 1, "default": 1 }
+          }
+        },
+        "script_before": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Tactics already applied to reach this state (empty for the initial state)."
+        },
+        "step_index": { "type": "integer", "minimum": 1, "description": "1-based position in the full tactic script." },
+        "gold_tactic": { "type": "string", "minLength": 1, "description": "The next tactic (the label). Must close/advance the state as recorded." },
+        "alternative_valid_tactics": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Other tactics verified to also work from this state (optional)."
+        },
+        "state_capture": {
+          "enum": ["by_construction", "repl_get_proof_state"],
+          "description": "How the recorded state was produced. 'by_construction': state derived from the example signature (see docs §3.2); 'repl_get_proof_state': captured from a running Lean REPL (LeanDojo-style)."
+        }
+      }
+    },
+    "difficulty": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "tier": { "enum": ["easy", "medium", "hard", "expert"] },
+        "tags": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_kind", "license"],
+      "properties": {
+        "source_kind": { "enum": ["hand_written", "mathlib_restatement", "physlib_restatement", "maxwell_lean_restatement", "benchmark", "synthetic_mutation"] },
+        "source_repo": { "type": ["string", "null"] },
+        "source_commit": { "type": ["string", "null"] },
+        "source_file": { "type": ["string", "null"] },
+        "source_line": { "type": ["integer", "null"], "minimum": 1 },
+        "declaration": { "type": ["string", "null"] },
+        "license": { "type": "string" },
+        "license_spdx": { "type": ["string", "null"] },
+        "notes": { "type": "string" }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["compiled", "check_file", "check_command", "sorry_free"],
+      "properties": {
+        "compiled": { "const": true },
+        "check_file": { "type": "string" },
+        "check_command": { "type": "string" },
+        "lean_version": { "type": "string" },
+        "mathlib_version": { "type": "string" },
+        "sorry_free": { "const": true },
+        "axioms": { "type": "array", "items": { "type": "string" } },
+        "state_check_file": {
+          "type": ["string", "null"],
+          "description": "Optional second check: standalone example whose signature IS the recorded state, closed by exactly the gold tactic (verifies the state/tactic pair independently of the full script)."
+        }
+      }
+    }
+  }
+}

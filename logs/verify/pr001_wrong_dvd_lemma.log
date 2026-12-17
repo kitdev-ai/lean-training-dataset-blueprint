@@ -1,0 +1,6 @@
+../verify/sft_proof_repair_broken/pr001_wrong_dvd_lemma.lean:6:2: error: Type mismatch
+  dvd_mul_of_dvd_right h 2
+has type
+  a ∣ 2 * b
+but is expected to have type
+  a ∣ b * 2

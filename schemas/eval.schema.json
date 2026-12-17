@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/lean-training-dataset/schemas/eval.schema.json",
+  "title": "Evaluation sample (held out; strictly separate from sft/rl)",
+  "description": "One evaluation problem. Eval data must NEVER appear in data/sft or data/rl (AGENTS.md). Records cite a benchmark when derived from one (miniF2F, PutnamBench, ProofNet, Lean Workbook, ...) and carry contamination-guard fields. The reference solution, when present, must compile (verification).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "format", "split", "task", "provenance", "contamination", "evaluation"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^eval-[0-9]{6}$" },
+    "format": { "const": "eval" },
+    "split": { "const": "eval" },
+    "task": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["prompt", "statement_lean", "imports"],
+      "properties": {
+        "prompt": { "type": "string", "minLength": 1 },
+        "statement_lean": { "type": "string", "minLength": 1 },
+        "imports": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "reference_solution": { "type": ["string", "null"], "description": "Optional gold proof; if present it MUST compile (verification.compiled)." },
+        "output_format": { "enum": ["lean_declaration", "counterexample_and_proof", "tactic_script"], "default": "lean_declaration" }
+      }
+    },
+    "benchmark": {
+      "type": ["object", "null"],
+      "description": "Present when the problem is derived from a public benchmark; null for hand-written eval items.",
+      "additionalProperties": false,
+      "required": ["name", "problem_id", "license"],
+      "properties": {
+        "name": { "type": "string", "description": "e.g. 'miniF2F', 'PutnamBench', 'ProofNet', 'Lean Workbook'." },
+        "problem_id": { "type": "string" },
+        "url": { "type": ["string", "null"] },
+        "license": { "type": "string", "description": "Benchmark licence; record 'UNVERIFIED' if not confirmed (do not assume)." },
+        "notes": { "type": "string" }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_kind", "license"],
+      "properties": {
+        "source_kind": { "enum": ["hand_written", "mathlib_restatement", "physlib_restatement", "maxwell_lean_restatement", "benchmark", "synthetic_mutation"] },
+        "source_repo": { "type": ["string", "null"] },
+        "source_commit": { "type": ["string", "null"] },
+        "source_file": { "type": ["string", "null"] },
+        "source_line": { "type": ["integer", "null"], "minimum": 1 },
+        "declaration": { "type": ["string", "null"] },
+        "license": { "type": "string" },
+        "license_spdx": { "type": ["string", "null"] },
+        "notes": { "type": "string" }
+      }
+    },
+    "contamination": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["in_sft", "in_rl", "checked_by", "checked_at"],
+      "description": "Guards against train/test leakage. checked_by records HOW separation was verified at record-creation time.",
+      "properties": {
+        "in_sft": { "const": false },
+        "in_rl": { "const": false },
+        "checked_by": { "type": "string", "description": "e.g. 'id + statement_lean not present under data/sft, data/rl (grep at record time)'." },
+        "checked_at": { "type": "string", "description": "Date (ISO) of the last contamination check." },
+        "near_duplicate_of": { "type": ["string", "null"], "description": "Id of any train sample this is close to (should be none for eval)." }
+      }
+    },
+    "evaluation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["metric"],
+      "properties": {
+        "metric": { "enum": ["pass@k", "pass@1", "sorry_free_pass_rate", "repair_success_rate"], "description": "Primary metric for this item's family." },
+        "k": { "type": ["integer", "null"], "minimum": 1, "description": "Number of samples for pass@k (null if not pass@k)." },
+        "timeout_s": { "type": ["number", "null"], "exclusiveMinimum": 0 },
+        "verifier": { "type": ["string", "null"], "description": "Verifier used at eval time (same lean_compile_no_sorry service as RL unless noted)." }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["compiled", "check_file", "check_command"],
+      "description": "Applies when reference_solution is present; compiled MUST be true then.",
+      "properties": {
+        "compiled": { "type": "boolean" },
+        "check_file": { "type": "string" },
+        "check_command": { "type": "string" },
+        "lean_version": { "type": "string" },
+        "mathlib_version": { "type": "string" },
+        "sorry_free": { "type": "boolean" },
+        "axioms": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

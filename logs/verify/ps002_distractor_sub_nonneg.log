@@ -1,0 +1,6 @@
+../verify/sft_premise_selection_negative/ps002_distractor_sub_nonneg.lean:3:45: error: Type mismatch
+  sub_nonneg.mpr h
+has type
+  0 ≤ b - a
+but is expected to have type
+  a - b ≤ 0

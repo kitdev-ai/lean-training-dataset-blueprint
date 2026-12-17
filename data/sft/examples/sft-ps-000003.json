@@ -1,0 +1,94 @@
+{
+  "id": "sft-ps-000003",
+  "format": "premise_selection",
+  "split": "sft",
+  "task": {
+    "context_lean": "example (a b : ℝ) (ha : 0 < a) (hb : 0 < b) : 0 < a * b := by",
+    "proof_state": {
+      "hypotheses": [
+        {
+          "name": "a",
+          "type": "ℝ"
+        },
+        {
+          "name": "b",
+          "type": "ℝ"
+        },
+        {
+          "name": "ha",
+          "type": "0 < a"
+        },
+        {
+          "name": "hb",
+          "type": "0 < b"
+        }
+      ],
+      "goal": "0 < a * b"
+    },
+    "candidates": [
+      {
+        "name": "mul_pos",
+        "statement": "0 < a → 0 < b → 0 < a * b",
+        "relevance": "relevant",
+        "used_direction": null
+      },
+      {
+        "name": "add_pos",
+        "statement": "0 < a → 0 < b → 0 < a + b",
+        "relevance": "distractor",
+        "used_direction": null,
+        "negative_evidence": {
+          "check_file": "scripts/verify/sft_premise_selection_negative/ps003_distractor_add_pos.lean",
+          "lean_error": "Type mismatch\n  add_pos ha hb\nhas type\n  0 < a + b\nbut is expected to have type\n  0 < a * b",
+          "exit_code": 1
+        }
+      },
+      {
+        "name": "pow_pos",
+        "statement": "0 < a → ∀ (n : ℕ), 0 < a ^ n",
+        "relevance": "distractor",
+        "used_direction": null,
+        "negative_evidence": {
+          "check_file": "scripts/verify/sft_premise_selection_negative/ps003_distractor_pow_pos.lean",
+          "lean_error": "Type mismatch\n  pow_pos ha\nhas type\n  ∀ (n : ℕ), 0 < a ^ n\nbut is expected to have type\n  0 < a * b",
+          "exit_code": 1
+        }
+      }
+    ],
+    "gold_lemmas": [
+      "mul_pos"
+    ],
+    "gold_proof": "mul_pos ha hb"
+  },
+  "difficulty": {
+    "tier": "easy",
+    "tags": [
+      "real",
+      "positivity",
+      "multiplication"
+    ]
+  },
+  "provenance": {
+    "source_kind": "hand_written",
+    "source_repo": null,
+    "source_commit": null,
+    "source_file": null,
+    "source_line": null,
+    "declaration": null,
+    "license": "Apache-2.0 (this repository, see LICENSE); written for this dataset; uses Mathlib (Apache-2.0)",
+    "license_spdx": "Apache-2.0"
+  },
+  "verification": {
+    "compiled": true,
+    "check_file": "scripts/verify/sft_premise_selection.lean",
+    "check_command": "lake env lean ../verify/sft_premise_selection.lean  (cwd scripts/physics, after `lake exe cache get && lake build`)",
+    "lean_version": "4.36.0",
+    "mathlib_version": "v4.36.0 (rev fc4f59e577feb1a4956671bc04ac18aaaf8cd842)",
+    "sorry_free": true,
+    "axioms": [],
+    "negative_evidence_files": [
+      "scripts/verify/sft_premise_selection_negative/ps003_distractor_add_pos.lean",
+      "scripts/verify/sft_premise_selection_negative/ps003_distractor_pow_pos.lean"
+    ]
+  }
+}

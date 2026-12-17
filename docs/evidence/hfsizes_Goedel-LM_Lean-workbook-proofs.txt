@@ -1,0 +1,4 @@
+2461 .gitattributes
+58 LICENSE
+920 README.md
+16165753 data/train-00000-of-00001.parquet
