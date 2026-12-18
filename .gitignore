@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 data/**/raw/
 .lake/
+data/external/
+tools/
+scripts/extract/extractor/.lake/

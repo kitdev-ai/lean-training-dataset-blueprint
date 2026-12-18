@@ -1,0 +1,12 @@
+PhysicsLib/Basic.lean
+PhysicsLib/ClassicalMechanics/AngularMomentum.lean
+PhysicsLib/ClassicalMechanics/ElasticCollision.lean
+PhysicsLib/ClassicalMechanics/HarmonicOscillator.lean
+PhysicsLib/ClassicalMechanics/Newton.lean
+PhysicsLib/ClassicalMechanics/Projectile.lean
+PhysicsLib.lean
+PhysicsLib/QuantumMechanics/DensityMatrix.lean
+PhysicsLib/QuantumMechanics/Expectation.lean
+PhysicsLib/QuantumMechanics/PauliMatrices.lean
+PhysicsLib/QuantumMechanics/SpinRotations.lean
+PhysicsLib/QuantumMechanics/TimeEvolution.lean

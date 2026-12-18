@@ -18,11 +18,13 @@ git = "https://github.com/leanprover-community/physlib"
 rev = "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f"
 
 # MaxwellLean (Apache-2.0): formalisation of Maxwell's 1865 equations.
+# PLACEHOLDER: the public repository is published as one squashed commit; replace
+# PENDING-MAXWELL-REV (here and in lake-manifest.json) with that commit hash.
 # The samples were built against the pre-release snapshot 646f7b91f8cd43c621903f5249804e76947c8c6b.
 [[require]]
 name = "MaxwellLean"
 git = "https://github.com/kitdev-ai/maxwell-1865-lean"
-rev = "9e4533ed83b00f6dd12a44c47940892a81216342"  # kitdev-ai/maxwell-1865-lean initial public release
+rev = "PENDING-MAXWELL-REV"
 
 # Training-safe seed library: NO `sorry` anywhere (checked by scripts/physics/check-no-sorry.sh).
 [[lean_lib]]

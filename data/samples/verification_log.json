@@ -1,0 +1,142 @@
+{
+  "generated_at": "2026-12-18",
+  "selection_rule": "see scripts/dedup/make_samples.py docstring",
+  "picks": [
+    {
+      "file": "Physlib/ClassicalMechanics/ConfigurationSpace/Variation.lean",
+      "pkg": "Physlib",
+      "root": "../physlib",
+      "take": 2
+    },
+    {
+      "file": "Physlib/Cosmology/FLRW/Age.lean",
+      "pkg": "Physlib",
+      "root": "../physlib",
+      "take": 2
+    },
+    {
+      "file": "Physlib/Electromagnetism/Current/InfiniteWire.lean",
+      "pkg": "Physlib",
+      "root": "../physlib",
+      "take": 2
+    },
+    {
+      "file": "Physlib/Optics/Polarization/Basic.lean",
+      "pkg": "Physlib",
+      "root": "../physlib",
+      "take": 2
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean",
+      "pkg": "Physlib",
+      "root": "../physlib",
+      "take": 2
+    },
+    {
+      "file": "Physlib/Relativity/Bispinors/Pauli/Basic.lean",
+      "pkg": "Physlib",
+      "root": "../physlib",
+      "take": 2
+    },
+    {
+      "file": "Physlib/StatisticalMechanics/BoltzmannConstant.lean",
+      "pkg": "Physlib",
+      "root": "../physlib",
+      "take": 2
+    },
+    {
+      "file": "Physlib/Thermodynamics/IdealGas/Basic.lean",
+      "pkg": "Physlib",
+      "root": "../physlib",
+      "take": 2
+    },
+    {
+      "file": "MaxwellLean/Calculus.lean",
+      "pkg": "MaxwellLean",
+      "root": "../maxwell-lean",
+      "take": 1
+    }
+  ],
+  "lake_checks": [
+    {
+      "file": "Physlib/ClassicalMechanics/ConfigurationSpace/Variation.lean",
+      "checkout": "../physlib",
+      "exit_code": 0,
+      "seconds": 1.41,
+      "stderr_head": [],
+      "toolchain": "leanprover/lean4:v4.36.0"
+    },
+    {
+      "file": "Physlib/Cosmology/FLRW/Age.lean",
+      "checkout": "../physlib",
+      "exit_code": 0,
+      "seconds": 1.31,
+      "stderr_head": [],
+      "toolchain": "leanprover/lean4:v4.36.0"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Current/InfiniteWire.lean",
+      "checkout": "../physlib",
+      "exit_code": 0,
+      "seconds": 3.51,
+      "stderr_head": [],
+      "toolchain": "leanprover/lean4:v4.36.0"
+    },
+    {
+      "file": "Physlib/Optics/Polarization/Basic.lean",
+      "checkout": "../physlib",
+      "exit_code": 0,
+      "seconds": 1.24,
+      "stderr_head": [],
+      "toolchain": "leanprover/lean4:v4.36.0"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean",
+      "checkout": "../physlib",
+      "exit_code": 0,
+      "seconds": 1.25,
+      "stderr_head": [],
+      "toolchain": "leanprover/lean4:v4.36.0"
+    },
+    {
+      "file": "Physlib/Relativity/Bispinors/Pauli/Basic.lean",
+      "checkout": "../physlib",
+      "exit_code": 0,
+      "seconds": 2.0,
+      "stderr_head": [],
+      "toolchain": "leanprover/lean4:v4.36.0"
+    },
+    {
+      "file": "Physlib/StatisticalMechanics/BoltzmannConstant.lean",
+      "checkout": "../physlib",
+      "exit_code": 0,
+      "seconds": 1.1,
+      "stderr_head": [],
+      "toolchain": "leanprover/lean4:v4.36.0"
+    },
+    {
+      "file": "Physlib/Thermodynamics/IdealGas/Basic.lean",
+      "checkout": "../physlib",
+      "exit_code": 0,
+      "seconds": 1.1,
+      "stderr_head": [],
+      "toolchain": "leanprover/lean4:v4.36.0"
+    },
+    {
+      "file": "MaxwellLean/Calculus.lean",
+      "checkout": "../maxwell-lean",
+      "exit_code": 0,
+      "seconds": 3.35,
+      "stderr_head": [],
+      "toolchain": "leanprover/lean4:v4.36.0"
+    }
+  ],
+  "fidelity": {
+    "total": 17,
+    "ok": 17,
+    "failed": []
+  },
+  "sft_records": 17,
+  "rl_records": 17,
+  "note": "records whose file failed the lake check or fidelity check were dropped from the candidate files (counts above reflect only kept records)"
+}

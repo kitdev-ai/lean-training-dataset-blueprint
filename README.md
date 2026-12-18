@@ -21,7 +21,7 @@ part (`docs/sft_rl.md` §7) is a plan only.
 | Lean check files for every sample (21 checks, incl. 11 expected-failure files) | done, passing | `scripts/verify/`, `logs/verify/` |
 | Physics seed library (101 compiled theorems, no `sorry`) + conjecture area | done | `scripts/physics/` |
 | RL verifier / reward design, conjecture-generation pipeline | design only | `docs/sft_rl.md` §4–6 |
-| Mathlib-scale extraction, full dataset build | plan only (not run) | `docs/audit.md`, `docs/sft_rl.md` |
+| Extraction from MaxwellLean, physics library, Physlib (partial); Mathlib-scale build | partial; Mathlib-scale plan only | `docs/audit.md`, `docs/sft_rl.md` |
 | SFT / RL training on one GPU | plan only (not run) | `docs/sft_rl.md` §7 |
 
 ## Current statistics (all from files in this repository)
@@ -43,6 +43,24 @@ SFT, RL and eval data are kept in separate directories. Every record carries pro
 (source kind, repository, commit, file, declaration) and a licence (`license_spdx:
 "Apache-2.0"` for all records; upstream licences of restated declarations are recorded
 alongside).
+
+## Evaluation hygiene and extraction (added 2026-12-18)
+
+- **Held-out eval manifests** (`data/eval/`): miniF2F-test (244), miniF2F-valid (256),
+  PutnamBench (672, eval-only by its maintainers' request: no proofs written or published),
+  ProofNet-lean4 (372), and a file-level physics holdout from Physlib/MaxwellLean (356
+  declarations). PutnamBench and ProofNet share 12 Putnam problems; they are listed in
+  `data/eval/pooled_overlaps.json` so pooled scores count each once.
+- **Dedup and decontamination** (`scripts/dedup/`): normalised plus MinHash dedup and
+  quarantine rules, with self-tests. 0 train-vs-eval contamination found in the compiled
+  samples. Details: [`docs/eval_dedup.md`](docs/eval_dedup.md).
+- **Lean verification harness** (`scripts/eval/harness_verify.py`): reproduces 354 of 356
+  reference proofs (2 documented edge cases).
+- **Extraction** (`scripts/extract/`): a custom Lean 4.36 extractor (existing tools do not
+  run on 4.36). From MaxwellLean, the physics library and 656 of 872 Physlib files it
+  extracted 9,435 declarations, all Lean-verified, with 442,179 tactic-level goal states and
+  0 `sorry`. Raw data is not committed (reproduce with `make`); a 200-record sample is in
+  `data/samples/`. Details and the Mathlib-scale source options: [`docs/extraction.md`](docs/extraction.md).
 
 ## What is proved
 

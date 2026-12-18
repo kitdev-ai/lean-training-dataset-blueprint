@@ -1,0 +1,147 @@
+{
+  "description": "PutnamBench <-> ProofNet overlapping Putnam problems. Keep in both benchmarks; when pooling scores across the two sets, count each putnam_id ONCE (de-duplicate on this list). Coordinator decision 2026-12-18.",
+  "matching_key": "Putnam problem id (year + problem number) parsed from decl_name; verified against informal statements and statement hashes. Supersedes the earlier text-jaccard count of 3, which undercounted differently-formalised encodings of the same problem.",
+  "sets": {
+    "a": "data/eval/putnambench-lean4.jsonl",
+    "b": "data/eval/proofnet-lean4.jsonl"
+  },
+  "putnambench_putnam_problems": 672,
+  "proofnet_putnam_problems": 12,
+  "shared_putnam_ids": 12,
+  "overlap_pair_count": 12,
+  "exact_stmt_hash_pairs": 1,
+  "overlaps": [
+    {
+      "putnam_id": "1998_a3",
+      "putnambench_id": "putnambench-lean4:lean4/src/putnam_1998_a3.lean::putnam_1998_a3@6",
+      "proofnet_id": "proofnet-lean4:proofnet_lean4.jsonl:261::Putnam_exercise_1998_a3@261",
+      "putnambench_decl": "putnam_1998_a3",
+      "proofnet_decl": "Putnam_exercise_1998_a3",
+      "match": "exact_stmt_hash",
+      "stmt_hash_equal": true,
+      "type_jaccard": 1.0,
+      "full_jaccard": 1.0
+    },
+    {
+      "putnam_id": "1998_b6",
+      "putnambench_id": "putnambench-lean4:lean4/src/putnam_1998_b6.lean::putnam_1998_b6@8",
+      "proofnet_id": "proofnet-lean4:proofnet_lean4.jsonl:262::Putnam_exercise_1998_b6@262",
+      "putnambench_decl": "putnam_1998_b6",
+      "proofnet_decl": "Putnam_exercise_1998_b6",
+      "match": "same_putnam_id",
+      "stmt_hash_equal": false,
+      "type_jaccard": 0.52,
+      "full_jaccard": 0.5273
+    },
+    {
+      "putnam_id": "1999_b4",
+      "putnambench_id": "putnambench-lean4:lean4/src/putnam_1999_b4.lean::putnam_1999_b4@8",
+      "proofnet_id": "proofnet-lean4:proofnet_lean4.jsonl:260::Putnam_exercise_1999_b4@260",
+      "putnambench_decl": "putnam_1999_b4",
+      "proofnet_decl": "Putnam_exercise_1999_b4",
+      "match": "same_putnam_id",
+      "stmt_hash_equal": false,
+      "type_jaccard": 0.6,
+      "full_jaccard": 0.7344
+    },
+    {
+      "putnam_id": "2000_a2",
+      "putnambench_id": "putnambench-lean4:lean4/src/putnam_2000_a2.lean::putnam_2000_a2@8",
+      "proofnet_id": "proofnet-lean4:proofnet_lean4.jsonl:259::Putnam_exercise_2000_a2@259",
+      "putnambench_decl": "putnam_2000_a2",
+      "proofnet_decl": "Putnam_exercise_2000_a2",
+      "match": "same_putnam_id",
+      "stmt_hash_equal": false,
+      "type_jaccard": 0.8448,
+      "full_jaccard": 0.8448
+    },
+    {
+      "putnam_id": "2001_a5",
+      "putnambench_id": "putnambench-lean4:lean4/src/putnam_2001_a5.lean::putnam_2001_a5@8",
+      "proofnet_id": "proofnet-lean4:proofnet_lean4.jsonl:258::Putnam_exercise_2001_a5@258",
+      "putnambench_decl": "putnam_2001_a5",
+      "proofnet_decl": "Putnam_exercise_2001_a5",
+      "match": "same_putnam_id",
+      "stmt_hash_equal": false,
+      "type_jaccard": 0.0222,
+      "full_jaccard": 0.0222
+    },
+    {
+      "putnam_id": "2010_a4",
+      "putnambench_id": "putnambench-lean4:lean4/src/putnam_2010_a4.lean::putnam_2010_a4@6",
+      "proofnet_id": "proofnet-lean4:proofnet_lean4.jsonl:257::Putnam_exercise_2010_a4@257",
+      "putnambench_decl": "putnam_2010_a4",
+      "proofnet_decl": "Putnam_exercise_2010_a4",
+      "match": "same_putnam_id",
+      "stmt_hash_equal": false,
+      "type_jaccard": 0.6087,
+      "full_jaccard": 0.5357
+    },
+    {
+      "putnam_id": "2014_a5",
+      "putnambench_id": "putnambench-lean4:lean4/src/putnam_2014_a5.lean::putnam_2014_a5@8",
+      "proofnet_id": "proofnet-lean4:proofnet_lean4.jsonl:256::Putnam_exercise_2014_a5@256",
+      "putnambench_decl": "putnam_2014_a5",
+      "proofnet_decl": "Putnam_exercise_2014_a5",
+      "match": "same_putnam_id",
+      "stmt_hash_equal": false,
+      "type_jaccard": 0.5484,
+      "full_jaccard": 0.4138
+    },
+    {
+      "putnam_id": "2017_b3",
+      "putnambench_id": "putnambench-lean4:lean4/src/putnam_2017_b3.lean::putnam_2017_b3@8",
+      "proofnet_id": "proofnet-lean4:proofnet_lean4.jsonl:255::Putnam_exercise_2017_b3@255",
+      "putnambench_decl": "putnam_2017_b3",
+      "proofnet_decl": "Putnam_exercise_2017_b3",
+      "match": "same_putnam_id",
+      "stmt_hash_equal": false,
+      "type_jaccard": 0.3889,
+      "full_jaccard": 0.4747
+    },
+    {
+      "putnam_id": "2018_a5",
+      "putnambench_id": "putnambench-lean4:lean4/src/putnam_2018_a5.lean::putnam_2018_a5@6",
+      "proofnet_id": "proofnet-lean4:proofnet_lean4.jsonl:252::Putnam_exercise_2018_a5@252",
+      "putnambench_decl": "putnam_2018_a5",
+      "proofnet_decl": "Putnam_exercise_2018_a5",
+      "match": "same_putnam_id",
+      "stmt_hash_equal": false,
+      "type_jaccard": 0.1538,
+      "full_jaccard": 0.4024
+    },
+    {
+      "putnam_id": "2018_b2",
+      "putnambench_id": "putnambench-lean4:lean4/src/putnam_2018_b2.lean::putnam_2018_b2@6",
+      "proofnet_id": "proofnet-lean4:proofnet_lean4.jsonl:253::Putnam_exercise_2018_b2@253",
+      "putnambench_decl": "putnam_2018_b2",
+      "proofnet_decl": "Putnam_exercise_2018_b2",
+      "match": "same_putnam_id",
+      "stmt_hash_equal": false,
+      "type_jaccard": 0.3478,
+      "full_jaccard": 0.4227
+    },
+    {
+      "putnam_id": "2018_b4",
+      "putnambench_id": "putnambench-lean4:lean4/src/putnam_2018_b4.lean::putnam_2018_b4@6",
+      "proofnet_id": "proofnet-lean4:proofnet_lean4.jsonl:254::Putnam_exercise_2018_b4@254",
+      "putnambench_decl": "putnam_2018_b4",
+      "proofnet_decl": "Putnam_exercise_2018_b4",
+      "match": "same_putnam_id",
+      "stmt_hash_equal": false,
+      "type_jaccard": 0.1667,
+      "full_jaccard": 0.4224
+    },
+    {
+      "putnam_id": "2020_b5",
+      "putnambench_id": "putnambench-lean4:lean4/src/putnam_2020_b5.lean::putnam_2020_b5@8",
+      "proofnet_id": "proofnet-lean4:proofnet_lean4.jsonl:251::Putnam_exercise_2020_b5@251",
+      "putnambench_decl": "putnam_2020_b5",
+      "proofnet_decl": "Putnam_exercise_2020_b5",
+      "match": "same_putnam_id",
+      "stmt_hash_equal": false,
+      "type_jaccard": 1.0,
+      "full_jaccard": 0.6849
+    }
+  ]
+}

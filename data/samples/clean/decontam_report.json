@@ -1,0 +1,222 @@
+{
+  "train_inputs": [
+    "data/samples/sft_candidates_physlib.jsonl",
+    "data/samples/rl_candidates_physlib.jsonl"
+  ],
+  "eval_inputs": [
+    "data/eval/miniF2F-test.jsonl",
+    "data/eval/miniF2F-valid.jsonl",
+    "data/eval/putnambench-lean4.jsonl",
+    "data/eval/proofnet-lean4.jsonl",
+    "data/eval/physics-eval.jsonl"
+  ],
+  "eval_records": 1900,
+  "train_records": 34,
+  "clean": 34,
+  "quarantined": 0,
+  "reason_counts": {},
+  "within_train_exact_duplicate_groups": [
+    [
+      "sft:Physlib/ClassicalMechanics/ConfigurationSpace/Variation.lean::nonempty@69",
+      "rl:Physlib/ClassicalMechanics/ConfigurationSpace/Variation.lean::nonempty@69"
+    ],
+    [
+      "sft:Physlib/ClassicalMechanics/ConfigurationSpace/Variation.lean::contDiff_comp_vadd@78",
+      "rl:Physlib/ClassicalMechanics/ConfigurationSpace/Variation.lean::contDiff_comp_vadd@78"
+    ],
+    [
+      "sft:Physlib/Cosmology/FLRW/Age.lean::age_eq@62",
+      "rl:Physlib/Cosmology/FLRW/Age.lean::age_eq@62"
+    ],
+    [
+      "sft:Physlib/Cosmology/FLRW/Age.lean::age_reducedHubble_einsteinDeSitter@74",
+      "rl:Physlib/Cosmology/FLRW/Age.lean::age_reducedHubble_einsteinDeSitter@74"
+    ],
+    [
+      "sft:Physlib/Electromagnetism/Current/InfiniteWire.lean::wireCurrentDensity_chargeDesnity@75",
+      "rl:Physlib/Electromagnetism/Current/InfiniteWire.lean::wireCurrentDensity_chargeDesnity@75"
+    ],
+    [
+      "sft:Physlib/Electromagnetism/Current/InfiniteWire.lean::wireCurrentDensity_currentDensity_fst@81",
+      "rl:Physlib/Electromagnetism/Current/InfiniteWire.lean::wireCurrentDensity_currentDensity_fst@81"
+    ],
+    [
+      "sft:Physlib/Optics/Polarization/Basic.lean::dot_le_mul_s0@86",
+      "rl:Physlib/Optics/Polarization/Basic.lean::dot_le_mul_s0@86"
+    ],
+    [
+      "sft:Physlib/Optics/Polarization/Basic.lean::zero_s0@104",
+      "rl:Physlib/Optics/Polarization/Basic.lean::zero_s0@104"
+    ],
+    [
+      "sft:Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean::spectralRadiance_pos@109",
+      "rl:Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean::spectralRadiance_pos@109"
+    ],
+    [
+      "sft:Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean::spectralRadiance_nonneg@121",
+      "rl:Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean::spectralRadiance_nonneg@121"
+    ],
+    [
+      "sft:Physlib/Relativity/Bispinors/Pauli/Basic.lean::pauliVal_expand_basis@41",
+      "rl:Physlib/Relativity/Bispinors/Pauli/Basic.lean::pauliVal_expand_basis@41"
+    ],
+    [
+      "sft:Physlib/Relativity/Bispinors/Pauli/Basic.lean::pauliVal_repr@50",
+      "rl:Physlib/Relativity/Bispinors/Pauli/Basic.lean::pauliVal_repr@50"
+    ],
+    [
+      "sft:Physlib/StatisticalMechanics/BoltzmannConstant.lean::positiveRealUnitCore_val@73",
+      "rl:Physlib/StatisticalMechanics/BoltzmannConstant.lean::positiveRealUnitCore_val@73"
+    ],
+    [
+      "sft:Physlib/StatisticalMechanics/BoltzmannConstant.lean::val_pos@83",
+      "rl:Physlib/StatisticalMechanics/BoltzmannConstant.lean::val_pos@83"
+    ],
+    [
+      "sft:Physlib/Thermodynamics/IdealGas/Basic.lean::adiabatic_relation_log@46",
+      "rl:Physlib/Thermodynamics/IdealGas/Basic.lean::adiabatic_relation_log@46"
+    ],
+    [
+      "sft:Physlib/Thermodynamics/IdealGas/Basic.lean::adiabatic_relation_UaUbVaVb@75",
+      "rl:Physlib/Thermodynamics/IdealGas/Basic.lean::adiabatic_relation_UaUbVaVb@75"
+    ],
+    [
+      "sft:MaxwellLean/Calculus.lean::contDiff_pd@44",
+      "rl:MaxwellLean/Calculus.lean::contDiff_pd@44"
+    ]
+  ],
+  "within_train_near_duplicate_pairs": [
+    {
+      "a": "sft:Physlib/ClassicalMechanics/ConfigurationSpace/Variation.lean::nonempty@69",
+      "b": "rl:Physlib/ClassicalMechanics/ConfigurationSpace/Variation.lean::nonempty@69",
+      "jaccard": 1.0
+    },
+    {
+      "a": "sft:Physlib/ClassicalMechanics/ConfigurationSpace/Variation.lean::contDiff_comp_vadd@78",
+      "b": "rl:Physlib/ClassicalMechanics/ConfigurationSpace/Variation.lean::contDiff_comp_vadd@78",
+      "jaccard": 1.0
+    },
+    {
+      "a": "sft:Physlib/Cosmology/FLRW/Age.lean::age_eq@62",
+      "b": "rl:Physlib/Cosmology/FLRW/Age.lean::age_eq@62",
+      "jaccard": 1.0
+    },
+    {
+      "a": "sft:Physlib/Cosmology/FLRW/Age.lean::age_reducedHubble_einsteinDeSitter@74",
+      "b": "rl:Physlib/Cosmology/FLRW/Age.lean::age_reducedHubble_einsteinDeSitter@74",
+      "jaccard": 1.0
+    },
+    {
+      "a": "sft:Physlib/Electromagnetism/Current/InfiniteWire.lean::wireCurrentDensity_chargeDesnity@75",
+      "b": "rl:Physlib/Electromagnetism/Current/InfiniteWire.lean::wireCurrentDensity_chargeDesnity@75",
+      "jaccard": 1.0
+    },
+    {
+      "a": "sft:Physlib/Electromagnetism/Current/InfiniteWire.lean::wireCurrentDensity_currentDensity_fst@81",
+      "b": "rl:Physlib/Electromagnetism/Current/InfiniteWire.lean::wireCurrentDensity_currentDensity_fst@81",
+      "jaccard": 1.0
+    },
+    {
+      "a": "sft:Physlib/Optics/Polarization/Basic.lean::dot_le_mul_s0@86",
+      "b": "rl:Physlib/Optics/Polarization/Basic.lean::dot_le_mul_s0@86",
+      "jaccard": 1.0
+    },
+    {
+      "a": "sft:Physlib/Optics/Polarization/Basic.lean::zero_s0@104",
+      "b": "rl:Physlib/Optics/Polarization/Basic.lean::zero_s0@104",
+      "jaccard": 1.0
+    },
+    {
+      "a": "sft:Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean::spectralRadiance_pos@109",
+      "b": "sft:Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean::spectralRadiance_nonneg@121",
+      "jaccard": 0.902
+    },
+    {
+      "a": "sft:Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean::spectralRadiance_pos@109",
+      "b": "rl:Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean::spectralRadiance_pos@109",
+      "jaccard": 1.0
+    },
+    {
+      "a": "sft:Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean::spectralRadiance_pos@109",
+      "b": "rl:Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean::spectralRadiance_nonneg@121",
+      "jaccard": 0.902
+    },
+    {
+      "a": "sft:Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean::spectralRadiance_nonneg@121",
+      "b": "rl:Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean::spectralRadiance_pos@109",
+      "jaccard": 0.902
+    },
+    {
+      "a": "sft:Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean::spectralRadiance_nonneg@121",
+      "b": "rl:Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean::spectralRadiance_nonneg@121",
+      "jaccard": 1.0
+    },
+    {
+      "a": "sft:Physlib/Relativity/Bispinors/Pauli/Basic.lean::pauliVal_expand_basis@41",
+      "b": "rl:Physlib/Relativity/Bispinors/Pauli/Basic.lean::pauliVal_expand_basis@41",
+      "jaccard": 1.0
+    },
+    {
+      "a": "sft:Physlib/Relativity/Bispinors/Pauli/Basic.lean::pauliVal_repr@50",
+      "b": "rl:Physlib/Relativity/Bispinors/Pauli/Basic.lean::pauliVal_repr@50",
+      "jaccard": 1.0
+    },
+    {
+      "a": "sft:Physlib/StatisticalMechanics/BoltzmannConstant.lean::positiveRealUnitCore_val@73",
+      "b": "rl:Physlib/StatisticalMechanics/BoltzmannConstant.lean::positiveRealUnitCore_val@73",
+      "jaccard": 1.0
+    },
+    {
+      "a": "sft:Physlib/StatisticalMechanics/BoltzmannConstant.lean::val_pos@83",
+      "b": "rl:Physlib/StatisticalMechanics/BoltzmannConstant.lean::val_pos@83",
+      "jaccard": 1.0
+    },
+    {
+      "a": "sft:Physlib/Thermodynamics/IdealGas/Basic.lean::adiabatic_relation_log@46",
+      "b": "sft:Physlib/Thermodynamics/IdealGas/Basic.lean::adiabatic_relation_UaUbVaVb@75",
+      "jaccard": 0.8053
+    },
+    {
+      "a": "sft:Physlib/Thermodynamics/IdealGas/Basic.lean::adiabatic_relation_log@46",
+      "b": "rl:Physlib/Thermodynamics/IdealGas/Basic.lean::adiabatic_relation_log@46",
+      "jaccard": 1.0
+    },
+    {
+      "a": "sft:Physlib/Thermodynamics/IdealGas/Basic.lean::adiabatic_relation_log@46",
+      "b": "rl:Physlib/Thermodynamics/IdealGas/Basic.lean::adiabatic_relation_UaUbVaVb@75",
+      "jaccard": 0.8053
+    },
+    {
+      "a": "sft:Physlib/Thermodynamics/IdealGas/Basic.lean::adiabatic_relation_UaUbVaVb@75",
+      "b": "rl:Physlib/Thermodynamics/IdealGas/Basic.lean::adiabatic_relation_log@46",
+      "jaccard": 0.8053
+    },
+    {
+      "a": "sft:Physlib/Thermodynamics/IdealGas/Basic.lean::adiabatic_relation_UaUbVaVb@75",
+      "b": "rl:Physlib/Thermodynamics/IdealGas/Basic.lean::adiabatic_relation_UaUbVaVb@75",
+      "jaccard": 1.0
+    },
+    {
+      "a": "sft:MaxwellLean/Calculus.lean::contDiff_pd@44",
+      "b": "rl:MaxwellLean/Calculus.lean::contDiff_pd@44",
+      "jaccard": 1.0
+    },
+    {
+      "a": "rl:Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean::spectralRadiance_pos@109",
+      "b": "rl:Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean::spectralRadiance_nonneg@121",
+      "jaccard": 0.902
+    },
+    {
+      "a": "rl:Physlib/Thermodynamics/IdealGas/Basic.lean::adiabatic_relation_log@46",
+      "b": "rl:Physlib/Thermodynamics/IdealGas/Basic.lean::adiabatic_relation_UaUbVaVb@75",
+      "jaccard": 0.8053
+    }
+  ],
+  "thresholds": {
+    "near_jaccard": 0.75,
+    "containment": 0.9,
+    "containment_min_shingles": 8,
+    "shingle_k": 3
+  },
+  "check_imports": true
+}

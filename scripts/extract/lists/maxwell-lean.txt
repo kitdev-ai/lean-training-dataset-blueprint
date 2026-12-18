@@ -1,0 +1,13 @@
+MaxwellLean/Calculus.lean
+MaxwellLean/Examples.lean
+MaxwellLean/ExtendedElectrodynamics.lean
+MaxwellLean/Gauge.lean
+MaxwellLean/Heaviside.lean
+MaxwellLean.lean
+MaxwellLean/Maxwell1865Full.lean
+MaxwellLean/Maxwell1865.lean
+MaxwellLean/PhyslibBridge.lean
+MaxwellLean/ScalarNoGo.lean
+MaxwellLean/SignAssignments.lean
+MaxwellLean/VectorCalculus.lean
+MaxwellLean/VectorIdentities.lean

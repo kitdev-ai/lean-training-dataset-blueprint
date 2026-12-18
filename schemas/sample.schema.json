@@ -1,0 +1,158 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.invalid/lean-training-dataset/sample.schema.json",
+  "title": "Lean training dataset record",
+  "description": "Schema for every record in data/sft, data/rl and data/eval. Provenance is REQUIRED (fail-closed): records without full provenance must be quarantined by scripts/dedup/decontaminate.py (reason R1). Every proof stored in a record must have been compiled with Lean (see provenance.compiled_with / verified_by); unverified records are marked provenance.verified=false and must not enter SFT/RL pools.",
+  "type": "object",
+  "required": [
+    "id",
+    "split",
+    "task",
+    "binders",
+    "type_text",
+    "provenance",
+    "hashes"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 8,
+      "description": "Globally unique: <split-or-eval-set>:<source_file>::<decl_name>@<line>"
+    },
+    "split": {
+      "type": "string",
+      "enum": ["sft", "rl", "eval"],
+      "description": "Top-level pool. Strictly separated: a record lives in exactly one of data/sft, data/rl, data/eval."
+    },
+    "eval_set": {
+      "type": ["string", "null"],
+      "description": "For split=eval: miniF2F-test | miniF2F-valid | putnambench-lean4 | proofnet-lean4 | physics-eval"
+    },
+    "task": {
+      "type": "string",
+      "enum": [
+        "statement_proving",
+        "premise_selection",
+        "proof_repair",
+        "conjecture_generation",
+        "statement_autoformalization"
+      ]
+    },
+    "statement": {
+      "type": ["string", "null"],
+      "description": "Full declaration text including proof (SFT target) or null for problem-only records (RL/eval prompts)."
+    },
+    "type_text": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The proposition being proved (statement type), normalised source text before :=."
+    },
+    "informal": {
+      "type": ["string", "null"],
+      "description": "Natural-language statement (docstring / ProofNet informal_stmt) when available."
+    },
+    "source_file": {
+      "type": "string",
+      "description": "Path of the source file within the source repo."
+    },
+    "line": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "decl_name": {
+      "type": "string"
+    },
+    "proof": {
+      "type": ["string", "null"],
+      "description": "Lean proof text (after :=). Required non-null for split=sft task=statement_proving records."
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "source_repo",
+        "source_commit",
+        "source_file",
+        "decl_name",
+        "license"
+      ],
+      "properties": {
+        "source_repo": {
+          "type": "string",
+          "description": "Git URL or 'local:<name>' for internal projects."
+        },
+        "source_commit": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{7,40}$|^local$",
+          "description": "Full or abbreviated commit SHA of the source checkout."
+        },
+        "source_file": {
+          "type": "string"
+        },
+        "decl_name": {
+          "type": "string"
+        },
+        "license": {
+          "type": "string",
+          "description": "SPDX identifier of the source (Apache-2.0, MIT, ...). Internal projects without an assigned licence must say 'UNASSIGNED' and be excluded from redistribution until resolved."
+        },
+        "upstream_toolchain": {
+          "type": ["string", "null"],
+          "description": "lean-toolchain of the source repo (e.g. leanprover/lean4:v4.36.0)."
+        },
+        "compiled_with": {
+          "type": ["string", "null"],
+          "description": "Toolchain the proof was verified with, e.g. leanprover/lean4:v4.36.0. Null => not verified."
+        },
+        "verified_by": {
+          "type": ["string", "null"],
+          "description": "How compilation was established: 'source-repo-build' | 'lake-env-lean:<cmd>' | 'UNVERIFIED'."
+        },
+        "verified": {
+          "type": "boolean",
+          "description": "True only when the proof text in this record has been compiled with Lean."
+        },
+        "extracted_by": {
+          "type": ["string", "null"]
+        },
+        "extracted_at": {
+          "type": ["string", "null"],
+          "format": "date"
+        }
+      },
+      "additionalProperties": true
+    },
+    "hashes": {
+      "type": "object",
+      "required": ["type_sha256", "type_sha256_squash", "stmt_sha256", "stmt_sha256_squash", "decl_sha256"],
+      "properties": {
+        "type_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "type_sha256_squash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "stmt_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "description": "sha256 of normalised binders + type. The auto-removal key for decontamination."
+        },
+        "stmt_sha256_squash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "decl_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "additionalProperties": true
+    },
+    "decontamination": {
+      "type": ["object", "null"],
+      "description": "Filled by scripts/dedup/decontaminate.py: status (clean|quarantined), reasons, checked_against (eval manifest list), checked_at."
+    }
+  },
+  "additionalProperties": true
+}

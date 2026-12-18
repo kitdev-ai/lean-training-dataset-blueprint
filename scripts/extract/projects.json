@@ -1,0 +1,38 @@
+{
+  "_comment": "Project metadata for the extraction lane. Commits are the checkout states at extraction time (2026-12-17). Licences for maxwell-lean and lean-physics-lib were stated by the task coordinator on 2026-12-18 (both Apache-2.0, published publicly; verified via GitHub API on 2026-12-18: kitdev-ai/maxwell-1865-lean and kitdev-ai/ai-physics-lean both exist, public, license Apache-2.0). The local checkouts contain no LICENSE file and none was added, per coordinator instruction. lean-physics-lib is actively developed by another lane; its recorded commit is the state at extraction time.",
+  "projects": {
+    "physlib": {
+      "repo_url": "https://github.com/leanprover-community/physlib",
+      "commit": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
+      "commit_date": "2026-12-17T10:39:42Z",
+      "license": "Apache-2.0",
+      "license_file": "LICENSE",
+      "license_source": "LICENSE file in the source checkout",
+      "local_dir": "../physlib",
+      "lean_version": "leanprover/lean4:v4.36.0",
+      "mathlib_version": "v4.36.0"
+    },
+    "maxwell-lean": {
+      "repo_url": "https://github.com/kitdev-ai/maxwell-1865-lean",
+      "commit": "646f7b91f8cd43c621903f5249804e76947c8c6b",
+      "commit_date": "2026-12-17T20:25:45+05:30",
+      "license": "Apache-2.0",
+      "license_file": null,
+      "license_source": "coordinator statement 2026-12-18; public repo verified Apache-2.0 via GitHub API 2026-12-18; local checkout has no LICENSE file (none added, per instruction)",
+      "local_dir": "../maxwell-lean",
+      "lean_version": "leanprover/lean4:v4.36.0",
+      "mathlib_version": "v4.36.0"
+    },
+    "lean-physics-lib": {
+      "repo_url": "https://github.com/kitdev-ai/ai-physics-lean",
+      "commit": "3f9a4fc241d50078e7d51441b8c50daf076d075a",
+      "commit_date": "2026-12-17T21:54:05+05:30",
+      "license": "Apache-2.0",
+      "license_file": null,
+      "license_source": "coordinator statement 2026-12-18; public repo verified Apache-2.0 via GitHub API 2026-12-18; local checkout has no LICENSE file (none added, per instruction)",
+      "local_dir": "../lean-physics-lib",
+      "lean_version": "leanprover/lean4:v4.36.0",
+      "mathlib_version": "v4.36.0"
+    }
+  }
+}

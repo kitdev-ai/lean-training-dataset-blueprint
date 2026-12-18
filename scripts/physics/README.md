@@ -43,7 +43,7 @@ Dependencies (git, pinned in `lakefile.toml` / `lake-manifest.json`):
 | Package | Source | Commit | Licence |
 |---|---|---|---|
 | Physlib | https://github.com/leanprover-community/physlib | `3a61c790632fbb863b1a9a0f42cb9ff83a46af4f` | Apache-2.0 |
-| MaxwellLean | https://github.com/kitdev-ai/maxwell-1865-lean | `9e4533ed83b00f6dd12a44c47940892a81216342` (placeholder; samples built against pre-release snapshot `646f7b91`) | Apache-2.0 |
+| MaxwellLean | https://github.com/kitdev-ai/maxwell-1865-lean | `PENDING-MAXWELL-REV` (placeholder; samples built against pre-release snapshot `646f7b91`) | Apache-2.0 |
 | Mathlib (via Physlib) | https://github.com/leanprover-community/mathlib4 | `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` (v4.36.0) | Apache-2.0 |
 
 Statements in `PhysicsSeed/` marked `restate` re-state theorems from Physlib or MaxwellLean

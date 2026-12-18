@@ -1,0 +1,1813 @@
+{
+  "inputs": {
+    "data/eval/miniF2F-test.jsonl": 244,
+    "data/eval/miniF2F-valid.jsonl": 256,
+    "data/eval/putnambench-lean4.jsonl": 672,
+    "data/eval/proofnet-lean4.jsonl": 372,
+    "data/eval/physics-eval.jsonl": 356,
+    "data/samples/sft_candidates_physlib.jsonl": 17
+  },
+  "thresholds": {
+    "minhash": 0.75,
+    "containment": 0.9,
+    "shingle_k": 3,
+    "num_perm": 128
+  },
+  "exact_duplicates": [
+    {
+      "stmt_sha256": "42dc3663570d4c36774922db3f683fdf6134be60dabbf2fa95b86bab444c82db",
+      "records": [
+        {
+          "id": "putnambench-lean4:lean4/src/putnam_1998_a3.lean::putnam_1998_a3@6",
+          "eval_set": "putnambench-lean4",
+          "decl_name": "putnam_1998_a3",
+          "source_file": "lean4/src/putnam_1998_a3.lean",
+          "type_head": "∃ a : ℝ, (f a) * (deriv f a) * (iteratedderiv 2 f a) * (iteratedderiv 3 f a) ≥ 0"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:261::Putnam_exercise_1998_a3@261",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Putnam_exercise_1998_a3",
+          "source_file": "proofnet_lean4.jsonl:261",
+          "type_head": "∃ a : ℝ, (f a) * (deriv f a) * (iteratedderiv 2 f a) * (iteratedderiv 3 f a) ≥ 0"
+        }
+      ]
+    }
+  ],
+  "squash_duplicates": [],
+  "same_type_only_review": [
+    {
+      "type_sha256": "e1b90f473762e30da51531b9ec0bac2dcf45a178e48c87f191bb47221390de4e",
+      "records": [
+        {
+          "id": "miniF2F-test:MiniF2F/Test.lean::mathd_numbertheory_227@292",
+          "eval_set": "miniF2F-test",
+          "decl_name": "mathd_numbertheory_227",
+          "source_file": "MiniF2F/Test.lean",
+          "type_head": "n = 5"
+        },
+        {
+          "id": "miniF2F-test:MiniF2F/Test.lean::mathd_numbertheory_293@397",
+          "eval_set": "miniF2F-test",
+          "decl_name": "mathd_numbertheory_293",
+          "source_file": "MiniF2F/Test.lean",
+          "type_head": "n = 5"
+        }
+      ]
+    },
+    {
+      "type_sha256": "7826a211e2e2c527ca7d2226dffd9ddb9b7fe341d52c3b6dd21ba8a12e193ba3",
+      "records": [
+        {
+          "id": "miniF2F-test:MiniF2F/Test.lean::amc12b_2020_p21@434",
+          "eval_set": "miniF2F-test",
+          "decl_name": "amc12b_2020_p21",
+          "source_file": "MiniF2F/Test.lean",
+          "type_head": "s.card = 6"
+        },
+        {
+          "id": "miniF2F-test:MiniF2F/Test.lean::amc12b_2021_p13@1315",
+          "eval_set": "miniF2F-test",
+          "decl_name": "amc12b_2021_p13",
+          "source_file": "MiniF2F/Test.lean",
+          "type_head": "s.card = 6"
+        }
+      ]
+    },
+    {
+      "type_sha256": "b5bc1ffd90912fb18bef6e7d80909192c7a6492896320156d67fbaf104c6544a",
+      "records": [
+        {
+          "id": "miniF2F-test:MiniF2F/Test.lean::imo_1984_p6@747",
+          "eval_set": "miniF2F-test",
+          "decl_name": "imo_1984_p6",
+          "source_file": "MiniF2F/Test.lean",
+          "type_head": "a = 1"
+        },
+        {
+          "id": "miniF2F-test:MiniF2F/Test.lean::numbertheory_exk2powkeqapb2mulbpa2_aeq1@1495",
+          "eval_set": "miniF2F-test",
+          "decl_name": "numbertheory_exk2powkeqapb2mulbpa2_aeq1",
+          "source_file": "MiniF2F/Test.lean",
+          "type_head": "a = 1"
+        }
+      ]
+    },
+    {
+      "type_sha256": "cdf35060859f16c58d922d593b3b070be32086f2db16f6509678bd9b4f63da49",
+      "records": [
+        {
+          "id": "miniF2F-test:MiniF2F/Test.lean::mathd_algebra_17@765",
+          "eval_set": "miniF2F-test",
+          "decl_name": "mathd_algebra_17",
+          "source_file": "MiniF2F/Test.lean",
+          "type_head": "a = 8"
+        },
+        {
+          "id": "miniF2F-test:MiniF2F/Test.lean::mathd_algebra_158@1401",
+          "eval_set": "miniF2F-test",
+          "decl_name": "mathd_algebra_158",
+          "source_file": "MiniF2F/Test.lean",
+          "type_head": "a = 8"
+        }
+      ]
+    },
+    {
+      "type_sha256": "40eb318920f995d04a253c17b191a34726eae3d82ddf872bd2da9c3915ce3157",
+      "records": [
+        {
+          "id": "miniF2F-valid:MiniF2F/Valid.lean::mathd_numbertheory_48@192",
+          "eval_set": "miniF2F-valid",
+          "decl_name": "mathd_numbertheory_48",
+          "source_file": "MiniF2F/Valid.lean",
+          "type_head": "b = answer(4)"
+        },
+        {
+          "id": "miniF2F-valid:MiniF2F/Valid.lean::mathd_numbertheory_48.variants.digits@195",
+          "eval_set": "miniF2F-valid",
+          "decl_name": "mathd_numbertheory_48.variants.digits",
+          "source_file": "MiniF2F/Valid.lean",
+          "type_head": "b = answer(4)"
+        }
+      ]
+    },
+    {
+      "type_sha256": "feb157440a1d84366aff11b7d0a3b374258ee9690a9a704abe5f66fd9f457fc6",
+      "records": [
+        {
+          "id": "miniF2F-valid:MiniF2F/Valid.lean::mathd_algebra_455@364",
+          "eval_set": "miniF2F-valid",
+          "decl_name": "mathd_algebra_455",
+          "source_file": "MiniF2F/Valid.lean",
+          "type_head": "x = answer(3)"
+        },
+        {
+          "id": "miniF2F-valid:MiniF2F/Valid.lean::amc12a_2016_p2@1213",
+          "eval_set": "miniF2F-valid",
+          "decl_name": "amc12a_2016_p2",
+          "source_file": "MiniF2F/Valid.lean",
+          "type_head": "x = answer(3)"
+        }
+      ]
+    },
+    {
+      "type_sha256": "b945a136dd775687c7b1161f4da12382fd3eeb027903af4795a1d52ccff5f477",
+      "records": [
+        {
+          "id": "miniF2F-valid:MiniF2F/Valid.lean::mathd_algebra_126@430",
+          "eval_set": "miniF2F-valid",
+          "decl_name": "mathd_algebra_126",
+          "source_file": "MiniF2F/Valid.lean",
+          "type_head": "(x, y) = answer((15, -11))"
+        },
+        {
+          "id": "miniF2F-valid:MiniF2F/Valid.lean::mathd_algebra_126.variants.lineMap@434",
+          "eval_set": "miniF2F-valid",
+          "decl_name": "mathd_algebra_126.variants.lineMap",
+          "source_file": "MiniF2F/Valid.lean",
+          "type_head": "(x, y) = answer((15, -11))"
+        }
+      ]
+    },
+    {
+      "type_sha256": "8947ac94eadb4e33005ae38803f1c19b55ba8b2808ff90442f5f7e5b9d362717",
+      "records": [
+        {
+          "id": "putnambench-lean4:lean4/src/putnam_1985_a1.lean::putnam_1985_a1@15",
+          "eval_set": "putnambench-lean4",
+          "decl_name": "putnam_1985_a1",
+          "source_file": "lean4/src/putnam_1985_a1.lean",
+          "type_head": "let (a, b, c, d)"
+        },
+        {
+          "id": "putnambench-lean4:lean4/src/putnam_1989_b1.lean::putnam_1989_b1@10",
+          "eval_set": "putnambench-lean4",
+          "decl_name": "putnam_1989_b1",
+          "source_file": "lean4/src/putnam_1989_b1.lean",
+          "type_head": "let (a, b, c, d)"
+        }
+      ]
+    },
+    {
+      "type_sha256": "223c4d2008755108cecabce487fa20fef40c9033f1eec2520bcc8d1357d92ce6",
+      "records": [
+        {
+          "id": "putnambench-lean4:lean4/src/putnam_2012_a2.lean::putnam_2012_a2@8",
+          "eval_set": "putnambench-lean4",
+          "decl_name": "putnam_2012_a2",
+          "source_file": "lean4/src/putnam_2012_a2.lean",
+          "type_head": "a = b"
+        },
+        {
+          "id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::eq_of_val_eq@87",
+          "eval_set": "physics-eval",
+          "decl_name": "eq_of_val_eq",
+          "source_file": "Physlib/Electromagnetism/Kinematics/EMPotential.lean",
+          "type_head": "a = b"
+        }
+      ]
+    },
+    {
+      "type_sha256": "4bc257eb967020a9c535d15c19fad7a863a8bb69d5eb0c9be21cd371534d1d60",
+      "records": [
+        {
+          "id": "putnambench-lean4:lean4/src/putnam_2020_b5.lean::putnam_2020_b5@8",
+          "eval_set": "putnambench-lean4",
+          "decl_name": "putnam_2020_b5",
+          "source_file": "lean4/src/putnam_2020_b5.lean",
+          "type_head": "3 - z 0 - z 1 - z 2 - z 3 + (z 0) * (z 1) * (z 2) * (z 3) ≠ 0"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:251::Putnam_exercise_2020_b5@251",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Putnam_exercise_2020_b5",
+          "source_file": "proofnet_lean4.jsonl:251",
+          "type_head": "3 - z 0 - z 1 - z 2 - z 3 + (z 0) * (z 1) * (z 2) * (z 3) ≠ 0"
+        }
+      ]
+    },
+    {
+      "type_sha256": "bebaae02c2ac9f0d42848b922389708e70243b7fae2acf931380ed6353f5668a",
+      "records": [
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:1::Shakarchi_exercise_1_13a@1",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Shakarchi_exercise_1_13a",
+          "source_file": "proofnet_lean4.jsonl:1",
+          "type_head": "f a = f b"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:2::Shakarchi_exercise_1_13b@2",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Shakarchi_exercise_1_13b",
+          "source_file": "proofnet_lean4.jsonl:2",
+          "type_head": "f a = f b"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:3::Shakarchi_exercise_1_13c@3",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Shakarchi_exercise_1_13c",
+          "source_file": "proofnet_lean4.jsonl:3",
+          "type_head": "f a = f b"
+        }
+      ]
+    },
+    {
+      "type_sha256": "a638e3099b4671d14b720b55a23547de30bb39fe2590009db721389b86f1e259",
+      "records": [
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:18::Herstein_exercise_2_1_21@18",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Herstein_exercise_2_1_21",
+          "source_file": "proofnet_lean4.jsonl:18",
+          "type_head": "commgroup g"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:21::Herstein_exercise_2_2_3@21",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Herstein_exercise_2_2_3",
+          "source_file": "proofnet_lean4.jsonl:21",
+          "type_head": "commgroup g"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:22::Herstein_exercise_2_2_5@22",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Herstein_exercise_2_2_5",
+          "source_file": "proofnet_lean4.jsonl:22",
+          "type_head": "commgroup g"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:31::Herstein_exercise_2_5_43@31",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Herstein_exercise_2_5_43",
+          "source_file": "proofnet_lean4.jsonl:31",
+          "type_head": "commgroup g"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:165::Dummit_Foote_exercise_4_5_28@165",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Dummit_Foote_exercise_4_5_28",
+          "source_file": "proofnet_lean4.jsonl:165",
+          "type_head": "commgroup g"
+        }
+      ]
+    },
+    {
+      "type_sha256": "d0c5351d153dc0a5d9619a23cacc45b4b8acde1d16fa98f6db18c236555aa644",
+      "records": [
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:28::Herstein_exercise_2_5_30@28",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Herstein_exercise_2_5_30",
+          "source_file": "proofnet_lean4.jsonl:28",
+          "type_head": "subgroup.characteristic h"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:29::Herstein_exercise_2_5_31@29",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Herstein_exercise_2_5_31",
+          "source_file": "proofnet_lean4.jsonl:29",
+          "type_head": "subgroup.characteristic h"
+        }
+      ]
+    },
+    {
+      "type_sha256": "9c54ccacd2fabc12ae3c383e246d7693296388d90f05c24ff7eccbdfa06f2451",
+      "records": [
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:36::Herstein_exercise_2_8_12@36",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Herstein_exercise_2_8_12",
+          "source_file": "proofnet_lean4.jsonl:36",
+          "type_head": "g ≃* h"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:37::Herstein_exercise_2_8_15@37",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Herstein_exercise_2_8_15",
+          "source_file": "proofnet_lean4.jsonl:37",
+          "type_head": "g ≃* h"
+        }
+      ]
+    },
+    {
+      "type_sha256": "a4086f528d51c0cd1dfc488dc783531261c4186f915f4130642f4b6ab55eec6a",
+      "records": [
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:46::Herstein_exercise_4_2_5@46",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Herstein_exercise_4_2_5",
+          "source_file": "proofnet_lean4.jsonl:46",
+          "type_head": "commring r"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:171::Dummit_Foote_exercise_7_1_15@171",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Dummit_Foote_exercise_7_1_15",
+          "source_file": "proofnet_lean4.jsonl:171",
+          "type_head": "commring r"
+        }
+      ]
+    },
+    {
+      "type_sha256": "92dd58435d2b09c0f0189c1f268c6350b68e91ca1204d46325e49575df95deae",
+      "records": [
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:73::Pugh_exercise_3_1@73",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Pugh_exercise_3_1",
+          "source_file": "proofnet_lean4.jsonl:73",
+          "type_head": "∃ c, f = λ x => c"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:242::Rudin_exercise_5_1@242",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Rudin_exercise_5_1",
+          "source_file": "proofnet_lean4.jsonl:242",
+          "type_head": "∃ c, f = λ x => c"
+        }
+      ]
+    },
+    {
+      "type_sha256": "c128b681d290ed300d7d92c0c4831684d91512bf7b603e673bda00799c26cda1",
+      "records": [
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:147::Dummit_Foote_exercise_4_2_14@147",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Dummit_Foote_exercise_4_2_14",
+          "source_file": "proofnet_lean4.jsonl:147",
+          "type_head": "¬ issimplegroup g"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:160::Dummit_Foote_exercise_4_5_19@160",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Dummit_Foote_exercise_4_5_19",
+          "source_file": "proofnet_lean4.jsonl:160",
+          "type_head": "¬ issimplegroup g"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:161::Dummit_Foote_exercise_4_5_20@161",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Dummit_Foote_exercise_4_5_20",
+          "source_file": "proofnet_lean4.jsonl:161",
+          "type_head": "¬ issimplegroup g"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:162::Dummit_Foote_exercise_4_5_21@162",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Dummit_Foote_exercise_4_5_21",
+          "source_file": "proofnet_lean4.jsonl:162",
+          "type_head": "¬ issimplegroup g"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:163::Dummit_Foote_exercise_4_5_22@163",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Dummit_Foote_exercise_4_5_22",
+          "source_file": "proofnet_lean4.jsonl:163",
+          "type_head": "¬ issimplegroup g"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:164::Dummit_Foote_exercise_4_5_23@164",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Dummit_Foote_exercise_4_5_23",
+          "source_file": "proofnet_lean4.jsonl:164",
+          "type_head": "¬ issimplegroup g"
+        }
+      ]
+    },
+    {
+      "type_sha256": "63eb5a038cb362ee35384c02d6727f860088b45c36b3cd966baf17d5d5edafc9",
+      "records": [
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:154::Dummit_Foote_exercise_4_5_13@154",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Dummit_Foote_exercise_4_5_13",
+          "source_file": "proofnet_lean4.jsonl:154",
+          "type_head": "∃ (p : ℕ) (p : sylow p g), p.normal"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:155::Dummit_Foote_exercise_4_5_14@155",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Dummit_Foote_exercise_4_5_14",
+          "source_file": "proofnet_lean4.jsonl:155",
+          "type_head": "∃ (p : ℕ) (p : sylow p g), p.normal"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:156::Dummit_Foote_exercise_4_5_15@156",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Dummit_Foote_exercise_4_5_15",
+          "source_file": "proofnet_lean4.jsonl:156",
+          "type_head": "∃ (p : ℕ) (p : sylow p g), p.normal"
+        }
+      ]
+    },
+    {
+      "type_sha256": "d6312f9bd77fb7a367f82a75d85a1459d9253af6ce0e3f0bb4545bb9fec055d5",
+      "records": [
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:272::Artin_exercise_6_4_2@272",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Artin_exercise_6_4_2",
+          "source_file": "proofnet_lean4.jsonl:272",
+          "type_head": "issimplegroup g → false"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:273::Artin_exercise_6_4_3@273",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Artin_exercise_6_4_3",
+          "source_file": "proofnet_lean4.jsonl:273",
+          "type_head": "issimplegroup g → false"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:274::Artin_exercise_6_4_12@274",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Artin_exercise_6_4_12",
+          "source_file": "proofnet_lean4.jsonl:274",
+          "type_head": "issimplegroup g → false"
+        }
+      ]
+    },
+    {
+      "type_sha256": "7256075ebd07851e67b9c312718f95bdc0469be69ef771c9cb11dba470f191f1",
+      "records": [
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:318::Munkres_exercise_13_5a@318",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Munkres_exercise_13_5a",
+          "source_file": "proofnet_lean4.jsonl:318",
+          "type_head": "generatefrom a = generatefrom (sinter {t | is_topology x t ∧ a ⊆ t})"
+        },
+        {
+          "id": "proofnet-lean4:proofnet_lean4.jsonl:319::Munkres_exercise_13_5b@319",
+          "eval_set": "proofnet-lean4",
+          "decl_name": "Munkres_exercise_13_5b",
+          "source_file": "proofnet_lean4.jsonl:319",
+          "type_head": "generatefrom a = generatefrom (sinter {t | is_topology x t ∧ a ⊆ t})"
+        }
+      ]
+    },
+    {
+      "type_sha256": "26f6504dda039234897a349b8a2d849825de789a6a168231496dafd48e733a18",
+      "records": [
+        {
+          "id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::eqH_vec@307",
+          "eval_set": "physics-eval",
+          "decl_name": "eqH_vec",
+          "source_file": "MaxwellLean/Maxwell1865Full.lean",
+          "type_head": "dt m.e + div m.j = 0"
+        },
+        {
+          "id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::continuity@343",
+          "eval_set": "physics-eval",
+          "decl_name": "continuity",
+          "source_file": "MaxwellLean/Maxwell1865Full.lean",
+          "type_head": "dt m.e + div m.j = 0"
+        }
+      ]
+    },
+    {
+      "type_sha256": "1967810a19da78afc7f265ee7771622fcd5b87f6356e5a932750c76597b11100",
+      "records": [
+        {
+          "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::angularFrequency_pos_of_underdamped@417",
+          "eval_set": "physics-eval",
+          "decl_name": "angularFrequency_pos_of_underdamped",
+          "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+          "type_head": "0 < s.angularfrequency"
+        },
+        {
+          "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::angularFrequency_pos_of_overdamped@438",
+          "eval_set": "physics-eval",
+          "decl_name": "angularFrequency_pos_of_overdamped",
+          "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+          "type_head": "0 < s.angularfrequency"
+        }
+      ]
+    },
+    {
+      "type_sha256": "8790e833dc3c8629afe809db45a1088298033a460f052c4eef3689fdaad9a4a9",
+      "records": [
+        {
+          "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::angularFrequency_ne_zero_of_underdamped@423",
+          "eval_set": "physics-eval",
+          "decl_name": "angularFrequency_ne_zero_of_underdamped",
+          "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+          "type_head": "s.angularfrequency ≠ 0"
+        },
+        {
+          "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::angularFrequency_ne_zero_of_overdamped@444",
+          "eval_set": "physics-eval",
+          "decl_name": "angularFrequency_ne_zero_of_overdamped",
+          "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+          "type_head": "s.angularfrequency ≠ 0"
+        }
+      ]
+    },
+    {
+      "type_sha256": "14f728f6e6d26aaba43cd3aad4951a160afb45b4a685e8c5a373137d51d1e345",
+      "records": [
+        {
+          "id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::differentiable_deriv@667",
+          "eval_set": "physics-eval",
+          "decl_name": "differentiable_deriv",
+          "source_file": "Physlib/Electromagnetism/Kinematics/EMPotential.lean",
+          "type_head": "differentiable ℝ a.deriv"
+        },
+        {
+          "id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::differentiable_deriv_of_smooth@673",
+          "eval_set": "physics-eval",
+          "decl_name": "differentiable_deriv_of_smooth",
+          "source_file": "Physlib/Electromagnetism/Kinematics/EMPotential.lean",
+          "type_head": "differentiable ℝ a.deriv"
+        }
+      ]
+    },
+    {
+      "type_sha256": "39481448e4f5208bc527aad906c14f7e11c48dc451904eaaf10d203d25e0f870",
+      "records": [
+        {
+          "id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::IsClosable.defectNumber_eq_of_mem_ball@375",
+          "eval_set": "physics-eval",
+          "decl_name": "IsClosable.defectNumber_eq_of_mem_ball",
+          "source_file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean",
+          "type_head": "t.defectnumber z₁ = t.defectnumber z₂"
+        },
+        {
+          "id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::IsClosable.defectNumber_const@403",
+          "eval_set": "physics-eval",
+          "decl_name": "IsClosable.defectNumber_const",
+          "source_file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean",
+          "type_head": "t.defectnumber z₁ = t.defectnumber z₂"
+        }
+      ]
+    },
+    {
+      "type_sha256": "cc8c08682518acbcbc3bc8218158177421daa890c56f4032f11bdeb8e4d8a3a6",
+      "records": [
+        {
+          "id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::induction_on_pure@256",
+          "eval_set": "physics-eval",
+          "decl_name": "induction_on_pure",
+          "source_file": "Physlib/Relativity/Tensors/Basic.lean",
+          "type_head": "p t"
+        },
+        {
+          "id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::induction_on_basis@336",
+          "eval_set": "physics-eval",
+          "decl_name": "induction_on_basis",
+          "source_file": "Physlib/Relativity/Tensors/Basic.lean",
+          "type_head": "p t"
+        }
+      ]
+    }
+  ],
+  "near_duplicates": [
+    {
+      "a": {
+        "id": "putnambench-lean4:lean4/src/putnam_1985_a1.lean::putnam_1985_a1@15",
+        "eval_set": "putnambench-lean4",
+        "decl_name": "putnam_1985_a1",
+        "source_file": "lean4/src/putnam_1985_a1.lean",
+        "type_head": "let (a, b, c, d)"
+      },
+      "b": {
+        "id": "putnambench-lean4:lean4/src/putnam_1989_b1.lean::putnam_1989_b1@10",
+        "eval_set": "putnambench-lean4",
+        "decl_name": "putnam_1989_b1",
+        "source_file": "lean4/src/putnam_1989_b1.lean",
+        "type_head": "let (a, b, c, d)"
+      },
+      "jaccard": 0.0708,
+      "containment": 1.0,
+      "minhash": 0.0
+    },
+    {
+      "a": {
+        "id": "putnambench-lean4:lean4/src/putnam_1998_a3.lean::putnam_1998_a3@6",
+        "eval_set": "putnambench-lean4",
+        "decl_name": "putnam_1998_a3",
+        "source_file": "lean4/src/putnam_1998_a3.lean",
+        "type_head": "∃ a : ℝ, (f a) * (deriv f a) * (iteratedderiv 2 f a) * (iteratedderiv 3 f a) ≥ 0"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:261::Putnam_exercise_1998_a3@261",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Putnam_exercise_1998_a3",
+        "source_file": "proofnet_lean4.jsonl:261",
+        "type_head": "∃ a : ℝ, (f a) * (deriv f a) * (iteratedderiv 2 f a) * (iteratedderiv 3 f a) ≥ 0"
+      },
+      "jaccard": 1.0,
+      "containment": 1.0,
+      "minhash": 1.0
+    },
+    {
+      "a": {
+        "id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::eqH_vec@307",
+        "eval_set": "physics-eval",
+        "decl_name": "eqH_vec",
+        "source_file": "MaxwellLean/Maxwell1865Full.lean",
+        "type_head": "dt m.e + div m.j = 0"
+      },
+      "b": {
+        "id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::continuity@343",
+        "eval_set": "physics-eval",
+        "decl_name": "continuity",
+        "source_file": "MaxwellLean/Maxwell1865Full.lean",
+        "type_head": "dt m.e + div m.j = 0"
+      },
+      "jaccard": 0.2647,
+      "containment": 1.0,
+      "minhash": 0.0
+    },
+    {
+      "a": {
+        "id": "sft:Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean::spectralRadiance_pos@109",
+        "eval_set": null,
+        "decl_name": "spectralRadiance_pos",
+        "source_file": "Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean",
+        "type_head": "0 < b.spectralradiance c kb ν"
+      },
+      "b": {
+        "id": "sft:Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean::spectralRadiance_nonneg@121",
+        "eval_set": null,
+        "decl_name": "spectralRadiance_nonneg",
+        "source_file": "Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean",
+        "type_head": "0 ≤ b.spectralradiance c kb ν"
+      },
+      "jaccard": 0.902,
+      "containment": 0.9583,
+      "minhash": 0.9375
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:272::Artin_exercise_6_4_2@272",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Artin_exercise_6_4_2",
+        "source_file": "proofnet_lean4.jsonl:272",
+        "type_head": "issimplegroup g → false"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:273::Artin_exercise_6_4_3@273",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Artin_exercise_6_4_3",
+        "source_file": "proofnet_lean4.jsonl:273",
+        "type_head": "issimplegroup g → false"
+      },
+      "jaccard": 0.8776,
+      "containment": 0.9556,
+      "minhash": 0.875
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:1::Shakarchi_exercise_1_13a@1",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Shakarchi_exercise_1_13a",
+        "source_file": "proofnet_lean4.jsonl:1",
+        "type_head": "f a = f b"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:2::Shakarchi_exercise_1_13b@2",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Shakarchi_exercise_1_13b",
+        "source_file": "proofnet_lean4.jsonl:2",
+        "type_head": "f a = f b"
+      },
+      "jaccard": 0.9032,
+      "containment": 0.9492,
+      "minhash": 0.9141
+    },
+    {
+      "a": {
+        "id": "putnambench-lean4:lean4/src/putnam_2000_a2.lean::putnam_2000_a2@8",
+        "eval_set": "putnambench-lean4",
+        "decl_name": "putnam_2000_a2",
+        "source_file": "lean4/src/putnam_2000_a2.lean",
+        "type_head": "∀ n : ℕ, ∃ n : ℤ, ∃ i : fin 6 → ℕ, n > n ∧ n = (i 0)^2 + (i 1)^2 ∧ n + 1 = (i 2)^2 + (i 3)^2 ∧ n + 2 = (i 4)^2 + (i 5)^2"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:259::Putnam_exercise_2000_a2@259",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Putnam_exercise_2000_a2",
+        "source_file": "proofnet_lean4.jsonl:259",
+        "type_head": "∀ n : ℕ, ∃ n : ℕ, n > n ∧ ∃ i : fin 6 → ℕ, n = (i 0)^2 + (i 1)^2 ∧ n + 1 = (i 2)^2 + (i 3)^2 ∧ n + 2 = (i 4)^2 + (i 5)^2"
+      },
+      "jaccard": 0.8448,
+      "containment": 0.9423,
+      "minhash": 0.8438
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::lt_of_mem_I_of_decelerating@281",
+        "eval_set": "physics-eval",
+        "decl_name": "lt_of_mem_I_of_decelerating",
+        "source_file": "Physlib/Cosmology/FLRW/Basic.lean",
+        "type_head": "t₀.val - u.a t₀ / ∂ₜ u.a t₀ < t.val"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::bddBelow_I_of_decelerating@296",
+        "eval_set": "physics-eval",
+        "decl_name": "bddBelow_I_of_decelerating",
+        "source_file": "Physlib/Cosmology/FLRW/Basic.lean",
+        "type_head": "bddbelow u.i"
+      },
+      "jaccard": 0.6711,
+      "containment": 0.9273,
+      "minhash": 0.7109
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::permT_congr_eq_id@545",
+        "eval_set": "physics-eval",
+        "decl_name": "permT_congr_eq_id",
+        "source_file": "Physlib/Relativity/Tensors/Basic.lean",
+        "type_head": "permt σ (hσ) t = t"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::permT_congr_eq_id'@551",
+        "eval_set": "physics-eval",
+        "decl_name": "permT_congr_eq_id'",
+        "source_file": "Physlib/Relativity/Tensors/Basic.lean",
+        "type_head": "permt σ (hσ) t = t1"
+      },
+      "jaccard": 0.7541,
+      "containment": 0.92,
+      "minhash": 0.8281
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:154::Dummit_Foote_exercise_4_5_13@154",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_13",
+        "source_file": "proofnet_lean4.jsonl:154",
+        "type_head": "∃ (p : ℕ) (p : sylow p g), p.normal"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:155::Dummit_Foote_exercise_4_5_14@155",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_14",
+        "source_file": "proofnet_lean4.jsonl:155",
+        "type_head": "∃ (p : ℕ) (p : sylow p g), p.normal"
+      },
+      "jaccard": 0.85,
+      "containment": 0.9189,
+      "minhash": 0.8438
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:154::Dummit_Foote_exercise_4_5_13@154",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_13",
+        "source_file": "proofnet_lean4.jsonl:154",
+        "type_head": "∃ (p : ℕ) (p : sylow p g), p.normal"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:156::Dummit_Foote_exercise_4_5_15@156",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_15",
+        "source_file": "proofnet_lean4.jsonl:156",
+        "type_head": "∃ (p : ℕ) (p : sylow p g), p.normal"
+      },
+      "jaccard": 0.85,
+      "containment": 0.9189,
+      "minhash": 0.8516
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:155::Dummit_Foote_exercise_4_5_14@155",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_14",
+        "source_file": "proofnet_lean4.jsonl:155",
+        "type_head": "∃ (p : ℕ) (p : sylow p g), p.normal"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:156::Dummit_Foote_exercise_4_5_15@156",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_15",
+        "source_file": "proofnet_lean4.jsonl:156",
+        "type_head": "∃ (p : ℕ) (p : sylow p g), p.normal"
+      },
+      "jaccard": 0.85,
+      "containment": 0.9189,
+      "minhash": 0.8672
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:316::Munkres_exercise_13_4b1@316",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Munkres_exercise_13_4b1",
+        "source_file": "proofnet_lean4.jsonl:316",
+        "type_head": "∃! t', is_topology x t' ∧ (∀ i, t i ⊆ t') ∧ ∀ t'', is_topology x t'' → (∀ i, t i ⊆ t'') → t'' ⊆ t'"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:317::Munkres_exercise_13_4b2@317",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Munkres_exercise_13_4b2",
+        "source_file": "proofnet_lean4.jsonl:317",
+        "type_head": "∃! t', is_topology x t' ∧ (∀ i, t' ⊆ t i) ∧ ∀ t'', is_topology x t'' → (∀ i, t'' ⊆ t i) → t' ⊆ t''"
+      },
+      "jaccard": 0.8235,
+      "containment": 0.918,
+      "minhash": 0.8672
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:366::Munkres_exercise_32_3@366",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Munkres_exercise_32_3",
+        "source_file": "proofnet_lean4.jsonl:366",
+        "type_head": "regularspace x"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:367::Munkres_exercise_33_7@367",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Munkres_exercise_33_7",
+        "source_file": "proofnet_lean4.jsonl:367",
+        "type_head": "∀ x a, isclosed a ∧ ¬ x ∈ a → ∃ (f : x → i), continuous f ∧ f x = 1 ∧ f '' a = {0}"
+      },
+      "jaccard": 0.3607,
+      "containment": 0.9167,
+      "minhash": 0.4219
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::mem_spectrum_iff@718",
+        "eval_set": "physics-eval",
+        "decl_name": "mem_spectrum_iff",
+        "source_file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean",
+        "type_head": "z ∈ σ t ↔ (t - z • 1).tofun.ker ≠ ⊥ ∨ (t - z • 1).tofun.range ≠ ⊤ ∨ ¬continuous (𝑅 t z)"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::mem_pointSpectrum_iff@744",
+        "eval_set": "physics-eval",
+        "decl_name": "mem_pointSpectrum_iff",
+        "source_file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean",
+        "type_head": "z ∈ σᵖ t ↔ (t - z • 1).tofun.ker ≠ ⊥"
+      },
+      "jaccard": 0.6275,
+      "containment": 0.9143,
+      "minhash": 0.6562
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:1::Shakarchi_exercise_1_13a@1",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Shakarchi_exercise_1_13a",
+        "source_file": "proofnet_lean4.jsonl:1",
+        "type_head": "f a = f b"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:3::Shakarchi_exercise_1_13c@3",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Shakarchi_exercise_1_13c",
+        "source_file": "proofnet_lean4.jsonl:3",
+        "type_head": "f a = f b"
+      },
+      "jaccard": 0.8281,
+      "containment": 0.9138,
+      "minhash": 0.8828
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:2::Shakarchi_exercise_1_13b@2",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Shakarchi_exercise_1_13b",
+        "source_file": "proofnet_lean4.jsonl:2",
+        "type_head": "f a = f b"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:3::Shakarchi_exercise_1_13c@3",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Shakarchi_exercise_1_13c",
+        "source_file": "proofnet_lean4.jsonl:3",
+        "type_head": "f a = f b"
+      },
+      "jaccard": 0.8281,
+      "containment": 0.9138,
+      "minhash": 0.9062
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:75::Pugh_exercise_3_63a@75",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Pugh_exercise_3_63a",
+        "source_file": "proofnet_lean4.jsonl:75",
+        "type_head": "∃ l, tendsto f attop (𝓝 l)"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:76::Pugh_exercise_3_63b@76",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Pugh_exercise_3_63b",
+        "source_file": "proofnet_lean4.jsonl:76",
+        "type_head": "¬ ∃ l, tendsto f attop (𝓝 l)"
+      },
+      "jaccard": 0.8226,
+      "containment": 0.9107,
+      "minhash": 0.8594
+    },
+    {
+      "a": {
+        "id": "physics-eval:MaxwellLean/VectorIdentities.lean::VectorField.ContDiff.add@63",
+        "eval_set": "physics-eval",
+        "decl_name": "VectorField.ContDiff.add",
+        "source_file": "MaxwellLean/VectorIdentities.lean",
+        "type_head": "(a + b).contdiff n"
+      },
+      "b": {
+        "id": "physics-eval:MaxwellLean/VectorIdentities.lean::VectorField.ContDiff.sub@67",
+        "eval_set": "physics-eval",
+        "decl_name": "VectorField.ContDiff.sub",
+        "source_file": "MaxwellLean/VectorIdentities.lean",
+        "type_head": "(a - b).contdiff n"
+      },
+      "jaccard": 0.8333,
+      "containment": 0.9091,
+      "minhash": 0.9062
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::decayRate_pos@348",
+        "eval_set": "physics-eval",
+        "decl_name": "decayRate_pos",
+        "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+        "type_head": "0 < s.decayrate"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::qualityFactor_pos@507",
+        "eval_set": "physics-eval",
+        "decl_name": "qualityFactor_pos",
+        "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+        "type_head": "0 < s.qualityfactor"
+      },
+      "jaccard": 0.8333,
+      "containment": 0.9091,
+      "minhash": 0.8438
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::decayRate_pos@348",
+        "eval_set": "physics-eval",
+        "decl_name": "decayRate_pos",
+        "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+        "type_head": "0 < s.decayrate"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::decayRate_mul_relaxationTime@559",
+        "eval_set": "physics-eval",
+        "decl_name": "decayRate_mul_relaxationTime",
+        "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+        "type_head": "s.decayrate * s.relaxationtime = 1"
+      },
+      "jaccard": 0.5263,
+      "containment": 0.9091,
+      "minhash": 0.5547
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::decayRate_pos@348",
+        "eval_set": "physics-eval",
+        "decl_name": "decayRate_pos",
+        "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+        "type_head": "0 < s.decayrate"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::relaxationTime_pos@563",
+        "eval_set": "physics-eval",
+        "decl_name": "relaxationTime_pos",
+        "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+        "type_head": "0 < s.relaxationtime"
+      },
+      "jaccard": 0.8333,
+      "containment": 0.9091,
+      "minhash": 0.8047
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::angularFrequency_pos_of_underdamped@417",
+        "eval_set": "physics-eval",
+        "decl_name": "angularFrequency_pos_of_underdamped",
+        "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+        "type_head": "0 < s.angularfrequency"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::angularFrequency_sq_eq_mul_qualityFactor@547",
+        "eval_set": "physics-eval",
+        "decl_name": "angularFrequency_sq_eq_mul_qualityFactor",
+        "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+        "type_head": "s.angularfrequency ^ 2 = s.ω ^ 2 * (1 - 1 / (4 * s.qualityfactor ^ 2))"
+      },
+      "jaccard": 0.2326,
+      "containment": 0.9091,
+      "minhash": 0.0
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::qualityFactor_pos@507",
+        "eval_set": "physics-eval",
+        "decl_name": "qualityFactor_pos",
+        "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+        "type_head": "0 < s.qualityfactor"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::isUnderdamped_iff_half_lt_qualityFactor@525",
+        "eval_set": "physics-eval",
+        "decl_name": "isUnderdamped_iff_half_lt_qualityFactor",
+        "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+        "type_head": "s.isunderdamped ↔ 1 / 2 < s.qualityfactor"
+      },
+      "jaccard": 0.5,
+      "containment": 0.9091,
+      "minhash": 0.5156
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::qualityFactor_pos@507",
+        "eval_set": "physics-eval",
+        "decl_name": "qualityFactor_pos",
+        "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+        "type_head": "0 < s.qualityfactor"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::isCriticallyDamped_iff_qualityFactor_eq_half@532",
+        "eval_set": "physics-eval",
+        "decl_name": "isCriticallyDamped_iff_qualityFactor_eq_half",
+        "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+        "type_head": "s.iscriticallydamped ↔ s.qualityfactor = 1 / 2"
+      },
+      "jaccard": 0.4762,
+      "containment": 0.9091,
+      "minhash": 0.5078
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::qualityFactor_pos@507",
+        "eval_set": "physics-eval",
+        "decl_name": "qualityFactor_pos",
+        "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+        "type_head": "0 < s.qualityfactor"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::isOverdamped_iff_qualityFactor_lt_half@539",
+        "eval_set": "physics-eval",
+        "decl_name": "isOverdamped_iff_qualityFactor_lt_half",
+        "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+        "type_head": "s.isoverdamped ↔ s.qualityfactor < 1 / 2"
+      },
+      "jaccard": 0.4762,
+      "containment": 0.9091,
+      "minhash": 0.4531
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::qualityFactor_pos@507",
+        "eval_set": "physics-eval",
+        "decl_name": "qualityFactor_pos",
+        "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+        "type_head": "0 < s.qualityfactor"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::relaxationTime_pos@563",
+        "eval_set": "physics-eval",
+        "decl_name": "relaxationTime_pos",
+        "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+        "type_head": "0 < s.relaxationtime"
+      },
+      "jaccard": 0.8333,
+      "containment": 0.9091,
+      "minhash": 0.8125
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::decayRate_mul_relaxationTime@559",
+        "eval_set": "physics-eval",
+        "decl_name": "decayRate_mul_relaxationTime",
+        "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+        "type_head": "s.decayrate * s.relaxationtime = 1"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::relaxationTime_pos@563",
+        "eval_set": "physics-eval",
+        "decl_name": "relaxationTime_pos",
+        "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+        "type_head": "0 < s.relaxationtime"
+      },
+      "jaccard": 0.5263,
+      "containment": 0.9091,
+      "minhash": 0.5312
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::tendsto_sinh_rx_over_x@64",
+        "eval_set": "physics-eval",
+        "decl_name": "tendsto_sinh_rx_over_x",
+        "source_file": "Physlib/Cosmology/FLRW/Basic.lean",
+        "type_head": "tendsto (fun x : ℝ => real.sinh (r * x) / x) (𝓝[≠] 0) (𝓝 r)"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::tendsto_sin_rx_over_x@83",
+        "eval_set": "physics-eval",
+        "decl_name": "tendsto_sin_rx_over_x",
+        "source_file": "Physlib/Cosmology/FLRW/Basic.lean",
+        "type_head": "tendsto (fun x : ℝ => real.sin (r * x) / x) (𝓝[≠] 0) (𝓝 r)"
+      },
+      "jaccard": 0.8333,
+      "containment": 0.9091,
+      "minhash": 0.8906
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::contDiff_deriv_deriv_component@339",
+        "eval_set": "physics-eval",
+        "decl_name": "contDiff_deriv_deriv_component",
+        "source_file": "Physlib/Electromagnetism/Kinematics/EMPotential.lean",
+        "type_head": "contdiff ℝ n (fun x => ∂_ μ (fun x => ∂_ ν a x ρ) x)"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::contDiff_deriv_deriv_apply@347",
+        "eval_set": "physics-eval",
+        "decl_name": "contDiff_deriv_deriv_apply",
+        "source_file": "Physlib/Electromagnetism/Kinematics/EMPotential.lean",
+        "type_head": "contdiff ℝ n (fun x => ∂_ μ (∂_ ν a) x ρ)"
+      },
+      "jaccard": 0.8276,
+      "containment": 0.9057,
+      "minhash": 0.7969
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::permT_equivariant@558",
+        "eval_set": "physics-eval",
+        "decl_name": "permT_equivariant",
+        "source_file": "Physlib/Relativity/Tensors/Basic.lean",
+        "type_head": "permt σ h (g • t) = g • permt σ h t"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::permT_eq_zero_iff@644",
+        "eval_set": "physics-eval",
+        "decl_name": "permT_eq_zero_iff",
+        "source_file": "Physlib/Relativity/Tensors/Basic.lean",
+        "type_head": "permt σ h t = 0 ↔ t = 0"
+      },
+      "jaccard": 0.697,
+      "containment": 0.902,
+      "minhash": 0.6016
+    },
+    {
+      "a": {
+        "id": "sft:Physlib/Thermodynamics/IdealGas/Basic.lean::adiabatic_relation_log@46",
+        "eval_set": null,
+        "decl_name": "adiabatic_relation_log",
+        "source_file": "Physlib/Thermodynamics/IdealGas/Basic.lean",
+        "type_head": "c * log (ua / ub) + log (va / vb) = 0"
+      },
+      "b": {
+        "id": "sft:Physlib/Thermodynamics/IdealGas/Basic.lean::adiabatic_relation_UaUbVaVb@75",
+        "eval_set": null,
+        "decl_name": "adiabatic_relation_UaUbVaVb",
+        "source_file": "Physlib/Thermodynamics/IdealGas/Basic.lean",
+        "type_head": "(real.rpow (ua / ub) c) * (va / vb) = 1"
+      },
+      "jaccard": 0.8053,
+      "containment": 0.901,
+      "minhash": 0.8203
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::contDiff_ofVectorPotential@394",
+        "eval_set": "physics-eval",
+        "decl_name": "contDiff_ofVectorPotential",
+        "source_file": "Physlib/Electromagnetism/Kinematics/EMPotential.lean",
+        "type_head": "contdiff ℝ n (ofvectorpotential c a)"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::contDiff_ofPotentials@412",
+        "eval_set": "physics-eval",
+        "decl_name": "contDiff_ofPotentials",
+        "source_file": "Physlib/Electromagnetism/Kinematics/EMPotential.lean",
+        "type_head": "contdiff ℝ n (ofpotentials c φ a)"
+      },
+      "jaccard": 0.6207,
+      "containment": 0.9,
+      "minhash": 0.6562
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::update_same@134",
+        "eval_set": "physics-eval",
+        "decl_name": "update_same",
+        "source_file": "Physlib/Relativity/Tensors/Basic.lean",
+        "type_head": "(update p i x) i = x"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::toTensor_update_add@149",
+        "eval_set": "physics-eval",
+        "decl_name": "toTensor_update_add",
+        "source_file": "Physlib/Relativity/Tensors/Basic.lean",
+        "type_head": "(update p i (x + y)).totensor = (update p i x).totensor + (update p i y).totensor"
+      },
+      "jaccard": 0.6338,
+      "containment": 0.9,
+      "minhash": 0.6016
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::limit_S_saddle@69",
+        "eval_set": "physics-eval",
+        "decl_name": "limit_S_saddle",
+        "source_file": "Physlib/Cosmology/FLRW/Basic.lean",
+        "type_head": "tendsto (fun k : ℝ => k * real.sinh (r / k)) attop (𝓝 r)"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::limit_S_sphere@88",
+        "eval_set": "physics-eval",
+        "decl_name": "limit_S_sphere",
+        "source_file": "Physlib/Cosmology/FLRW/Basic.lean",
+        "type_head": "tendsto (fun k : ℝ => k * real.sin (r / k)) attop (𝓝 r)"
+      },
+      "jaccard": 0.8065,
+      "containment": 0.8929,
+      "minhash": 0.875
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:11::Shakarchi_exercise_3_3@11",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Shakarchi_exercise_3_3",
+        "source_file": "proofnet_lean4.jsonl:11",
+        "type_head": "tendsto (λ y => ∫ x in -y..y, real.cos x / (x ^ 2 + a ^ 2)) attop (𝓝 (real.pi * (real.exp (-a) / a)))"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:12::Shakarchi_exercise_3_4@12",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Shakarchi_exercise_3_4",
+        "source_file": "proofnet_lean4.jsonl:12",
+        "type_head": "tendsto (λ y => ∫ x in -y..y, x * real.sin x / (x ^ 2 + a ^ 2)) attop (𝓝 (real.pi * (real.exp (-a))))"
+      },
+      "jaccard": 0.7794,
+      "containment": 0.8833,
+      "minhash": 0.7578
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::residualSpectrum_subset_spectrum@788",
+        "eval_set": "physics-eval",
+        "decl_name": "residualSpectrum_subset_spectrum",
+        "source_file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean",
+        "type_head": "σʳ t ⊆ σ t"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::residualSpectrum_subset_regularityDomain@791",
+        "eval_set": "physics-eval",
+        "decl_name": "residualSpectrum_subset_regularityDomain",
+        "source_file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean",
+        "type_head": "σʳ t ⊆ t.regularitydomain"
+      },
+      "jaccard": 0.75,
+      "containment": 0.8824,
+      "minhash": 0.7344
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::differentiable_spaceTimeDeriv_of_smooth@306",
+        "eval_set": "physics-eval",
+        "decl_name": "differentiable_spaceTimeDeriv_of_smooth",
+        "source_file": "Physlib/Electromagnetism/Kinematics/EMPotential.lean",
+        "type_head": "differentiable ℝ (∂_ μ a)"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::contDiff_spaceTimeDeriv_of_smooth@313",
+        "eval_set": "physics-eval",
+        "decl_name": "contDiff_spaceTimeDeriv_of_smooth",
+        "source_file": "Physlib/Electromagnetism/Kinematics/EMPotential.lean",
+        "type_head": "contdiff ℝ n (∂_ μ a)"
+      },
+      "jaccard": 0.6905,
+      "containment": 0.8788,
+      "minhash": 0.75
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:160::Dummit_Foote_exercise_4_5_19@160",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_19",
+        "source_file": "proofnet_lean4.jsonl:160",
+        "type_head": "¬ issimplegroup g"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:161::Dummit_Foote_exercise_4_5_20@161",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_20",
+        "source_file": "proofnet_lean4.jsonl:161",
+        "type_head": "¬ issimplegroup g"
+      },
+      "jaccard": 0.7778,
+      "containment": 0.875,
+      "minhash": 0.7109
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:160::Dummit_Foote_exercise_4_5_19@160",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_19",
+        "source_file": "proofnet_lean4.jsonl:160",
+        "type_head": "¬ issimplegroup g"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:162::Dummit_Foote_exercise_4_5_21@162",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_21",
+        "source_file": "proofnet_lean4.jsonl:162",
+        "type_head": "¬ issimplegroup g"
+      },
+      "jaccard": 0.7778,
+      "containment": 0.875,
+      "minhash": 0.7031
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:160::Dummit_Foote_exercise_4_5_19@160",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_19",
+        "source_file": "proofnet_lean4.jsonl:160",
+        "type_head": "¬ issimplegroup g"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:163::Dummit_Foote_exercise_4_5_22@163",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_22",
+        "source_file": "proofnet_lean4.jsonl:163",
+        "type_head": "¬ issimplegroup g"
+      },
+      "jaccard": 0.7778,
+      "containment": 0.875,
+      "minhash": 0.7109
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:160::Dummit_Foote_exercise_4_5_19@160",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_19",
+        "source_file": "proofnet_lean4.jsonl:160",
+        "type_head": "¬ issimplegroup g"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:164::Dummit_Foote_exercise_4_5_23@164",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_23",
+        "source_file": "proofnet_lean4.jsonl:164",
+        "type_head": "¬ issimplegroup g"
+      },
+      "jaccard": 0.7778,
+      "containment": 0.875,
+      "minhash": 0.7109
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:161::Dummit_Foote_exercise_4_5_20@161",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_20",
+        "source_file": "proofnet_lean4.jsonl:161",
+        "type_head": "¬ issimplegroup g"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:162::Dummit_Foote_exercise_4_5_21@162",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_21",
+        "source_file": "proofnet_lean4.jsonl:162",
+        "type_head": "¬ issimplegroup g"
+      },
+      "jaccard": 0.7778,
+      "containment": 0.875,
+      "minhash": 0.7344
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:161::Dummit_Foote_exercise_4_5_20@161",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_20",
+        "source_file": "proofnet_lean4.jsonl:161",
+        "type_head": "¬ issimplegroup g"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:163::Dummit_Foote_exercise_4_5_22@163",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_22",
+        "source_file": "proofnet_lean4.jsonl:163",
+        "type_head": "¬ issimplegroup g"
+      },
+      "jaccard": 0.7778,
+      "containment": 0.875,
+      "minhash": 0.7422
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:161::Dummit_Foote_exercise_4_5_20@161",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_20",
+        "source_file": "proofnet_lean4.jsonl:161",
+        "type_head": "¬ issimplegroup g"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:164::Dummit_Foote_exercise_4_5_23@164",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_23",
+        "source_file": "proofnet_lean4.jsonl:164",
+        "type_head": "¬ issimplegroup g"
+      },
+      "jaccard": 0.7778,
+      "containment": 0.875,
+      "minhash": 0.7188
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:162::Dummit_Foote_exercise_4_5_21@162",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_21",
+        "source_file": "proofnet_lean4.jsonl:162",
+        "type_head": "¬ issimplegroup g"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:163::Dummit_Foote_exercise_4_5_22@163",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_22",
+        "source_file": "proofnet_lean4.jsonl:163",
+        "type_head": "¬ issimplegroup g"
+      },
+      "jaccard": 0.7778,
+      "containment": 0.875,
+      "minhash": 0.7578
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:162::Dummit_Foote_exercise_4_5_21@162",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_21",
+        "source_file": "proofnet_lean4.jsonl:162",
+        "type_head": "¬ issimplegroup g"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:164::Dummit_Foote_exercise_4_5_23@164",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_23",
+        "source_file": "proofnet_lean4.jsonl:164",
+        "type_head": "¬ issimplegroup g"
+      },
+      "jaccard": 0.7778,
+      "containment": 0.875,
+      "minhash": 0.7188
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:163::Dummit_Foote_exercise_4_5_22@163",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_22",
+        "source_file": "proofnet_lean4.jsonl:163",
+        "type_head": "¬ issimplegroup g"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:164::Dummit_Foote_exercise_4_5_23@164",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Dummit_Foote_exercise_4_5_23",
+        "source_file": "proofnet_lean4.jsonl:164",
+        "type_head": "¬ issimplegroup g"
+      },
+      "jaccard": 0.7778,
+      "containment": 0.875,
+      "minhash": 0.7344
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::mem_resolventSet_iff@648",
+        "eval_set": "physics-eval",
+        "decl_name": "mem_resolventSet_iff",
+        "source_file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean",
+        "type_head": "z ∈ ρ t ↔ (t - z • 1).tofun.ker = ⊥ ∧ (t - z • 1).tofun.range = ⊤ ∧ continuous (𝑅 t z)"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::mem_residualSpectrum_iff@784",
+        "eval_set": "physics-eval",
+        "decl_name": "mem_residualSpectrum_iff",
+        "source_file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean",
+        "type_head": "z ∈ σʳ t ↔ (t - z • 1).tofun.ker = ⊥ ∧ (t - z • 1).tofun.range ≠ ⊤ ∧ continuous (𝑅 t z)"
+      },
+      "jaccard": 0.7593,
+      "containment": 0.8723,
+      "minhash": 0.6797
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::decelerationParameter_eq_one_plus_hubbleConstant@406",
+        "eval_set": "physics-eval",
+        "decl_name": "decelerationParameter_eq_one_plus_hubbleConstant",
+        "source_file": "Physlib/Cosmology/FLRW/Basic.lean",
+        "type_head": "decelerationparameter a t = -(1 + ∂ₜ (hubbleconstant a) t / (hubbleconstant a t) ^ 2)"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::deriv_hubbleConstant_eq_neg_sq_mul@417",
+        "eval_set": "physics-eval",
+        "decl_name": "deriv_hubbleConstant_eq_neg_sq_mul",
+        "source_file": "Physlib/Cosmology/FLRW/Basic.lean",
+        "type_head": "∂ₜ (hubbleconstant a) t = -(hubbleconstant a t) ^ 2 * (1 + decelerationparameter a t)"
+      },
+      "jaccard": 0.75,
+      "containment": 0.871,
+      "minhash": 0.7422
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:4::Shakarchi_exercise_1_19a@4",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Shakarchi_exercise_1_19a",
+        "source_file": "proofnet_lean4.jsonl:4",
+        "type_head": "¬ ∃ y, tendsto s attop (𝓝 y)"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:5::Shakarchi_exercise_1_19b@5",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Shakarchi_exercise_1_19b",
+        "source_file": "proofnet_lean4.jsonl:5",
+        "type_head": "∃ y, tendsto s attop (𝓝 y)"
+      },
+      "jaccard": 0.7581,
+      "containment": 0.8704,
+      "minhash": 0.7656
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:18::Herstein_exercise_2_1_21@18",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Herstein_exercise_2_1_21",
+        "source_file": "proofnet_lean4.jsonl:18",
+        "type_head": "commgroup g"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:31::Herstein_exercise_2_5_43@31",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Herstein_exercise_2_5_43",
+        "source_file": "proofnet_lean4.jsonl:31",
+        "type_head": "commgroup g"
+      },
+      "jaccard": 0.7692,
+      "containment": 0.8696,
+      "minhash": 0.7812
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::mul_sinh_as_div@59",
+        "eval_set": "physics-eval",
+        "decl_name": "mul_sinh_as_div",
+        "source_file": "Physlib/Cosmology/FLRW/Basic.lean",
+        "type_head": "k * real.sinh (r / k) = real.sinh (r / k) / (1 / k)"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::mul_sin_as_div@78",
+        "eval_set": "physics-eval",
+        "decl_name": "mul_sin_as_div",
+        "source_file": "Physlib/Cosmology/FLRW/Basic.lean",
+        "type_head": "k * real.sin (r / k) = real.sin (r / k) / (1 / k)"
+      },
+      "jaccard": 0.7692,
+      "containment": 0.8696,
+      "minhash": 0.8359
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:363::Munkres_exercise_32_2a@363",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Munkres_exercise_32_2a",
+        "source_file": "proofnet_lean4.jsonl:363",
+        "type_head": "∀ i, t2space (x i)"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:364::Munkres_exercise_32_2b@364",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Munkres_exercise_32_2b",
+        "source_file": "proofnet_lean4.jsonl:364",
+        "type_head": "∀ i, regularspace (x i)"
+      },
+      "jaccard": 0.7647,
+      "containment": 0.8667,
+      "minhash": 0.7969
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:363::Munkres_exercise_32_2a@363",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Munkres_exercise_32_2a",
+        "source_file": "proofnet_lean4.jsonl:363",
+        "type_head": "∀ i, t2space (x i)"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:365::Munkres_exercise_32_2c@365",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Munkres_exercise_32_2c",
+        "source_file": "proofnet_lean4.jsonl:365",
+        "type_head": "∀ i, normalspace (x i)"
+      },
+      "jaccard": 0.7647,
+      "containment": 0.8667,
+      "minhash": 0.7969
+    },
+    {
+      "a": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:364::Munkres_exercise_32_2b@364",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Munkres_exercise_32_2b",
+        "source_file": "proofnet_lean4.jsonl:364",
+        "type_head": "∀ i, regularspace (x i)"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:365::Munkres_exercise_32_2c@365",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Munkres_exercise_32_2c",
+        "source_file": "proofnet_lean4.jsonl:365",
+        "type_head": "∀ i, normalspace (x i)"
+      },
+      "jaccard": 0.7647,
+      "containment": 0.8667,
+      "minhash": 0.8203
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::angularFrequency_sq_of_underdamped@408",
+        "eval_set": "physics-eval",
+        "decl_name": "angularFrequency_sq_of_underdamped",
+        "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+        "type_head": "s.angularfrequency^2 = s.ω^2 - s.decayrate^2"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::angularFrequency_sq_of_overdamped@429",
+        "eval_set": "physics-eval",
+        "decl_name": "angularFrequency_sq_of_overdamped",
+        "source_file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+        "type_head": "s.angularfrequency^2 = s.decayrate^2 - s.ω^2"
+      },
+      "jaccard": 0.76,
+      "containment": 0.8636,
+      "minhash": 0.7188
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::update_eq_function_update@129",
+        "eval_set": "physics-eval",
+        "decl_name": "update_eq_function_update",
+        "source_file": "Physlib/Relativity/Tensors/Basic.lean",
+        "type_head": "update p i x = function.update p i x"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::update_same@134",
+        "eval_set": "physics-eval",
+        "decl_name": "update_same",
+        "source_file": "Physlib/Relativity/Tensors/Basic.lean",
+        "type_head": "(update p i x) i = x"
+      },
+      "jaccard": 0.7544,
+      "containment": 0.86,
+      "minhash": 0.7422
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::differentiable_deriv@667",
+        "eval_set": "physics-eval",
+        "decl_name": "differentiable_deriv",
+        "source_file": "Physlib/Electromagnetism/Kinematics/EMPotential.lean",
+        "type_head": "differentiable ℝ a.deriv"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::differentiable_deriv_of_smooth@673",
+        "eval_set": "physics-eval",
+        "decl_name": "differentiable_deriv_of_smooth",
+        "source_file": "Physlib/Electromagnetism/Kinematics/EMPotential.lean",
+        "type_head": "differentiable ℝ a.deriv"
+      },
+      "jaccard": 0.75,
+      "containment": 0.8571,
+      "minhash": 0.7266
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::isLowerBound_closure@133",
+        "eval_set": "physics-eval",
+        "decl_name": "isLowerBound_closure",
+        "source_file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean",
+        "type_head": "islowerbound t.closure z c"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::ball_subset_regularityDomain@215",
+        "eval_set": "physics-eval",
+        "decl_name": "ball_subset_regularityDomain",
+        "source_file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean",
+        "type_head": "ball z c ⊆ t.regularitydomain"
+      },
+      "jaccard": 0.7073,
+      "containment": 0.8529,
+      "minhash": 0.7578
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::resolventSet_eq_empty@653",
+        "eval_set": "physics-eval",
+        "decl_name": "resolventSet_eq_empty",
+        "source_file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean",
+        "type_head": "ρ t = ∅"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::spectrum_eq_univ@723",
+        "eval_set": "physics-eval",
+        "decl_name": "spectrum_eq_univ",
+        "source_file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean",
+        "type_head": "σ t = univ"
+      },
+      "jaccard": 0.7419,
+      "containment": 0.8519,
+      "minhash": 0.7578
+    },
+    {
+      "a": {
+        "id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::induction_on_pure@256",
+        "eval_set": "physics-eval",
+        "decl_name": "induction_on_pure",
+        "source_file": "Physlib/Relativity/Tensors/Basic.lean",
+        "type_head": "p t"
+      },
+      "b": {
+        "id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::induction_on_basis@336",
+        "eval_set": "physics-eval",
+        "decl_name": "induction_on_basis",
+        "source_file": "Physlib/Relativity/Tensors/Basic.lean",
+        "type_head": "p t"
+      },
+      "jaccard": 0.7172,
+      "containment": 0.8452,
+      "minhash": 0.75
+    },
+    {
+      "a": {
+        "id": "putnambench-lean4:lean4/src/putnam_2020_b5.lean::putnam_2020_b5@8",
+        "eval_set": "putnambench-lean4",
+        "decl_name": "putnam_2020_b5",
+        "source_file": "lean4/src/putnam_2020_b5.lean",
+        "type_head": "3 - z 0 - z 1 - z 2 - z 3 + (z 0) * (z 1) * (z 2) * (z 3) ≠ 0"
+      },
+      "b": {
+        "id": "proofnet-lean4:proofnet_lean4.jsonl:251::Putnam_exercise_2020_b5@251",
+        "eval_set": "proofnet-lean4",
+        "decl_name": "Putnam_exercise_2020_b5",
+        "source_file": "proofnet_lean4.jsonl:251",
+        "type_head": "3 - z 0 - z 1 - z 2 - z 3 + (z 0) * (z 1) * (z 2) * (z 3) ≠ 0"
+      },
+      "jaccard": 0.6849,
+      "containment": 0.8333,
+      "minhash": 0.75
+    }
+  ],
+  "summary": {
+    "total_records": 1917,
+    "exact_duplicate_groups": 1,
+    "records_in_exact_groups": 2,
+    "squash_duplicate_groups": 0,
+    "records_in_squash_groups": 0,
+    "same_type_only_groups_review": 26,
+    "near_duplicate_pairs": 63
+  },
+  "near_duplicates_truncated": 60
+}

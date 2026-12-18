@@ -1,0 +1,3246 @@
+{
+  "rule": {
+    "physlib": "per domain in ['ClassicalMechanics', 'QuantumMechanics', 'Electromagnetism', 'Relativity', 'Cosmology']: file with most parsed declarations (ties: lexicographic)",
+    "maxwelllean": "top 3 files by parsed declarations (ties: lexicographic)",
+    "train_candidates": "all other files, excluding those transitively importing a held-out file"
+  },
+  "commits": {
+    "physlib": "3a61c790632fbb863b1a9a0f42cb9ff83a46af4f",
+    "maxwell-lean": "646f7b91f8cd43c621903f5249804e76947c8c6b"
+  },
+  "eval_files": [
+    {
+      "file": "MaxwellLean/Maxwell1865Full.lean",
+      "pkg": "MaxwellLean",
+      "decls": 28
+    },
+    {
+      "file": "MaxwellLean/PhyslibBridge.lean",
+      "pkg": "MaxwellLean",
+      "decls": 58
+    },
+    {
+      "file": "MaxwellLean/VectorIdentities.lean",
+      "pkg": "MaxwellLean",
+      "decls": 28
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean",
+      "pkg": "Physlib",
+      "decls": 55
+    },
+    {
+      "file": "Physlib/Cosmology/FLRW/Basic.lean",
+      "pkg": "Physlib",
+      "decls": 24
+    },
+    {
+      "file": "Physlib/Electromagnetism/Kinematics/EMPotential.lean",
+      "pkg": "Physlib",
+      "decls": 40
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean",
+      "pkg": "Physlib",
+      "decls": 60
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/Basic.lean",
+      "pkg": "Physlib",
+      "decls": 64
+    }
+  ],
+  "train_candidate_files": [
+    {
+      "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/Prod.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/SU.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalFieldTheory/GaugeTheory/GlobalGaugeGroup/U1.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalFieldTheory/Local/Variation.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/ConfigurationSpace/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/ConfigurationSpace/Variation.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/DampedHarmonicOscillator/Solution.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/EulerLagrange.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Force.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/FreeParticle/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/HamiltonianMechanics/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/HamiltonianMechanics/HamiltonsEquations.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/HamiltonianMechanics/PoissonBracket.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/KineticEnergy.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Lagrangian.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/PotentialEnergy.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Geometric/Trajectory.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Solution/AmplitudePhase.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Consistency.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Energy.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Solution/InitialData.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Periodicity.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Solution/SpecialPoints.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/HarmonicOscillator/Solution/Uniqueness.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/HarmonicOscillator/WithDim.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Lagrangian/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Lagrangian/Chart.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Lagrangian/CriticalPoint.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Lagrangian/FirstVariation.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Lagrangian/TotalDerivativeEquivalence.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Mass/MassUnit.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/OrbitalMechanics/VisViva.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Pendulum/CoplanarDoublePendulum.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Pendulum/MiscellaneousPendulumPivotMotions.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Equilibria.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Geometric/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Geometric/PhysicalSpace.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Geometric/Trajectory.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Hamiltonian.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/LiftInvariance.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/PeriodFormula.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/ReleasedFromRest.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/SmallAngle.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Solution.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Pendulum/SlidingPendulum.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/PhaseSpace/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/PointParticle/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/PointParticle/ConfigurationSpace.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/CenterOfMass.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/KineticEnergy.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/MomentOfInertia.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Power.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/PointParticle/NewtonianSystem/Virial.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/RigidBody/AngularMomentum.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/RigidBody/AngularVelocity.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/RigidBody/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/RigidBody/KineticEnergy.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/RigidBody/Motion.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/RigidBody/SolidSphere.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Scattering/RigidSphere.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/Vibrations/LinearTriatomic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/WaveEquation/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ClassicalMechanics/WaveEquation/HarmonicWave.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/CondensedMatter/BandTheory/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/CondensedMatter/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/CondensedMatter/Crystal/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/CondensedMatter/Crystal/Bonds.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/CondensedMatter/Crystal/Bravais/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/CondensedMatter/Crystal/Embedding.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/CondensedMatter/Crystal/PeriodicGraph.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/CondensedMatter/Crystal/Symmetry/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/CondensedMatter/Crystal/Symmetry/Decomposition.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/CondensedMatter/Crystal/Symmetry/Species.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/CondensedMatter/LatticeModels/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/CondensedMatter/ManyBody/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/CondensedMatter/Response/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/CondensedMatter/Thermoelectric/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/CondensedMatter/TightBindingChain/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/CondensedMatter/Topology/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Cosmology/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Cosmology/FLRW/Age.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Cosmology/FLRW/ConformalTime.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Cosmology/FLRW/DeSitter.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Cosmology/FLRW/DensityParameters.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Cosmology/FLRW/Distances.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Cosmology/FLRW/EnergyConditions.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Cosmology/FLRW/FriedmannSolution.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Cosmology/FLRW/MatterContent.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Cosmology/FLRW/ReducedHubble.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Cosmology/FLRW/Solutions.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Cosmology/FLRW/SpecificCases/EinsteinDeSitter.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Cosmology/FLRW/SpecificCases/PowerLaw.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Cosmology/FLRW/SpecificCases/RadiationDominated.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Charge/ChargeUnit.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Current/CircularCoil.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Current/InfiniteWire.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Distributional/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Dynamics/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Dynamics/CurrentDensity.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Dynamics/Hamiltonian.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Dynamics/IsExtrema.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Dynamics/KineticTerm.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Dynamics/Lagrangian.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Kinematics/Boosts.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Kinematics/ElectricField.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Kinematics/FieldStrength.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Kinematics/GaugeTransformation.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Kinematics/MagneticField.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Kinematics/ScalarPotential.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Kinematics/VectorPotential.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/PointParticle/OneDimension.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/PointParticle/ThreeDimension.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/TemperedDistributional/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/TemperedDistributional/Dynamics/CurrentDensity.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/TemperedDistributional/Dynamics/IsExtrema.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/TemperedDistributional/Dynamics/KineticTerm.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/TemperedDistributional/Dynamics/Lagrangian.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/TemperedDistributional/ElectricField.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/TemperedDistributional/FieldStrength.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/TemperedDistributional/MagneticField.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/TemperedDistributional/ScalarPotential.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/TemperedDistributional/VectorPotential.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/ThreeDimension/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/ThreeDimension/MaxwellEquations.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Vacuum/Constant.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Vacuum/HarmonicWave.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Electromagnetism/Vacuum/IsPlaneWave.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/FluidDynamics/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/FluidDynamics/CauchyFlow/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/FluidDynamics/CauchyFlow/BodyForce.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/FluidDynamics/CauchyFlow/Inviscid.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/FluidDynamics/CauchyFlow/Momentum.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/FluidDynamics/CauchyFlow/NavierStokes.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/FluidDynamics/CauchyFlow/Newtonian.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/FluidDynamics/Euler/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/FluidDynamics/FluidFlow/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/FluidDynamics/FluidFlow/Continuity.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/FluidDynamics/FluidFlow/Incompressible.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/FluidDynamics/FluidFlow/Kinematics.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/FluidDynamics/FluidFlow/Momentum.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/FluidDynamics/FluidFlow/Newtonian.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/FluidDynamics/ThermodynamicCauchyFlow/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/FluidDynamics/ThermodynamicCauchyFlow/Bernoulli.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/FluidDynamics/ThermodynamicCauchyFlow/Isentropic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/LatticeQFT/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/CStarAlgebra/CompletelyPositiveMap.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Calculus/AdjFDeriv.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Calculus/Divergence.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Calculus/Gradient.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Calculus/ParametricIntegration.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Calculus/PartialDerivatives.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Calculus/Wirtinger/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Calculus/Wirtinger/Coordinate.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Calculus/Wirtinger/Hessian.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Distribution/PowMul.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Distribution/TemperedDistribution.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/Analytic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/CStarAlgebra/CommutativeCompletelyPositive.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/CompactGroupHom.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/CompletelyPositiveMap.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/ComplexLinear.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/CountablySeparated.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/Cutoff.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/DataStructures/Matrix/LieTrace.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/Distribution.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/Exponential.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/FDerivCurry.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/Fin/Involutions.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/Fin.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/Geometry/Manifold/Sphere.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/HasTemperateGrowth.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/Hermitian.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/Parseval.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/PolarDecomposition.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/AbsoluteValue.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Complete.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Functional.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Ideal.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Norm.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/HilbertSpace/TraceClass/Trace.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/Integration/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/IsConst.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/LinearMaps.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/LinearPMap.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/List/InsertIdx.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/List/InsertionSort.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/List.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/LpStarOrder.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/OneParameterSubgroups/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/OneParameterSubgroups/Unitary.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/OrthogonalMatrix.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/PerfectPairing.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/PosSemidef.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/Representation.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/SchurTriangulation.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/SesquilinearForm.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/SimpleFunc.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/SpecialOrthogonal.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/TestFunction.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/Trigonometry/SinSq.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/ForMathlib/Trigonometry/Tanh.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Groups/SO3/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Groups/SpecialUnitary/Exponential.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Groups/SpecialUnitary/ExponentialChart.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Groups/SpecialUnitary/LieAlgebra/Adjoint.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Groups/SpecialUnitary/LieAlgebra/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Groups/SpecialUnitary/LieAlgebra/Contractions.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Groups/SpecialUnitary/LieAlgebra/GellMann/Adjoint.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Groups/SpecialUnitary/LieAlgebra/GellMann/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Groups/SpecialUnitary/LieAlgebra/GellMann/SpecialCases.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Groups/SpecialUnitary/LieAlgebra/KillingForm.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Groups/SpecialUnitary/Manifold.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Groups/Unitary/Manifold.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/InnerProductSpace/Adjoint.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/InnerProductSpace/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/InnerProductSpace/Calculus.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/InnerProductSpace/Gaussian.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/InnerProductSpace/Submodule.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/KroneckerDelta/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/KroneckerDelta/Contraction.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/LeviCivita/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Modules/ConjModule.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Modules/CrossProduct.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Modules/CrossProductMatrix.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/PositiveReal.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Projection/Compress.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/SpecialFunctions/EllipticIntegral.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/SpecialFunctions/PhysHermite.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Tensors/Color.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Tensors/Species.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/Tensors/Tensor.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/VariationalCalculus/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/VariationalCalculus/HasVarAdjDeriv.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/VariationalCalculus/HasVarAdjoint.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/VariationalCalculus/HasVarGradient.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/VariationalCalculus/Interval.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/VariationalCalculus/IsLocalizedfunctionTransform.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Mathematics/VariationalCalculus/IsTestFunction.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Meta/AllFilePaths.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Meta/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Meta/Informal/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Meta/Informal/Post.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Meta/Informal/SemiFormal.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Meta/Linters/DefsWithUnderscore.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Meta/Linters/Pseudo.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Meta/Notes/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Meta/Notes/HTMLNote.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Meta/Notes/NoteFile.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Meta/Notes/ToHTML.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Meta/Pseudo.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Meta/Remark/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Meta/Remark/Properties.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Meta/TODO/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Meta/TODO/Global.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Meta/TransverseTactics.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Optics/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Optics/Frequency.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Optics/Polarization/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Optics/Wavelength.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/BeyondTheStandardModel/GeorgiGlashow/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/BeyondTheStandardModel/PatiSalam/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/BeyondTheStandardModel/RHN/AnomalyCancellation/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/BeyondTheStandardModel/RHN/AnomalyCancellation/FamilyMaps.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/BeyondTheStandardModel/RHN/AnomalyCancellation/NoGrav/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/BeyondTheStandardModel/RHN/AnomalyCancellation/Ordinary/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/BeyondTheStandardModel/RHN/AnomalyCancellation/Ordinary/DimSevenPlane.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/BeyondTheStandardModel/RHN/AnomalyCancellation/Ordinary/FamilyMaps.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/BeyondTheStandardModel/RHN/AnomalyCancellation/Permutations.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/BeyondTheStandardModel/RHN/AnomalyCancellation/PlusU1/BMinusL.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/BeyondTheStandardModel/RHN/AnomalyCancellation/PlusU1/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/BeyondTheStandardModel/RHN/AnomalyCancellation/PlusU1/BoundPlaneDim.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/BeyondTheStandardModel/RHN/AnomalyCancellation/PlusU1/FamilyMaps.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/BeyondTheStandardModel/RHN/AnomalyCancellation/PlusU1/HyperCharge.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/BeyondTheStandardModel/RHN/AnomalyCancellation/PlusU1/PlaneNonSols.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/BeyondTheStandardModel/RHN/AnomalyCancellation/PlusU1/QuadSol.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/BeyondTheStandardModel/RHN/AnomalyCancellation/PlusU1/QuadSolToSol.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/BeyondTheStandardModel/Spin10/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/BeyondTheStandardModel/TwoHDM/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/BeyondTheStandardModel/TwoHDM/GramMatrix.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/BeyondTheStandardModel/TwoHDM/Potential.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/FlavorPhysics/CKMMatrix/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/FlavorPhysics/CKMMatrix/Invariants.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/FlavorPhysics/CKMMatrix/PhaseFreedom.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/FlavorPhysics/CKMMatrix/Relations.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/FlavorPhysics/CKMMatrix/Rows.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/FlavorPhysics/CKMMatrix/StandardParameterization/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/FlavorPhysics/CKMMatrix/StandardParameterization/StandardParameters.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/NeutrinoPhysics/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/StandardModel/AnomalyCancellation/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/StandardModel/AnomalyCancellation/FamilyMaps.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/StandardModel/AnomalyCancellation/NoGrav/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/StandardModel/AnomalyCancellation/NoGrav/One/Lemmas.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/StandardModel/AnomalyCancellation/NoGrav/One/LinearParameterization.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/StandardModel/AnomalyCancellation/Permutations.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/StandardModel/Fermions/DownSinglet.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/StandardModel/Fermions/LeptonDoublet.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/StandardModel/Fermions/LeptonSinglet.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/StandardModel/Fermions/QuarkDoublet.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/StandardModel/Fermions/UpSinglet.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/StandardModel/GaugeGroup/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/StandardModel/GaugeGroup/GlobalGaugeGroup.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/StandardModel/GaugeGroup/Lie.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/StandardModel/GaugeGroup/Unbroken.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/StandardModel/HiggsBoson/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/StandardModel/HiggsBoson/EffectivePotential.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/StandardModel/HiggsBoson/Potential.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/StandardModel/Representations.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/MSSMNu/AnomalyCancellation/B3.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/MSSMNu/AnomalyCancellation/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/MSSMNu/AnomalyCancellation/HyperCharge.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/MSSMNu/AnomalyCancellation/LineY3B3.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/MSSMNu/AnomalyCancellation/OrthogY3B3/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/MSSMNu/AnomalyCancellation/OrthogY3B3/PlaneWithY3B3.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/MSSMNu/AnomalyCancellation/OrthogY3B3/ToSols.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/MSSMNu/AnomalyCancellation/Permutations.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/MSSMNu/AnomalyCancellation/Y3.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/N1/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/N1/Superpotential.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/SU5/ChargeSpectrum/AllowsTerm.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/SU5/ChargeSpectrum/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/SU5/ChargeSpectrum/Completions.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/SU5/ChargeSpectrum/Map.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/SU5/ChargeSpectrum/MinimalSuperSet.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/SU5/ChargeSpectrum/MinimallyAllowsTerm/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/SU5/ChargeSpectrum/MinimallyAllowsTerm/FinsetTerms.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/SU5/ChargeSpectrum/MinimallyAllowsTerm/OfFinset.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/SU5/ChargeSpectrum/OfFieldLabel.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/SU5/ChargeSpectrum/OfPotentialTerm.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/SU5/ChargeSpectrum/PhenoClosed.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/SU5/ChargeSpectrum/PhenoConstrained.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/SU5/ChargeSpectrum/Yukawa.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/SU5/ChargeSpectrum/ZMod.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/SU5/FieldLabels.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Particles/SuperSymmetry/SU5/Potential.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Centered.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Channel.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Commutator.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/CStarAlgebra/CompletelyPositive.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Effect.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Moment.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Reversible.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/CStarAlgebra/State.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Statistics.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Traciality.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/CStarAlgebra/Uncertainty.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Channel/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Channel/Convex.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Channel/Covariant.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Channel/Effect.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Channel/Norm.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Channel/Reversible.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Classical/ApproxObservables.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Classical/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Classical/Channel.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Classical/CompletelyPositive.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Classical/Dirac.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Classical/Effect.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Classical/Koopman.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Classical/Measurable.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Classical/NormalChannel.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Classical/NormalState.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Classical/PureState.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Classical/Reversible.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Classical/Simplex.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Effect/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Effect/Complement.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Effect/Convex.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Effect/Metric.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Effect/Sharp.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/LocalNet/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/LocalNet/Interaction/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/LocalNet/Interaction/Sum.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/LocalNet/QuasilocalOrder.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Measurement/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Measurement/Distribution.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Measurement/POVM.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/OrderUnit/Archimedean.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/OrderUnit/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/OrderUnit/Cone.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/OrderUnit/ConeExtension.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/State/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/State/Discrimination.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/State/Local.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/State/Metric.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/State/Pairing.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/State/Separation.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/State/Symmetry.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/State/Weight.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Weight/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Weight/Extension.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/ProbabilisticTheory/Weight/State.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/AnomalyCancellation/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/AnomalyCancellation/GroupActions.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/Euclidean/GlimmJaffe/Axioms.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/Euclidean/GlimmJaffe/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/Euclidean/GlimmJaffe/FieldConfiguration.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/Euclidean/GlimmJaffe/StandardBump.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/CreateAnnihilate.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/FeynmanDiagrams/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/Grading.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/NormTimeOrder.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/NormalOrder.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/SuperCommute.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/FieldOpFreeAlgebra/TimeOrder.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/FieldSpecification/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/FieldSpecification/CrAnFieldOp.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/FieldSpecification/CrAnSection.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/FieldSpecification/Filters.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/FieldSpecification/NormalOrder.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/FieldSpecification/TimeOrder.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/FieldStatistics/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/FieldStatistics/ExchangeSign.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/FieldStatistics/OfFinset.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/Koszul/KoszulSign.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/Koszul/KoszulSignInsert.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickAlgebra/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickAlgebra/Grading.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickAlgebra/NormalOrder/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickAlgebra/NormalOrder/Lemmas.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickAlgebra/NormalOrder/WickContractions.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickAlgebra/StaticWickTerm.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickAlgebra/StaticWickTheorem.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickAlgebra/SuperCommute.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickAlgebra/TimeContraction.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickAlgebra/TimeOrder.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickAlgebra/Universality.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickAlgebra/WickTerm.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickAlgebra/WicksTheorem.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickAlgebra/WicksTheoremNormal.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickContraction/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickContraction/Card.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickContraction/Erase.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickContraction/ExtractEquiv.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickContraction/InsertAndContract.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickContraction/InsertAndContractNat.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickContraction/Involutions.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickContraction/IsFull.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickContraction/Join.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickContraction/Perm.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickContraction/Sign/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickContraction/Sign/InsertNone.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickContraction/Sign/InsertSome.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickContraction/Sign/Join.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickContraction/Singleton.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickContraction/StaticContract.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickContraction/SubContraction.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickContraction/TimeCond.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickContraction/TimeContract.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickContraction/Uncontracted.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/PerturbationTheory/WickContraction/UncontractedList.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/QED/AnomalyCancellation/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/QED/AnomalyCancellation/BasisLinear.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/QED/AnomalyCancellation/ConstAbs.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/QED/AnomalyCancellation/Even/BasisLinear.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/QED/AnomalyCancellation/Even/LineInCubic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/QED/AnomalyCancellation/Even/Parameterization.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/QED/AnomalyCancellation/LineInPlaneCond.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/QED/AnomalyCancellation/LowDim/One.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/QED/AnomalyCancellation/LowDim/Three.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/QED/AnomalyCancellation/LowDim/Two.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/QED/AnomalyCancellation/Odd/BasisLinear.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/QED/AnomalyCancellation/Odd/LineInCubic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/QED/AnomalyCancellation/Odd/Parameterization.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/QED/AnomalyCancellation/Permutations.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/QED/AnomalyCancellation/Sorts.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QFT/QED/AnomalyCancellation/VectorLike.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/FiniteTarget.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/FreeParticle/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HarmonicOscillator/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HarmonicOscillator/Eigenstates.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HarmonicOscillator/LadderOperators.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HarmonicOscillator/NumberOperator.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HarmonicOscillator/OneDimension/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HarmonicOscillator/OneDimension/Completeness.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HarmonicOscillator/OneDimension/Eigenfunction.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HarmonicOscillator/OneDimension/Examples.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HarmonicOscillator/OneDimension/TISE.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/DensityOperator.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/Effect.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/FiniteTarget/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/FiniteTarget/Operators.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/OneDimension/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/OneDimension/Gaussians.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/OneDimension/PlaneWaves.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/OneDimension/PositionStates.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/OneDimension/SchwartzSubmodule.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/Qubit/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Hadamard.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Pauli.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/Qubit/Gates/Phase.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/Qubit/PauliChannel.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/Reversible.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/SpaceD/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/SpaceD/DirichletSubmodule.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/SpaceD/Fourier.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/SpaceD/MomentumStates.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/SpaceD/PolyBddSchwartzSubmodule.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/SpaceD/PositionStates.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/SpaceD/SchwartzSubmodule.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/SpaceD/SobolevSubmodule.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/TensorProducts/CompleteTensorProduct.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/HilbertSpaces/VectorState.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Hydrogen/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Hydrogen/LaplaceRungeLenzVector.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Hydrogen/Rydberg.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/InfiniteSquareWell/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/Commutation.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/Covariance.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/EssentiallySelfAdjoint.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/Examples.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/OneDimension/Commutation.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/OneDimension/Momentum.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/OneDimension/Parity.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/OneDimension/Position.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/OneDimension/Unbounded.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/SelfAdjoint.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/SpaceD/AngularMomentum/DimThree.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/SpaceD/AngularMomentum.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/SpaceD/Momentum.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/SpaceD/Multiplication.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/SpaceD/Position.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/EssentiallySelfAdjoint.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/KatoRellich.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Multiplication.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/SelfAdjoint.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/SpectralMeasure.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/SpectralTheory/Symmetric.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/StateObservables/ExpectedValue.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/StateObservables/IsEigenvector.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/StateObservables/Variance.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/Symmetric.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/Unbounded.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/Uncertainty.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/Operators/UnitaryConj.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/PlanckConstant.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/PoschlTeller/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/PoschlTeller/Scattering.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/QuantumSystem/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/RectangularBarrier/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/QuantumMechanics/SpaceDQuantumSystem.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Bispinors/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Bispinors/Pauli/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Bispinors/Pauli/Relations.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Bispinors/Pauli/ToTensor.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Causality/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Causality/CausallyFollows.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Causality/LightLike.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Causality/TimeLike.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/CliffordAlgebra.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Fermions/Dirac/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Fermions/Dirac/GammaMatrices.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Fermions/Dirac/Slash.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Fermions/Weyl/Contraction.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Fermions/Weyl/DualLeftHanded.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Fermions/Weyl/DualRightHanded.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Fermions/Weyl/Duals.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Fermions/Weyl/LeftHanded.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Fermions/Weyl/Metric.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Fermions/Weyl/RightHanded.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Fermions/Weyl/Two.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Fermions/Weyl/Unit.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/LorentzAlgebra/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/LorentzAlgebra/Basis.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/LorentzAlgebra/ExponentialMap.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/LorentzGroup/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/LorentzGroup/Boosts/Apply.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/LorentzGroup/Boosts/Axis.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/LorentzGroup/Boosts/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/LorentzGroup/Boosts/Generalized.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/LorentzGroup/Orthochronous/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/LorentzGroup/Proper.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/LorentzGroup/Restricted/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/LorentzGroup/Restricted/Connected.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/LorentzGroup/Restricted/FromBoostRotation.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/LorentzGroup/Restricted/UnitaryRepresentation.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/LorentzGroup/Rotations.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/LorentzGroup/ToVector.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/MinkowskiMatrix.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/PauliMatrices/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/PauliMatrices/CliffordAlgebra.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/PauliMatrices/SelfAdjoint.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/SL2C/AxisRotations.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/SL2C/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/SL2C/CayleyKlein.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/SL2C/Cover.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/SL2C/SelfAdjoint.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Special/ProperTime.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Special/TwinParadox/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/SpeedOfLight.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/ComplexTensor/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/ComplexTensor/Lemmas.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/ComplexTensor/Matrix/Pre.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/ComplexTensor/Metrics/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/ComplexTensor/Metrics/Lemmas.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/ComplexTensor/Metrics/Pre.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/ComplexTensor/OfGaussianInt.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/ComplexTensor/Units/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/ComplexTensor/Units/Pre.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/ComplexTensor/Units/Symm.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/ComplexTensor/Vector/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/ComplexTensor/Vector/Contraction.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/ComplexTensor/Vector/Modules.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/ComponentIdx/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/ComponentIdx/Contraction.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/ComponentIdx/Insert.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/ComponentIdx/Pair.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/ComponentIdx/Product.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/ComponentIdx/Single.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/Conjugation/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/Conjugation/Inverse.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/Constructors.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/Contraction/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/Contraction/Basis.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/Contraction/CrossToEnd.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/Contraction/CrossToSlot.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/Contraction/Products.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/Contraction/Pure.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/Contraction/RankTwo.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/Contraction/SuccSuccAbove.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/Contraction/UnitTensorContraction.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/Dual.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/Elab.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/Evaluation.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/LeviCivita/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/LeviCivita/Complex.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/LeviCivita/Contractions.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/MetricTensor.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/OfInt.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/Product.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/RealTensor/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/RealTensor/CoVector/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/RealTensor/CoVector/Representation.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/RealTensor/CoVector/Tensorial.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/RealTensor/Contraction/CrossToEnd.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/RealTensor/Matrix/Pre.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/RealTensor/Metrics/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/RealTensor/Metrics/Pre.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/RealTensor/Representation/Contraction.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/RealTensor/ToComplex.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/RealTensor/Units/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/RealTensor/Units/Pre.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/RealTensor/Vector/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/RealTensor/Vector/MinkowskiProduct.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/RealTensor/Vector/Pre/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/RealTensor/Vector/Pre/Contraction.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/RealTensor/Vector/Pre/Modules.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/RealTensor/Vector/Representation.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/RealTensor/Vector/Tensorial.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/RealTensor/Velocity/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/RealTensor/Velocity/Deriv.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/Reindexing.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/TensorSpecies/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/TensorSpecies/DualBasis.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/Tensorial.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Relativity/Tensors/UnitTensor.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/GalileanGroup/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/ReferenceFrame.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/ConstantSliceDist.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/CrossProduct.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Derivatives/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Derivatives/Curl.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Derivatives/DerivativeIndex.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Derivatives/Div.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Derivatives/Grad.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Derivatives/Iterated.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Derivatives/Laplacian.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Derivatives/MatrixDiv.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Derivatives/MultiIndex.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/DistConst.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/DistOfFunction.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/EuclideanGroup/Action.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/EuclideanGroup/AffineGroup.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/EuclideanGroup/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Integrals/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Integrals/Hardy.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Integrals/IntegrationByParts.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Integrals/NormPow.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Integrals/RadialAngularMeasure.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/IsDistBounded.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/LengthUnit.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Module.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Norm/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Norm/IteratedLaplacian.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Norm/Regularized.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Origin.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Slice.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/SmoothFunctions.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Space/Translations.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/SpaceTime/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/SpaceTime/Boosts.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/SpaceTime/Derivatives.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/SpaceTime/LorentzAction.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Matrix.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/MatrixTaylorSeries.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/Star.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/SpaceTime/SpaceTimeAlgebra/TaylorSeries.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/SpaceTime/SpaceTimeDerivAlgebra/Action.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/SpaceTime/SpaceTimeDerivAlgebra/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/SpaceTime/TimeSlice.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Time/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Time/Derivatives.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Time/InnerProductSpace.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Time/ManifoldCurves.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Time/MatrixDerivatives.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Time/TimeMan.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/Time/TimeUnit.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/TimeAndSpace/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/TimeAndSpace/ConstantTimeDist.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/TimeAndSpace/EuclideanGroup/Action.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/TimeAndSpace/EuclideanGroup/SchwartzAction.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/TimeAndSpace/TestFunctions/Schwartz.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/WaveVectorSpace/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/WaveVectorSpace/Derivatives/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/WaveVectorSpace/DualPairing.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/L2Space.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/SpaceAndTime/WaveVectorSpace/Fourier/SchwartzMap.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/StatisticalMechanics/BoltzmannConstant.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/Finite.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/Lemmas.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/StatisticalMechanics/CanonicalEnsemble/TwoState.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/StatisticalMechanics/MicroCanonicalEnsemble/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/StatisticalMechanics/MicroCanonicalEnsemble/IdealGas.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/StatisticalMechanics/MicroCanonicalEnsemble/ThermoQuantities.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/StringTheory/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/StringTheory/FTheory/SU5/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/StringTheory/FTheory/SU5/Charges/AnomalyFree.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/StringTheory/FTheory/SU5/Charges/OfRationalSection.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/StringTheory/FTheory/SU5/Charges/Viable.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/StringTheory/FTheory/SU5/Fluxes/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/StringTheory/FTheory/SU5/Fluxes/NoExotics/ChiralIndices.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/StringTheory/FTheory/SU5/Fluxes/NoExotics/Completeness.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/StringTheory/FTheory/SU5/Fluxes/NoExotics/Elems.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/StringTheory/FTheory/SU5/Quanta/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/StringTheory/FTheory/SU5/Quanta/FiveQuanta.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/StringTheory/FTheory/SU5/Quanta/IsViable.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/StringTheory/FTheory/SU5/Quanta/TenQuanta.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Thermodynamics/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Thermodynamics/IdealGas/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Thermodynamics/Temperature/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Thermodynamics/Temperature/TemperatureUnits.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/Constants.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/Dimension.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/Examples.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/Exponent.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/FDeriv.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/ISQBridge.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/ISQDimensionBase.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/Integral.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/LTMCTDimensionBase.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/ParametricDimensionExamples.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/ParametricUnits.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/PositiveRealUnit.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/SIUnitChoices.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/UnitDependent.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/UnitSystem.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/WithDim/Analysis.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/WithDim/Area.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/WithDim/Basic.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/WithDim/Energy.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/WithDim/Mass.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/WithDim/Momentum.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/WithDim/Pressure.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/WithDim/Speed.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "Physlib/Units/WithDim/Velocity.lean",
+      "pkg": "Physlib"
+    },
+    {
+      "file": "MaxwellLean/Calculus.lean",
+      "pkg": "MaxwellLean"
+    },
+    {
+      "file": "MaxwellLean/Maxwell1865.lean",
+      "pkg": "MaxwellLean"
+    },
+    {
+      "file": "MaxwellLean/VectorCalculus.lean",
+      "pkg": "MaxwellLean"
+    }
+  ],
+  "import_violations_excluded": [
+    {
+      "file": "MaxwellLean/Examples.lean",
+      "imports_eval": [
+        "MaxwellLean.Maxwell1865Full",
+        "MaxwellLean.VectorIdentities"
+      ]
+    },
+    {
+      "file": "MaxwellLean/ExtendedElectrodynamics.lean",
+      "imports_eval": [
+        "MaxwellLean.VectorIdentities"
+      ]
+    },
+    {
+      "file": "MaxwellLean/Gauge.lean",
+      "imports_eval": [
+        "MaxwellLean.Maxwell1865Full",
+        "MaxwellLean.VectorIdentities"
+      ]
+    },
+    {
+      "file": "MaxwellLean/Heaviside.lean",
+      "imports_eval": [
+        "MaxwellLean.Maxwell1865Full",
+        "MaxwellLean.VectorIdentities"
+      ]
+    },
+    {
+      "file": "MaxwellLean/ScalarNoGo.lean",
+      "imports_eval": [
+        "MaxwellLean.VectorIdentities"
+      ]
+    },
+    {
+      "file": "MaxwellLean/SignAssignments.lean",
+      "imports_eval": [
+        "MaxwellLean.Maxwell1865Full",
+        "MaxwellLean.VectorIdentities"
+      ]
+    }
+  ],
+  "unparsed": []
+}

@@ -1,0 +1,2906 @@
+{
+  "summary": {
+    "checked": 356,
+    "passed": 354,
+    "failed": 2,
+    "total_seconds": 1091.7,
+    "failures": [
+      {
+        "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::contDiff_ofElectromagneticField@422",
+        "error": [
+          "/tmp/opencode/harness-hq5ctu2d/EMPotential.lean.L422.lean:477:25: error: elaboration function for `Matrix.«term_⨯₃_»` has not been implemented",
+          "  WithLp.equiv✝ 2 (Fin✝ 3 → ℝ) a✝ ⨯₃ WithLp.equiv✝ 2 (Fin✝ 3 → ℝ) b✝",
+          "/tmp/opencode/harness-hq5ctu2d/EMPotential.lean.L422.lean:477:30: error(lean.unknownIdentifier): Unknown constant `TensorSpecies.Tensor.basis.repr`",
+          "/tmp/opencode/harness-hq5ctu2d/EMPotential.lean.L422.lean:477:62: error(lean.unknownIdentifier): Unknown identifier `volume`",
+          "/tmp/opencode/harness-hq5ctu2d/EMPotential.lean.L422.lean:475:76: error: unsolved goals",
+          "n : ℕ",
+          "c : SpeedOfLight",
+          "E B : Time → Space → EuclideanSpace ℝ (Fin 3)"
+        ],
+        "seconds": 3.62
+      },
+      {
+        "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::resolventSet_isOpen@690",
+        "error": [
+          "/tmp/opencode/harness-o_4x3vct/Basic.lean.L690.lean:693:10: error(lean.unknownIdentifier): Unknown identifier `isOpen_iff_forall_mem_`",
+          "/tmp/opencode/harness-o_4x3vct/Basic.lean.L690.lean:690:79: error: unsolved goals",
+          "case neg",
+          "H : Type u_1",
+          "inst✝² : NormedAddCommGroup H",
+          "inst✝¹ : InnerProductSpace ℂ H",
+          "inst✝ : CompleteSpace H",
+          "T : H →ₗ.[ℂ] H"
+        ],
+        "seconds": 4.36
+      }
+    ]
+  },
+  "results": [
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.78,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-ihvrapvo/Maxwell1865Full.lean.L121.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::B_eq_smul_Hv@121"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.73,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-5ua88km_/Maxwell1865Full.lean.L124.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::eqA_vec@124"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.75,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-eiylet4w/Maxwell1865Full.lean.L131.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::eqC_vec@131"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.76,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-enri3vwn/Maxwell1865Full.lean.L138.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::ampere_maxwell@138"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.75,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-rkzc0x2f/Maxwell1865Full.lean.L142.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::eqE_vec@142"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.77,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-qjjh7osc/Maxwell1865Full.lean.L149.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::eqF_vec@149"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.73,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-c6c9ghx0/Maxwell1865Full.lean.L156.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::div_J_add_dt_div_D@156"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.78,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-reygkdgx/Maxwell1865Full.lean.L169.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::vx_eq_zero@169"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.8,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-q5_n98mg/Maxwell1865Full.lean.L170.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::vy_eq_zero@170"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.73,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-nmsojwhy/Maxwell1865Full.lean.L171.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::vz_eq_zero@171"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.77,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-7n0z6zca/Maxwell1865Full.lean.L174.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::E_rest@174"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.74,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-567prn40/Maxwell1865Full.lean.L178.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::E_contDiff@178"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.75,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-irewtkg6/Maxwell1865Full.lean.L184.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::E_smooth@184"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.75,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-h8k7upx_/Maxwell1865Full.lean.L188.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::D_eq@188"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.76,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-_8r1gw7_/Maxwell1865Full.lean.L192.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::D_smooth@192"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.74,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-xo3ij3ah/Maxwell1865Full.lean.L196.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::Hv_eq@196"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.74,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-oje8j02o/Maxwell1865Full.lean.L200.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::curlA_contDiff@200"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.82,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-p0gvyjtm/Maxwell1865Full.lean.L205.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::Hv_smooth@205"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.74,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-p2cl7vvj/Maxwell1865Full.lean.L209.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::faraday_H@209"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.76,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-v58vei3z/Maxwell1865Full.lean.L217.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::poynting@217"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.74,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-401f4vab/Maxwell1865Full.lean.L250.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::div_Hv@250"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.79,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-bezly6mg/Maxwell1865Full.lean.L258.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::wave_H@258"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.77,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-m_o9zmyi/Maxwell1865Full.lean.L300.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::eqG_vec@300"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.75,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-7bz3kq_f/Maxwell1865Full.lean.L307.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::eqH_vec@307"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.83,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-imnovrje/Maxwell1865Full.lean.L317.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::charge_frozen@317"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.69,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-haavd_lf/Maxwell1865Full.lean.L337.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::eqG'_vec@337"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.75,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-78vn1wi9/Maxwell1865Full.lean.L343.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::continuity@343"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.75,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-2mlado_2/Maxwell1865Full.lean.L350.lean",
+      "eval_id": "physics-eval:MaxwellLean/Maxwell1865Full.lean::eqH@350"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.73,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-phr5k60s/PhyslibBridge.lean.L70.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::pt_eq@70"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.68,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-cbo3gulr/PhyslibBridge.lean.L87.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toPV_apply@87"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.68,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-ckdszsg0/PhyslibBridge.lean.L91.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::hasFDerivAt_pt_space@91"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.69,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-wtaka99j/PhyslibBridge.lean.L99.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::hasFDerivAt_pt_time@99"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.68,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-vrd8kjvd/PhyslibBridge.lean.L107.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::ptCLM_basis@107"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.62,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-yhipatdf/PhyslibBridge.lean.L112.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::ptCLM_one@112"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.64,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-9q3udym3/PhyslibBridge.lean.L117.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::deriv_toP@117"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.66,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-zjzsnvuj/PhyslibBridge.lean.L123.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::deriv_toP'@123"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 6.13,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-fmzkfrsc/PhyslibBridge.lean.L128.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::dt_toP@128"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.62,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-6v5b2ad8/PhyslibBridge.lean.L135.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::comp_differentiable@135"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.64,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-f1vikn7t/PhyslibBridge.lean.L143.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toPV_component@143"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.65,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-hnwaark0/PhyslibBridge.lean.L147.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toPV_component_time@147"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.62,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-jpy4bwfv/PhyslibBridge.lean.L152.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::grad_toP@152"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.64,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-fydkykfz/PhyslibBridge.lean.L160.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::div_toPV@160"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.64,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-n0_60vve/PhyslibBridge.lean.L167.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::curl_toPV@167"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.67,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-_159dtxh/PhyslibBridge.lean.L178.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::differentiable_time@178"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.61,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-mmju6fcl/PhyslibBridge.lean.L182.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toPV_differentiable_time@182"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.6,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-zjtbzh3d/PhyslibBridge.lean.L188.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::dtV_toPV@188"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.64,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-sbp4hes7/PhyslibBridge.lean.L200.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::pt_spt@200"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.61,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-mi7smv3a/PhyslibBridge.lean.L204.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::spt_pt@204"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.67,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-j1j5crnj/PhyslibBridge.lean.L225.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toP_ofP@225"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.63,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-w5ljwlig/PhyslibBridge.lean.L228.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::ofP_toP@228"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.68,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-8v14rc6t/PhyslibBridge.lean.L231.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toPV_ofPV@231"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.61,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-5t2nnxpg/PhyslibBridge.lean.L234.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::ofPV_toPV@234"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.61,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-2k84leou/PhyslibBridge.lean.L237.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toP_injective@237"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.64,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-160bf4uy/PhyslibBridge.lean.L240.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toPV_injective@240"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.64,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-wiq2qcw0/PhyslibBridge.lean.L243.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toP_ext_iff@243"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.73,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-h618ahxw/PhyslibBridge.lean.L246.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toPV_ext_iff@246"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.63,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-z_ed08j3/PhyslibBridge.lean.L249.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toPV_add@249"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.61,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-ojkocu2z/PhyslibBridge.lean.L253.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toPV_neg@253"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.63,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-y7lyy3l1/PhyslibBridge.lean.L257.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toPV_smul@257"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.64,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-d6izjf4n/PhyslibBridge.lean.L261.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toP_smul@261"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.68,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-rfijr5jn/PhyslibBridge.lean.L265.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::ofPV_contDiff@265"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.63,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-1tbzbd3y/PhyslibBridge.lean.L271.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::ofP_contDiff@271"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.66,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-k8hqdlmo/PhyslibBridge.lean.L276.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toP_contDiff@276"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.62,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-t1lzwjvc/PhyslibBridge.lean.L280.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toPV_contDiff@280"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.61,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-l8c26z9i/PhyslibBridge.lean.L311.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::physlibMaxwell_iff_SI@311"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.62,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-n7ulrztv/PhyslibBridge.lean.L326.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::freeSpace_ε₀@326"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.62,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-_w87pdwv/PhyslibBridge.lean.L329.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::freeSpace_μ₀@329"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.66,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-42jjnzqo/PhyslibBridge.lean.L338.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::heaviside_iff_SI@338"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.62,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-n3ln28i5/PhyslibBridge.lean.L368.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::heaviside_iff_physlibMaxwell@368"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.64,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-w0r5tcx5/PhyslibBridge.lean.L384.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::Maxwell1873.physlibMaxwell@384"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.69,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-8ig9jlbh/PhyslibBridge.lean.L400.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::heaviside_of_physlibMaxwell@400"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.62,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-_i6mbvph/PhyslibBridge.lean.L437.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toLorentzCurrent_chargeDensity@437"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.61,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-0xhog6rv/PhyslibBridge.lean.L442.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toLorentzCurrent_currentDensity@442"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.65,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-qjs7u0ep/PhyslibBridge.lean.L448.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toLorentzCurrent_contDiff@448"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 10.42,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-r742ll0z/PhyslibBridge.lean.L459.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toEMPotential_contDiff@459"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 9.7,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-2sh2myj2/PhyslibBridge.lean.L465.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toEMPotential_electricField@465"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.7,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-p0c8x419/PhyslibBridge.lean.L474.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::toEMPotential_magneticField@474"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.65,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-71_ajxl5/PhyslibBridge.lean.L488.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::Maxwell1873.isExtrema@488"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.65,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-htj88c2w/PhyslibBridge.lean.L525.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::Maxwell1865.divB_faraday_of_physlib@525"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.64,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-sux8pe8a/PhyslibBridge.lean.L569.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::timeSlice_symm_toP@569"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.65,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-27fr1rnh/PhyslibBridge.lean.L572.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::timeSlice_symm_toPV@572"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.65,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-yar1c1le/PhyslibBridge.lean.L577.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::hasFDerivAt_toGaugeFn@577"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.64,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-846ber0t/PhyslibBridge.lean.L585.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::deriv_toGaugeFn_inl@585"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.65,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-qhzew1mi/PhyslibBridge.lean.L595.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::deriv_toGaugeFn_inr@595"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.69,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-0wj6de8c/PhyslibBridge.lean.L607.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::gaugeTransform_toEMPotential@607"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.66,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-z44vp7yf/PhyslibBridge.lean.L629.lean",
+      "eval_id": "physics-eval:MaxwellLean/PhyslibBridge.lean::gauge_invariance_of_physlib@629"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.64,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-fevkp_70/VectorIdentities.lean.L18.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::diff1@18"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.65,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-cxcpozlw/VectorIdentities.lean.L21.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::diff_mul@21"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.73,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-lp5kzv5f/VectorIdentities.lean.L25.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::pd_mul@25"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.65,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-wf20rsqp/VectorIdentities.lean.L32.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::pd_add_apply@32"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.66,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-xo4jf7s2/VectorIdentities.lean.L36.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::div_add@36"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.65,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-a4sspiwr/VectorIdentities.lean.L46.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::div_smul@46"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.65,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-0ga7pjgl/VectorIdentities.lean.L53.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::div_dtV@53"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.65,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-hdl3k0aj/VectorIdentities.lean.L60.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::dtV_contDiff@60"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.65,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-tl40hvtm/VectorIdentities.lean.L63.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::VectorField.ContDiff.add@63"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.64,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-rc5_yzzf/VectorIdentities.lean.L67.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::VectorField.ContDiff.sub@67"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.65,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-v3__in2v/VectorIdentities.lean.L71.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::VectorField.ContDiff.smul@71"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.66,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-19g16cb9/VectorIdentities.lean.L75.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::VectorField.ContDiff.of_le@75"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.65,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-6_88zzio/VectorIdentities.lean.L79.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::VectorField.ContDiff.neg@79"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.7,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-kj8mfh8a/VectorIdentities.lean.L83.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::VectorField.contDiff_zero@83"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.66,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-1_84yv2u/VectorIdentities.lean.L87.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::curl_add@87"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.64,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-kmf__gno/VectorIdentities.lean.L96.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::curl_smul@96"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.69,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-abnusp55/VectorIdentities.lean.L104.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::dtV_neg@104"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.76,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-drpq8osa/VectorIdentities.lean.L108.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::curl_neg@108"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.88,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-j_m7hr1_/VectorIdentities.lean.L113.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::dtV_add@113"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.68,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-sag9pdp4/VectorIdentities.lean.L122.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::dtV_smul@122"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.72,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-fjmycj55/VectorIdentities.lean.L128.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::grad_contDiff@128"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.7,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-q8yh1a5f/VectorIdentities.lean.L132.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::dtV_grad@132"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.71,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-6fk10b3l/VectorIdentities.lean.L140.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::grad_sub@140"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 8.17,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-lk33dqkz/VectorIdentities.lean.L145.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::grad_zero@145"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.66,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-4ddfholo/VectorIdentities.lean.L148.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::VectorField.zero_add'@148"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.67,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-wwfqo3sq/VectorIdentities.lean.L157.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::div_cross@157"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.64,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-xmxulcmz/VectorIdentities.lean.L170.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::dt_dot_self@170"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.66,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-tcfp6ijr/VectorIdentities.lean.L190.lean",
+      "eval_id": "physics-eval:MaxwellLean/VectorIdentities.lean::curl_curl@190"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.78,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-po6388bd/Basic.lean.L164.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::acceleration_eq_of_equationOfMotion@164"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.85,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-g9qk6_b4/Basic.lean.L189.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::energy_dissipation_rate@189"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.99,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-e1h5cc6y/Basic.lean.L200.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::energy_not_conserved@200"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.81,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-b5_xl8x9/Basic.lean.L208.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::energy_balance@208"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.79,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-sxbnd4_3/Basic.lean.L225.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::energy_antitone@225"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.75,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-3fibrcd1/Basic.lean.L238.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::energy_le_initial@238"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.77,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-fa_g39jd/Basic.lean.L273.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::equationOfMotion_iff_newtons_2nd_law@273"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.81,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-dtp1levu/Basic.lean.L314.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::isUnderdamped_or_isCriticallyDamped_or_isOverdamped@314"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.75,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-ic2v7yt2/Basic.lean.L337.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::discriminant_eq_four_mul_m_sq_mul_decayRate_sq_sub_ω_sq@337"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.79,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-71xus0aq/Basic.lean.L344.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::decayRate_nonneg@344"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.78,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-3m0kyxh4/Basic.lean.L348.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::decayRate_pos@348"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.74,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-78bsi958/Basic.lean.L352.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::isUnderdamped_of_gamma_eq_zero@352"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.75,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-qtd9dba1/Basic.lean.L357.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::isUnderdamped_decayRate@357"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.78,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-7tjj47na/Basic.lean.L363.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::isCriticallyDamped_decayRate@363"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.82,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-kxfdp5_6/Basic.lean.L369.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::gamma_eq_two_mul_m_mul_decayRate@369"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.86,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-tg31_jln/Basic.lean.L374.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::k_eq_m_mul_ω_sq@374"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.83,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-5x0fe_4d/Basic.lean.L379.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::k_eq_m_mul_decayRate_sq_of_criticallyDamped@379"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.78,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-zc_7er3w/Basic.lean.L384.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::isOverdamped_decayRate@384"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.76,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-nnyvu8_m/Basic.lean.L390.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::angularFrequency_eq_underdamped@390"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.76,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-3zwhz2un/Basic.lean.L395.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::angularFrequency_eq_criticallyDamped@395"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.75,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-a13_okir/Basic.lean.L401.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::angularFrequency_eq_overdamped@401"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.76,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-wenfyetr/Basic.lean.L408.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::angularFrequency_sq_of_underdamped@408"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.74,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-gczdbmb5/Basic.lean.L417.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::angularFrequency_pos_of_underdamped@417"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.77,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-17yijyn9/Basic.lean.L423.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::angularFrequency_ne_zero_of_underdamped@423"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.8,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-u629ujsd/Basic.lean.L429.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::angularFrequency_sq_of_overdamped@429"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.76,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-s0zs1f6c/Basic.lean.L438.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::angularFrequency_pos_of_overdamped@438"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.75,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-o24lll7e/Basic.lean.L444.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::angularFrequency_ne_zero_of_overdamped@444"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.76,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-ieb98ww4/Basic.lean.L449.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::isUnderdamped_iff_decayRate_lt@449"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.75,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-gn9m8pyy/Basic.lean.L457.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::isCriticallyDamped_iff_eq_decayRate@457"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.75,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-e7hbrnwa/Basic.lean.L465.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::isOverdamped_iff_lt_decayRate@465"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.75,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-if9v2bha/Basic.lean.L496.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::qualityFactor_eq_m_mul_ω_div_γ@496"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.76,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-4oow1ier/Basic.lean.L501.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::qualityFactor_eq_sqrt_div@501"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.76,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-yjirqsst/Basic.lean.L507.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::qualityFactor_pos@507"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.74,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-uzto8feg/Basic.lean.L512.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::qualityFactor_sq@512"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.76,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-umzcf7sn/Basic.lean.L517.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::discriminant_eq_mul_qualityFactor@517"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.75,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-4mk9jjm0/Basic.lean.L525.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::isUnderdamped_iff_half_lt_qualityFactor@525"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.75,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-9cox1fiq/Basic.lean.L532.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::isCriticallyDamped_iff_qualityFactor_eq_half@532"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.75,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-ojvhwlvp/Basic.lean.L539.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::isOverdamped_iff_qualityFactor_lt_half@539"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.74,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-fw4241yw/Basic.lean.L547.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::angularFrequency_sq_eq_mul_qualityFactor@547"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.79,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-mjl07tov/Basic.lean.L555.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::relaxationTime_eq@555"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.81,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-598fazyj/Basic.lean.L559.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::decayRate_mul_relaxationTime@559"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.76,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-2d9_jdxe/Basic.lean.L563.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::relaxationTime_pos@563"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.78,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-hbp6cuqg/Basic.lean.L567.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::qualityFactor_eq_ω_mul_relaxationTime@567"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.77,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-9ofh59oh/Basic.lean.L573.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::exp_neg_decayRate_mul@573"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.77,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-fj_op509/Basic.lean.L598.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::toUndamped_equationOfMotion@598"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.75,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-awmic1tn/Basic.lean.L650.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::lagrangian_eq@650"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.82,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-bm9l4khm/Basic.lean.L655.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::lagrangian_eq_exp_mul_kineticEnergy_sub_potentialEnergy@655"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.82,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-8bbqum36/Basic.lean.L663.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::lagrangian_of_isUndamped@663"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.75,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-mzf50cgd/Basic.lean.L678.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::contDiff_lagrangian@678"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.84,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-lgwkrvor/Basic.lean.L693.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::gradient_lagrangian_position_eq@693"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.8,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-7cpkuevy/Basic.lean.L703.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::gradient_lagrangian_velocity_eq@703"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.77,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-6givu52o/Basic.lean.L732.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::gradLagrangian_eq_eulerLagrangeOp@732"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.8,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-5wljnydh/Basic.lean.L747.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::deriv_exp_smul@747"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.78,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-_evf_u9a/Basic.lean.L761.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::gradLagrangian_eq_force@761"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.77,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-vw3o61lg/Basic.lean.L788.lean",
+      "eval_id": "physics-eval:Physlib/ClassicalMechanics/DampedHarmonicOscillator/Basic.lean::equationOfMotion_iff_gradLagrangian_zero@788"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.45,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-94fw405q/Basic.lean.L59.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::mul_sinh_as_div@59"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.46,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-6mzazmuz/Basic.lean.L64.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::tendsto_sinh_rx_over_x@64"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.48,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-liznakcy/Basic.lean.L69.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::limit_S_saddle@69"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.41,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-4j861jhj/Basic.lean.L78.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::mul_sin_as_div@78"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.46,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-cgthmmeu/Basic.lean.L83.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::tendsto_sin_rx_over_x@83"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.43,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-bath_2w0/Basic.lean.L88.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::limit_S_sphere@88"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.44,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-wnpxck1c/Basic.lean.L108.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::curvature_flat@108"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.45,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-oqdctis4/Basic.lean.L111.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::curvature_spherical_pos@111"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.45,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-fbd58tj8/Basic.lean.L117.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::curvature_saddle_neg@117"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.45,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-cw226xxf/Basic.lean.L196.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::a_ne_zero@196"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.46,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-53heprzt/Basic.lean.L198.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::differentiableAt_a@198"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.43,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-arvrv88i/Basic.lean.L201.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::differentiableAt_deriv_a@201"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.44,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-xm2ql8v0/Basic.lean.L219.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::mk_mem_I_of_mem_Icc@219"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.45,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-bamr31ln/Basic.lean.L225.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::continuousOn_deriv_scaleFactor_mk@225"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.45,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-_2qmg86_/Basic.lean.L234.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::scaleFactor_le_tangent@234"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.46,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-r5mauyn5/Basic.lean.L281.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::lt_of_mem_I_of_decelerating@281"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.45,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-pjdrxlkb/Basic.lean.L296.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::bddBelow_I_of_decelerating@296"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.44,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-28kzg696/Basic.lean.L361.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::hubbleConstant_ne_zero@361"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.45,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-hw7puaoo/Basic.lean.L374.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::presentHubbleParameter_ne_zero@374"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.45,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-30ta1d4d/Basic.lean.L396.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::deriv_hubbleConstant@396"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.46,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-xh2mq6ds/Basic.lean.L406.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::decelerationParameter_eq_one_plus_hubbleConstant@406"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.45,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-2aj0bxj6/Basic.lean.L417.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::deriv_hubbleConstant_eq_neg_sq_mul@417"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.5,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-hg6y73iy/Basic.lean.L429.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::deriv_hubbleConstant_neg_iff@429"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 1.44,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-h4l83c4t/Basic.lean.L442.lean",
+      "eval_id": "physics-eval:Physlib/Cosmology/FLRW/Basic.lean::exists_deriv_hubbleConstant_neg_iff@442"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.62,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-2pjje8je/EMPotential.lean.L87.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::eq_of_val_eq@87"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.58,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-j9zfxdlu/EMPotential.lean.L104.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::zero_val@104"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.59,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-1m1f428h/EMPotential.lean.L107.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::zero_apply@107"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.63,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-lg7pvpv6/EMPotential.lean.L113.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::add_val@113"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.59,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-vudpjrkf/EMPotential.lean.L117.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::add_apply@117"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.82,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-ebm8x2qc/EMPotential.lean.L124.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::neg_val@124"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.61,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-ea1m74lx/EMPotential.lean.L128.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::neg_apply@128"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.61,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-1mnhhoq0/EMPotential.lean.L135.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::sub_val@135"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.66,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-bz8681dn/EMPotential.lean.L139.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::sub_apply@139"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.6,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-h9g5azww/EMPotential.lean.L165.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::smul_val@165"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.5,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-ynj8gmrb/EMPotential.lean.L169.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::smul_apply@169"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.61,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-dw3gbb7k/EMPotential.lean.L216.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::ofPotentials_eq_add@216"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.59,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-0q8lm6o8/EMPotential.lean.L230.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::ofStaticPotentials_eq_ofPotentials@230"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.65,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-9tpirfn8/EMPotential.lean.L255.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::action_val@255"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.6,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-z6pvhr49/EMPotential.lean.L259.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::action_apply@259"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.58,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-yq1ucz3r/EMPotential.lean.L292.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::differentiable_action@292"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.59,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-76o_a0v3/EMPotential.lean.L299.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::contDiff_action@299"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.58,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-f_3bkk9h/EMPotential.lean.L306.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::differentiable_spaceTimeDeriv_of_smooth@306"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.57,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-l29ezusj/EMPotential.lean.L313.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::contDiff_spaceTimeDeriv_of_smooth@313"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.57,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-2q5_wsbc/EMPotential.lean.L339.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::contDiff_deriv_deriv_component@339"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.64,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-ohnwgezx/EMPotential.lean.L347.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::contDiff_deriv_deriv_apply@347"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.61,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-c15ebpky/EMPotential.lean.L357.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::differentiable_deriv_deriv_apply_of_smooth@357"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.58,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-gu3ixps1/EMPotential.lean.L369.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::differentiable_ofScalarPotential@369"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.6,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-oj4u28if/EMPotential.lean.L377.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::contDiff_ofScalarPotential@377"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.59,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-silc1cnm/EMPotential.lean.L385.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::differentiable_ofVectorPotential@385"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.64,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-ox_7_kpk/EMPotential.lean.L394.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::contDiff_ofVectorPotential@394"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.58,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-l19u1wzj/EMPotential.lean.L403.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::differentiable_ofPotentials@403"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.6,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-4fv7i262/EMPotential.lean.L412.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::contDiff_ofPotentials@412"
+    },
+    {
+      "passed": false,
+      "exit_code": 1,
+      "seconds": 3.62,
+      "error": [
+        "/tmp/opencode/harness-hq5ctu2d/EMPotential.lean.L422.lean:477:25: error: elaboration function for `Matrix.«term_⨯₃_»` has not been implemented",
+        "  WithLp.equiv✝ 2 (Fin✝ 3 → ℝ) a✝ ⨯₃ WithLp.equiv✝ 2 (Fin✝ 3 → ℝ) b✝",
+        "/tmp/opencode/harness-hq5ctu2d/EMPotential.lean.L422.lean:477:30: error(lean.unknownIdentifier): Unknown constant `TensorSpecies.Tensor.basis.repr`",
+        "/tmp/opencode/harness-hq5ctu2d/EMPotential.lean.L422.lean:477:62: error(lean.unknownIdentifier): Unknown identifier `volume`",
+        "/tmp/opencode/harness-hq5ctu2d/EMPotential.lean.L422.lean:475:76: error: unsolved goals",
+        "n : ℕ",
+        "c : SpeedOfLight",
+        "E B : Time → Space → EuclideanSpace ℝ (Fin 3)"
+      ],
+      "tmp_file": "/tmp/opencode/harness-hq5ctu2d/EMPotential.lean.L422.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::contDiff_ofElectromagneticField@422"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.61,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-axerhfc2/EMPotential.lean.L470.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::spaceTime_deriv_action_eq_sum@470"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.58,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-mv691wxx/EMPotential.lean.L491.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::hasVarAdjDerivAt_component@491"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.59,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-ne5kvqaz/EMPotential.lean.L520.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::deriv_hasVarAdjDerivAt@520"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.61,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-987hrruo/EMPotential.lean.L548.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::deriv_eq_tensorDeriv@548"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.55,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-n8logd31/EMPotential.lean.L582.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::deriv_equivariant@582"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.67,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-vimjgtce/EMPotential.lean.L599.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::tensorDeriv_eval_eq@599"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.59,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-m068_oy8/EMPotential.lean.L629.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::deriv_basis_repr_apply@629"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.71,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-qlg83iz7/EMPotential.lean.L637.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::toTensor_deriv_basis_repr_apply@637"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.59,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-zysdadxa/EMPotential.lean.L667.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::differentiable_deriv@667"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.72,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-53lay8ko/EMPotential.lean.L673.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::differentiable_deriv_of_smooth@673"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 3.71,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-flyohmn_/EMPotential.lean.L679.lean",
+      "eval_id": "physics-eval:Physlib/Electromagnetism/Kinematics/EMPotential.lean::contDiff_deriv@679"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.28,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-z3nt1nue/Basic.lean.L119.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::isLowerBound_neg@119"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.22,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-lg0qp85_/Basic.lean.L123.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::isLowerBound_of_right_le@123"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.24,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-zxcgsnt1/Basic.lean.L128.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::isLowerBound_of_left_le@128"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.27,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-nr0byt1v/Basic.lean.L133.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::isLowerBound_closure@133"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.22,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-a5_yxl1o/Basic.lean.L153.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::regularityDomain_neg@153"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.25,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-_0cbxcow/Basic.lean.L160.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::regularityDomain_smul@160"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.25,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-fr7i5hjw/Basic.lean.L180.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::regularityDomain_antitone@180"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.28,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-z6w276bl/Basic.lean.L185.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::mem_regularityDomain_iff@185"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.25,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-g6d3c9zn/Basic.lean.L215.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::ball_subset_regularityDomain@215"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.29,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-evhs57hj/Basic.lean.L226.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::regularityDomain_isOpen@226"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.3,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-mcr49rvj/Basic.lean.L230.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::regularityDomain_closure@230"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.29,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-b5m92g7i/Basic.lean.L235.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::IsClosable.closure_range_sub_eq_range_closure_sub@235"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.28,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-x9jcohdy/Basic.lean.L276.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::IsClosed.sub_range_isClosed@276"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.29,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-dkw17hyr/Basic.lean.L282.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::IsUnbounded.orthogonal_closure_sub_range@282"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.44,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-v0qo7b23/Basic.lean.L296.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::IsUnbounded.orthogonal_adjoint_sub_ker@296"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.34,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-vcs1okc3/Basic.lean.L317.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::deficiencySubspace_coe@317"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.27,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-wmyrt9pd/Basic.lean.L323.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::defectNumber_eq@323"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.24,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-v537edp8/Basic.lean.L326.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::IsClosed.defectNumber_eq_zero_iff@326"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.26,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-4g9ifmh3/Basic.lean.L333.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::defectNumber_eq_zero_iff_dense@333"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.23,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-538jac4p/Basic.lean.L340.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::defectNumber_closure@340"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.24,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-l1mer45o/Basic.lean.L348.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::_root_.Submodule.inf_ne_bot_of_rank_lt@348"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.26,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-c2hm93mw/Basic.lean.L361.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::IsClosed.exists_inner_eq_zero_of_defectNumber_lt@361"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.31,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-u9wbqyxk/Basic.lean.L375.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::IsClosable.defectNumber_eq_of_mem_ball@375"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.3,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-4iaf71n_/Basic.lean.L403.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::IsClosable.defectNumber_const@403"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.35,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-n33glxg1/Basic.lean.L472.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::numericalRange_eq@472"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.31,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-_6hf0_lz/Basic.lean.L474.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::mem_numericalRange@474"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.25,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-nhn9h4i2/Basic.lean.L480.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::numericalRange_nonempty@480"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.26,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-hh9rcmhf/Basic.lean.L485.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::numericalRange_neg@485"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.28,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-vf6_y5_7/Basic.lean.L490.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::numericalRange_smul@490"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.24,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-gc3zcpge/Basic.lean.L494.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::numericalRange_sub_const@494"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.26,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-ommyoz30/Basic.lean.L506.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::compl_closure_numericalRange_subset_regularityDomain@506"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.3,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-3146iz3v/Basic.lean.L540.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::exists_phase_add_im_eq_zero@540"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.33,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-sgvrvsqm/Basic.lean.L552.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::numericalRange_convex@552"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.39,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-26xdhirn/Basic.lean.L644.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::resolventSet_eq@644"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.3,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-x5lqdbbw/Basic.lean.L648.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::mem_resolventSet_iff@648"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.31,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-mrg6_uz6/Basic.lean.L653.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::resolventSet_eq_empty@653"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.26,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-yeeba3tf/Basic.lean.L663.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::resolventSet_subset_regularityDomain@663"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.27,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-o0id5fvx/Basic.lean.L668.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::IsClosed.resolventSet_eq@668"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.33,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-sgzym7jv/Basic.lean.L680.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::IsClosed.resolventSet_eq'@680"
+    },
+    {
+      "passed": false,
+      "exit_code": 1,
+      "seconds": 4.36,
+      "error": [
+        "/tmp/opencode/harness-o_4x3vct/Basic.lean.L690.lean:693:10: error(lean.unknownIdentifier): Unknown identifier `isOpen_iff_forall_mem_`",
+        "/tmp/opencode/harness-o_4x3vct/Basic.lean.L690.lean:690:79: error: unsolved goals",
+        "case neg",
+        "H : Type u_1",
+        "inst✝² : NormedAddCommGroup H",
+        "inst✝¹ : InnerProductSpace ℂ H",
+        "inst✝ : CompleteSpace H",
+        "T : H →ₗ.[ℂ] H"
+      ],
+      "tmp_file": "/tmp/opencode/harness-o_4x3vct/Basic.lean.L690.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::resolventSet_isOpen@690"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.27,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-aqzwm9lu/Basic.lean.L716.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::spectrum_eq@716"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.26,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-jpxmi2xg/Basic.lean.L718.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::mem_spectrum_iff@718"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.25,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-ogf96nkd/Basic.lean.L723.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::spectrum_eq_univ@723"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.29,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-hxt1jdw_/Basic.lean.L727.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::spectrum_isClosed@727"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.28,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-k0xl_f57/Basic.lean.L742.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::pointSpectrum_eq@742"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.31,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-dzl8gvok/Basic.lean.L744.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::mem_pointSpectrum_iff@744"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.32,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-cg122f8i/Basic.lean.L749.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::IsEigenvector.mem_pointSpectrum@749"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.32,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-9tyqa_j9/Basic.lean.L756.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::mem_range_sub_of_apply_eq@756"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.3,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-j0p9ulaq/Basic.lean.L763.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::pointSpectrum_subset_spectrum@763"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.39,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-mv_z7680/Basic.lean.L780.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::residualSpectrum_eq@780"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.28,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-t6pn7v5m/Basic.lean.L784.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::mem_residualSpectrum_iff@784"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.33,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-zawgsuck/Basic.lean.L788.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::residualSpectrum_subset_spectrum@788"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.31,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-egko1eqw/Basic.lean.L791.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::residualSpectrum_subset_regularityDomain@791"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.28,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-z_rzalfv/Basic.lean.L807.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::continuousSpectrum_eq@807"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.3,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-xqcj8j_h/Basic.lean.L810.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::mem_continuousSpectrum_iff@810"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.28,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-m3_n2mks/Basic.lean.L813.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::continuousSpectrum_subset_spectrum@813"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.26,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-7okykr7h/Basic.lean.L820.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::IsClosed.spectrum_eq@820"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.26,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-rrihv_pv/Basic.lean.L838.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::pointSpectrum_inter_residualSpectrum@838"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.3,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-60mmjpq0/Basic.lean.L845.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::resolvent_sub@845"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 4.32,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-akxy0oyv/Basic.lean.L876.lean",
+      "eval_id": "physics-eval:Physlib/QuantumMechanics/Operators/SpectralTheory/Basic.lean::resolvent_sub'@876"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.76,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-lapl927s/Basic.lean.L92.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::congr_right@92"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.69,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-qopeamer/Basic.lean.L97.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::congr_mid@97"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.7,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-r8h9jem1/Basic.lean.L104.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::map_mid_move_left@104"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.7,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-ysf_m9wx/Basic.lean.L118.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::toTensor_apply@118"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.76,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-xxgxtir6/Basic.lean.L129.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::update_eq_function_update@129"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.73,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-xabkf61h/Basic.lean.L134.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::update_same@134"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.69,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-1odkus_c/Basic.lean.L138.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::update_diff@138"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.7,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-qt3v7toh/Basic.lean.L143.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::update_succAbove_apply@143"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.77,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-luuzkcmc/Basic.lean.L149.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::toTensor_update_add@149"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.7,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-79bcrbbc/Basic.lean.L155.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::toTensor_update_smul@155"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.72,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-o9q9bbyk/Basic.lean.L169.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::update_succAbove_drop@169"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.7,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-3a63xpse/Basic.lean.L175.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::update_drop_self@175"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.71,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-k_t2y3j4/Basic.lean.L196.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::component_eq@196"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.71,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-jycrt78u/Basic.lean.L199.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::component_eq_drop@199"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.7,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-c7z6ng56/Basic.lean.L206.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::component_update_add@206"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.68,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-r8grqyr_/Basic.lean.L216.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::component_update_smul@216"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.69,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-4oj_05f_/Basic.lean.L240.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::componentMap_apply@240"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.68,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-mrp0y04p/Basic.lean.L250.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::component_basisVector@250"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.7,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-db0tlflg/Basic.lean.L256.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::induction_on_pure@256"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.68,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-676qeaa0/Basic.lean.L277.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::componentMap_pure@277"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.68,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-7b87lc4k/Basic.lean.L291.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::componentMap_ofComponents@291"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.7,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-40gaeaao/Basic.lean.L297.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::ofComponents_componentMap@297"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.72,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-u58g4r3o/Basic.lean.L323.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::basis_apply@323"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.78,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-2g4mre09/Basic.lean.L329.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::basis_repr_pure@329"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.69,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-690ed4w2/Basic.lean.L336.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::induction_on_basis@336"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.72,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-_royjxio/Basic.lean.L347.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::componentMap_eq_repr@347"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.67,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-hrqzko3b/Basic.lean.L351.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::componentMap_ext@351"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.7,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-z_vaawa4/Basic.lean.L405.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::actionP_eq@405"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.74,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-quxdmhy6/Basic.lean.L407.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::rep_cast@407"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.78,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-z12sf4xe/Basic.lean.L412.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::actionP_cast@412"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.73,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-x23jznt5/Basic.lean.L418.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::drop_actionP@418"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.69,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-nvm8xsx_/Basic.lean.L439.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::actionT_eq@439"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.75,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-t87qoz3j/Basic.lean.L452.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::actionT_pure@452"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.69,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-jq6hpyvd/Basic.lean.L456.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::actionT_add@456"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.7,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-l_pgejx_/Basic.lean.L461.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::actionT_smul@461"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.7,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-papdvk1g/Basic.lean.L465.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::actionT_zero@465"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.68,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-c1iiie3v/Basic.lean.L468.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::actionT_neg@468"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.73,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-mc4s5jud/Basic.lean.L501.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::Pure.permP_basisVector@501"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.79,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-9s6dun_b/Basic.lean.L509.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::Pure.permP_equivariant@509"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.74,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-m0ib_xxe/Basic.lean.L524.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::permT_pure@524"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.68,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-9v_f6xqi/Basic.lean.L532.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::Pure.permP_id_self@532"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.78,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-uwaovgrt/Basic.lean.L538.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::permT_id_self@538"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.77,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-lo3_t7lo/Basic.lean.L545.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::permT_congr_eq_id@545"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.78,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-dn01pdp7/Basic.lean.L551.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::permT_congr_eq_id'@551"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.71,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-ase4ehi5/Basic.lean.L558.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::permT_equivariant@558"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.7,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-xl1gqvsf/Basic.lean.L567.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::Pure.permP_congr@567"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.69,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-saj2dy4a/Basic.lean.L575.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::permT_congr@575"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.68,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-1854ibwb/Basic.lean.L583.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::Pure.permP_permP@583"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.69,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-8ch6c38r/Basic.lean.L591.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::permT_permT@591"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.72,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-s7pj68iw/Basic.lean.L601.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::permT_basis_repr_symm_apply@601"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.71,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-iw9b9ycl/Basic.lean.L627.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::permT_basis_repr_of_id@627"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.69,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-t9hvnjfq/Basic.lean.L637.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::permT_basis@637"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.7,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-hqbm1raz/Basic.lean.L644.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::permT_eq_zero_iff@644"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.7,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-ivf35d8q/Basic.lean.L654.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::permT_injective@654"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.7,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-41t2_0y_/Basic.lean.L668.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::toScalar_default@668"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.68,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-66u1jv85/Basic.lean.L672.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::toScalar_injective@672"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.69,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-5yxglh3d/Basic.lean.L677.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::toScalar_pure@677"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.68,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-8u8emrrs/Basic.lean.L681.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::toScalar_permT@681"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.68,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-1er31hmi/Basic.lean.L691.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::toScalar_basis_default@691"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.68,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-bhu9wapj/Basic.lean.L695.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::toScalar_basis@695"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.68,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-9nelc0r6/Basic.lean.L699.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::toScalar_eq_repr@699"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.68,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-uua7nenb/Basic.lean.L707.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::toScalar_equivariant@707"
+    },
+    {
+      "passed": true,
+      "exit_code": 0,
+      "seconds": 2.68,
+      "error": null,
+      "tmp_file": "/tmp/opencode/harness-17a1kuwm/Basic.lean.L714.lean",
+      "eval_id": "physics-eval:Physlib/Relativity/Tensors/Basic.lean::eq_smul_toScalar@714"
+    }
+  ]
+}
