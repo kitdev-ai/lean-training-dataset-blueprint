@@ -19,10 +19,10 @@
    "type": "git",
    "subDir": null,
    "scope": "",
-   "rev": "PENDING-MAXWELL-REV",
+   "rev": "9e4533ed83b00f6dd12a44c47940892a81216342",
    "name": "MaxwellLean",
    "manifestFile": "lake-manifest.json",
-   "inputRev": "PENDING-MAXWELL-REV",
+   "inputRev": "9e4533ed83b00f6dd12a44c47940892a81216342",
    "inherited": false,
    "configFile": "lakefile.toml"
   },
